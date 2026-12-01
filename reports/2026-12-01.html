@@ -1,0 +1,3859 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="12/1 獨立篩選 DIS、HACK、GE、CTAS、PYPL；防禦市場下先等 JOLTS 與大盤確認，附進場、停損、分批出場、風險預算與資料差異。"><title>2026-12-01｜五檔條件式交易策略：DIS、HACK、GE、CTAS、PYPL</title><style>
+:root{--ink:#173b42;--muted:#607375;--green:#27745b;--paper:#f7f8f3;--line:#dfe5dc;--red:#b55243;--gold:#bd8752}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}.page{max-width:1160px;margin:auto;padding:48px 38px 70px}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}header{padding:0 0 32px;border-bottom:1px solid var(--line);margin-bottom:34px}header p{font-size:13px}h1{font-size:clamp(32px,4.7vw,50px);line-height:1.3;letter-spacing:-1.4px;max-width:960px;margin:29px 0 22px}h2{font-size:26px;line-height:1.5;margin:0 0 15px;letter-spacing:-.5px}.date-range,.lede{color:var(--muted);font-size:14px}.summary-band{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.stat-card{padding:22px 18px;border:1px solid var(--line);border-radius:12px;background:white}.stat-card.warn{border-top:4px solid var(--gold);padding-top:19px}.stat-num{font-size:34px;font-weight:750;letter-spacing:-1px;color:var(--green);line-height:1.3}.warn .stat-num{color:#9e6434}.stat-label{font-weight:600;font-size:13px;margin-top:12px}.stat-delta{font-size:11px;color:var(--muted);margin-top:6px}section{margin-bottom:46px;scroll-margin-top:24px}.rule{border:0;border-top:1px solid var(--line);margin:0 0 23px}.highlights{list-style:none;padding:0;margin:20px 0}.highlights li{padding:13px 0 13px 21px;border-bottom:1px solid var(--line);position:relative}.highlights li:before{content:"";position:absolute;left:0;top:25px;width:5px;height:5px;background:var(--green);border-radius:50%}.highlights li:last-child{border:0}strong{font-weight:680}.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:white;margin:24px 0;-webkit-overflow-scrolling:touch}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.75}th{background:#eaf0e6;font-weight:650;text-align:left}th,td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}th{white-space:nowrap}td{min-width:96px}tr:last-child td{border-bottom:0}.chart-panel{padding:19px;background:white;border:1px solid var(--line);border-radius:12px;margin:26px 0}.plot{width:100%;overflow:hidden}.plot svg{display:block;width:100%;height:auto}.chart-caption{font-size:12px;color:var(--muted);line-height:1.8;margin-top:13px;border-top:1px solid var(--line);padding-top:13px}footer{border-top:2px solid var(--green);padding-top:25px;font-size:14px;color:var(--muted)}details{margin:20px 0 40px}summary{cursor:pointer;color:var(--green);font-weight:600}.data-link{font-size:13px}.backtop{position:fixed;right:18px;bottom:18px;background:var(--green);color:white;border-radius:30px;padding:8px 16px;text-decoration:none;font-size:12px;box-shadow:0 5px 16px #173b4225}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@media(max-width:740px){.page{padding:24px 18px 60px}h1{font-size:31px;letter-spacing:-.7px}h2{font-size:23px}.summary-band{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-card{padding:18px 13px}.stat-num{font-size:30px}section{margin-bottom:35px}.chart-panel{padding:10px}.plot{overflow-x:auto}.plot svg{min-width:620px}table{font-size:12px}th,td{padding:12px;min-width:106px}.highlights li{font-size:15px}.date-range{font-size:12px}.chart-caption{font-size:11px}.backtop{bottom:10px;right:10px}}
+@media print{body{background:white}.page{max-width:none;padding:0}header{margin-bottom:15px}.chart-panel,.tw{break-inside:avoid}.plot svg{min-width:0}.backtop{display:none}section{margin-bottom:25px}a{color:inherit}table{font-size:10px}th,td{padding:7px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body id="top"><div class="page"><header><p><a href="/">← 返回文章列表</a></p><div class="header-top"><h1>2026-12-01｜先過市場門檻，再做五個交易</h1></div><div class="date-range">P1Research 獨立交易研究 · 台灣時間 2026-12-01 22:06 編製<br>價格與技術資料：2026-11-30 美股收盤；下一交易日：2026-12-01。資料擷取約 21:51–21:57（台灣時間）。</div></header><section><div class="summary-band"><div class="stat-card warn"><div class="stat-num">防禦</div><div class="stat-label">Market Gate</div><div class="stat-delta flat">目前沒有已確認進場</div></div><div class="stat-card"><div class="stat-num">5</div><div class="stat-label">條件式策略</div><div class="stat-delta flat">3 檔回測 · 2 檔突破</div></div><div class="stat-card"><div class="stat-num">0.50%</div><div class="stat-label">總初始風險上限</div><div class="stat-delta flat">同時最多 2 筆 · 無槓桿</div></div><div class="stat-card"><div class="stat-num">23:15</div><div class="stat-label">今晚最早評估進場時間</div><div class="stat-delta flat">台灣時間 · JOLTS 後 15 分鐘</div></div></div></section><section><h2>先讀結論</h2><hr class="rule"><ul class="highlights"><li><strong>今天先等，不是五檔一起買。</strong> SPY、QQQ、IWM 的中期均線仍為 C4；短線反彈不等於打底完成。五套計畫皆未完成盤中確認，當晚可合理出現 0 筆交易。</li><li><strong>獨立重新篩選：</strong>不使用過往持倉、帳戶金額、舊交易設定或歷史推薦結果。以本次 127 檔追蹤候選為起點，深入檢查 10 檔的日線、CE、波動與事件，選出 DIS、HACK、GE、CTAS、PYPL；不是全美股完整掃描。</li><li><strong>工具與期限：</strong>未槓桿現股／ETF，預計 3–10 個交易日。進場價僅供 12/1–12/3 使用；未觸發即失效，必須重新研究。不得把本報告視為即時行情。</li></ul></section><section id="market"><h2>01 · Market Gate：何時可以解鎖</h2><hr class="rule"><div class="tw"><table class="shipped"><thead><tr><th>標的</th><th>11/30 日線收盤</th><th>日漲跌</th><th>EMA20</th><th>EMA40</th><th>中期／短期</th></tr></thead><tbody><tr><td>SPY</td><td>732.92</td><td>+0.63%</td><td>735.37</td><td>745.83</td><td>C4／CE 多頭</td></tr><tr><td>QQQ</td><td>658.15</td><td>+1.10%</td><td>663.53</td><td>682.17</td><td>C4／CE 多頭</td></tr><tr><td>IWM</td><td>273.60</td><td>-0.07%</td><td>272.38</td><td>275.75</td><td>C4／CE 多頭</td></tr><tr><td>SOXX</td><td>137.91</td><td>+2.86%</td><td>142.89</td><td>152.90</td><td>C4／CE 空頭</td></tr></tbody></table></div><div class="chart-panel"><div class="plot"><svg role="img" aria-label="日漲跌 (%)" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:12.930378</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart1-figure_1">
+  <g id="chart1-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart1-axes_1">
+   <g id="chart1-patch_2">
+    <path d="M 49.625313 248.32452 
+L 757.19952 248.32452 
+L 757.19952 7.2 
+L 49.625313 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart1-matplotlib.axis_1">
+    <g id="chart1-xtick_1">
+     <g id="chart1-line2d_1"/>
+     <g id="chart1-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="127.734154" y="265.079833" transform="rotate(-0 127.734154 265.079833)">SPY</text>
+     </g>
+    </g>
+    <g id="chart1-xtick_2">
+     <g id="chart1-line2d_2"/>
+     <g id="chart1-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="311.519662" y="265.079833" transform="rotate(-0 311.519662 265.079833)">QQQ</text>
+     </g>
+    </g>
+    <g id="chart1-xtick_3">
+     <g id="chart1-line2d_3"/>
+     <g id="chart1-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="495.30517" y="265.079833" transform="rotate(-0 495.30517 265.079833)">IWM</text>
+     </g>
+    </g>
+    <g id="chart1-xtick_4">
+     <g id="chart1-line2d_4"/>
+     <g id="chart1-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="679.090679" y="265.079833" transform="rotate(-0 679.090679 265.079833)">SOXX</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart1-matplotlib.axis_2">
+    <g id="chart1-ytick_1">
+     <g id="chart1-line2d_5">
+      <path d="M 49.625313 247.741575 
+L 757.19952 247.741575 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_6"/>
+     <g id="chart1-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="252.119231" transform="rotate(-0 41.625313 252.119231)">-0.5</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_2">
+     <g id="chart1-line2d_7">
+      <path d="M 49.625313 216.841299 
+L 757.19952 216.841299 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_8"/>
+     <g id="chart1-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="221.218955" transform="rotate(-0 41.625313 221.218955)">0.0</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_3">
+     <g id="chart1-line2d_9">
+      <path d="M 49.625313 185.941023 
+L 757.19952 185.941023 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_10"/>
+     <g id="chart1-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="190.318679" transform="rotate(-0 41.625313 190.318679)">0.5</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_4">
+     <g id="chart1-line2d_11">
+      <path d="M 49.625313 155.040747 
+L 757.19952 155.040747 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_12"/>
+     <g id="chart1-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="159.418403" transform="rotate(-0 41.625313 159.418403)">1.0</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_5">
+     <g id="chart1-line2d_13">
+      <path d="M 49.625313 124.140471 
+L 757.19952 124.140471 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_14"/>
+     <g id="chart1-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="128.518127" transform="rotate(-0 41.625313 128.518127)">1.5</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_6">
+     <g id="chart1-line2d_15">
+      <path d="M 49.625313 93.240195 
+L 757.19952 93.240195 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_16"/>
+     <g id="chart1-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="97.617851" transform="rotate(-0 41.625313 97.617851)">2.0</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_7">
+     <g id="chart1-line2d_17">
+      <path d="M 49.625313 62.339919 
+L 757.19952 62.339919 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_18"/>
+     <g id="chart1-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="66.717575" transform="rotate(-0 41.625313 66.717575)">2.5</text>
+     </g>
+    </g>
+    <g id="chart1-ytick_8">
+     <g id="chart1-line2d_19">
+      <path d="M 49.625313 31.439643 
+L 757.19952 31.439643 
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart1-line2d_20"/>
+     <g id="chart1-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.625313" y="35.817299" transform="rotate(-0 41.625313 35.817299)">3.0</text>
+     </g>
+    </g>
+    <g id="chart1-text_13">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="16.020625" y="127.76226" transform="rotate(-90 16.020625 127.76226)">日漲跌 (%)</text>
+    </g>
+   </g>
+   <g id="chart1-patch_3">
+    <path d="M 81.787776 216.841299 
+L 173.680531 216.841299 
+L 173.680531 177.808656 
+L 81.787776 177.808656 
+z
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: #27745b"/>
+   </g>
+   <g id="chart1-patch_4">
+    <path d="M 265.573285 216.841299 
+L 357.466039 216.841299 
+L 357.466039 148.86914 
+L 265.573285 148.86914 
+z
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: #27745b"/>
+   </g>
+   <g id="chart1-patch_5">
+    <path d="M 449.358793 216.841299 
+L 541.251548 216.841299 
+L 541.251548 221.130025 
+L 449.358793 221.130025 
+z
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: #b55243"/>
+   </g>
+   <g id="chart1-patch_6">
+    <path d="M 633.144302 216.841299 
+L 725.037056 216.841299 
+L 725.037056 39.833394 
+L 633.144302 39.833394 
+z
+" clip-path="url(#chart1-pc93c6c3579)" style="fill: #27745b"/>
+   </g>
+   <g id="chart1-text_14">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="127.734154" y="169.172649" transform="rotate(-0 127.734154 169.172649)">0.63%</text>
+   </g>
+   <g id="chart1-text_15">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="311.519662" y="140.233133" transform="rotate(-0 311.519662 140.233133)">1.10%</text>
+   </g>
+   <g id="chart1-text_16">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="495.30517" y="235.434782" transform="rotate(-0 495.30517 235.434782)">-0.07%</text>
+   </g>
+   <g id="chart1-text_17">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="679.090679" y="31.197387" transform="rotate(-0 679.090679 31.197387)">2.86%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart1-pc93c6c3579">
+   <rect x="49.625313" y="7.2" width="707.574208" height="241.12452"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">P1Research 日線報酬；SOXX 使用報價快照。ETF 與指數為不同商品，不混用價位。</div></div><ul class="highlights"><li><strong>小倉試單的全部條件：</strong>今晚 23:15（10:15 ET）以後，SPY 的 15 分 K 收在 735.74 上方、QQQ 收在 663.53 上方，兩者同時站上當日 VWAP；IWM 不低於 272.28。再檢查個股條件，最多 2 筆、總投入不超過帳戶淨值 20%。這是本報告自行設定的交易門檻，不代表大盤已正式轉多。</li><li><strong>取消新增多單：</strong>SPY 的 15 分 K 收破 728.83、QQQ 收破 651.98、或 IWM 收破 272.02，任一成立便停止新單。已有部位照自身停損管理，不攤平。若指數資料差異無法在券商端釐清，也不解鎖。</li><li><strong>價格依據：</strong>735.74／728.83 為 SPY 11/30 高低；663.53 為 QQQ EMA20、651.98 為其 CE 線；272.28 為 IWM 11/30 低點、272.02 為 CE 線。盤前尚未取得今天的 VWAP 與同時段量，不能提前宣稱已達標。</li></ul><div class="tw"><table class="shipped"><thead><tr><th>跨資產</th><th>可驗證快照</th><th>交易含義</th></tr></thead><tbody><tr><td>VIX</td><td>20.55；Reuters 12/1 20:27 台灣時間報導</td><td>恐慌下降，但仍須價格與量確認</td></tr><tr><td>US10Y</td><td>12/1 盤中曾到 5.00%；同篇 Reuters</td><td>利率壓力未解除，限制追價與倉位</td></tr><tr><td>DXY</td><td>約 104.18；同篇 Reuters</td><td>單日回落，不足以確認美元趨勢反轉</td></tr><tr><td>ES／NQ 期貨</td><td>12/1 17:30 台灣時間：+0.37%／+0.31%</td><td>較早的盤前快照；非此刻即時值，不設期貨下單價</td></tr></tbody></table></div><p class="lede">來源：<a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/">Reuters（12/1 12:27 UTC）</a>、<a href="https://www.tradingview.com/news/stocktwits%3Aad48c64a0094b%3A0-stock-futures-tick-higher-after-november-s-choppy-ai-trade-nvda-mrvl-rbrk-nlst-in-focus/">Stocktwits／TradingView（04:30 ET 快照）</a>。不同快照不可當成同步報價。</p></section><section id="trades"><h2>02 · 五檔交易卡：價格、退出與取消條件</h2><hr class="rule"><p class="lede">全部金額為美元。R = 實際進場價 − 停損；下表按進場區間上限計算。價格為依觀測高低點與風險倍數制定的分析計畫，沒有已成交訊號。</p><div class="tw"><table class="shipped"><thead><tr><th>Ticker／策略</th><th>11/30 收盤</th><th>允許進場</th><th>硬停損</th><th>第一段／第二段出場</th><th>T1／T2 的 R</th><th>單筆帳戶風險</th></tr></thead><tbody><tr><td><a href="#plan-DIS"><strong>DIS</strong></a><br>突破新高後回測</td><td>128.59</td><td>129.00–129.30</td><td>125.40</td><td>137.10／141.00</td><td>2.00R／3.00R</td><td>0.25%</td></tr><tr><td><a href="#plan-HACK"><strong>HACK</strong></a><br>回測跳空區止跌</td><td>128.47</td><td>126.00–126.50</td><td>123.90</td><td>129.80／134.00</td><td>1.27R／2.88R</td><td>0.15%</td></tr><tr><td><a href="#plan-GE"><strong>GE</strong></a><br>回測支撐止跌</td><td>331.70</td><td>326.50–327.00</td><td>321.80</td><td>332.80／343.00</td><td>1.12R／3.08R</td><td>0.15%</td></tr><tr><td><a href="#plan-CTAS"><strong>CTAS</strong></a><br>回測均線、等待賣壓消退</td><td>225.80</td><td>224.00–224.20</td><td>219.80</td><td>233.00／237.40</td><td>2.00R／3.00R</td><td>0.20%</td></tr><tr><td><a href="#plan-PYPL"><strong>PYPL</strong></a><br>突破完整箱頂</td><td>59.16</td><td>61.00–61.10</td><td>58.00</td><td>67.30／70.40</td><td>2.00R／3.00R</td><td>0.25%</td></tr></tbody></table></div><ul class="highlights"><li><strong>分批出場不是報酬預測：</strong>各在兩個價位賣出一半。HACK／GE 兩段全達成的加權理論 R 約 2.08／2.10；DIS／CTAS／PYPL 約 2.50。若先觸及停損、提前時間退出或遇跳空，實際結果會不同，不能把這些數字當勝率或期望值。</li><li><strong>先取消，不追價：</strong>券商顯示成交價超出區間、跳空穿越停損、價差過大或量能條件無法量測，就跳過。不要預掛沒有確認條件的買單；所有計畫都要先通過上方 Market Gate。</li></ul><div class="chart-panel"><div class="plot"><svg role="img" aria-label="日波動與停損距離比較" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.330365</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart6-figure_1">
+  <g id="chart6-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart6-axes_1">
+   <g id="chart6-patch_2">
+    <path d="M 36.58 248.32452 
+L 757.19952 248.32452 
+L 757.19952 7.2 
+L 36.58 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart6-matplotlib.axis_1">
+    <g id="chart6-xtick_1">
+     <g id="chart6-line2d_1"/>
+     <g id="chart6-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="117.525728" y="265.079833" transform="rotate(-0 117.525728 265.079833)">DIS</text>
+     </g>
+    </g>
+    <g id="chart6-xtick_2">
+     <g id="chart6-line2d_2"/>
+     <g id="chart6-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="257.207744" y="265.079833" transform="rotate(-0 257.207744 265.079833)">HACK</text>
+     </g>
+    </g>
+    <g id="chart6-xtick_3">
+     <g id="chart6-line2d_3"/>
+     <g id="chart6-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="396.88976" y="265.079833" transform="rotate(-0 396.88976 265.079833)">GE</text>
+     </g>
+    </g>
+    <g id="chart6-xtick_4">
+     <g id="chart6-line2d_4"/>
+     <g id="chart6-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="536.571776" y="265.079833" transform="rotate(-0 536.571776 265.079833)">CTAS</text>
+     </g>
+    </g>
+    <g id="chart6-xtick_5">
+     <g id="chart6-line2d_5"/>
+     <g id="chart6-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="676.253792" y="265.079833" transform="rotate(-0 676.253792 265.079833)">PYPL</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart6-matplotlib.axis_2">
+    <g id="chart6-ytick_1">
+     <g id="chart6-line2d_6">
+      <path d="M 36.58 248.32452 
+L 757.19952 248.32452 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_7"/>
+     <g id="chart6-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="252.702176" transform="rotate(-0 28.58 252.702176)">0</text>
+     </g>
+    </g>
+    <g id="chart6-ytick_2">
+     <g id="chart6-line2d_8">
+      <path d="M 36.58 206.021973 
+L 757.19952 206.021973 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_9"/>
+     <g id="chart6-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="210.399629" transform="rotate(-0 28.58 210.399629)">1</text>
+     </g>
+    </g>
+    <g id="chart6-ytick_3">
+     <g id="chart6-line2d_10">
+      <path d="M 36.58 163.719425 
+L 757.19952 163.719425 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_11"/>
+     <g id="chart6-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="168.097082" transform="rotate(-0 28.58 168.097082)">2</text>
+     </g>
+    </g>
+    <g id="chart6-ytick_4">
+     <g id="chart6-line2d_12">
+      <path d="M 36.58 121.416878 
+L 757.19952 121.416878 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_13"/>
+     <g id="chart6-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="125.794534" transform="rotate(-0 28.58 125.794534)">3</text>
+     </g>
+    </g>
+    <g id="chart6-ytick_5">
+     <g id="chart6-line2d_14">
+      <path d="M 36.58 79.114331 
+L 757.19952 79.114331 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_15"/>
+     <g id="chart6-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="83.491987" transform="rotate(-0 28.58 83.491987)">4</text>
+     </g>
+    </g>
+    <g id="chart6-ytick_6">
+     <g id="chart6-line2d_16">
+      <path d="M 36.58 36.811783 
+L 757.19952 36.811783 
+" clip-path="url(#chart6-p1c17da8015)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart6-line2d_17"/>
+     <g id="chart6-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="28.58" y="41.189439" transform="rotate(-0 28.58 41.189439)">5</text>
+     </g>
+    </g>
+    <g id="chart6-text_12">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955312" y="127.76226" transform="rotate(-90 15.955312 127.76226)">%</text>
+    </g>
+   </g>
+   <g id="chart6-patch_3">
+    <path d="M 69.335433 248.32452 
+L 115.430498 248.32452 
+L 115.430498 142.991177 
+L 69.335433 142.991177 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #27745b"/>
+   </g>
+   <g id="chart6-patch_4">
+    <path d="M 209.017449 248.32452 
+L 255.112514 248.32452 
+L 255.112514 82.498534 
+L 209.017449 82.498534 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #27745b"/>
+   </g>
+   <g id="chart6-patch_5">
+    <path d="M 348.699465 248.32452 
+L 394.79453 248.32452 
+L 394.79453 114.64847 
+L 348.699465 114.64847 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #27745b"/>
+   </g>
+   <g id="chart6-patch_6">
+    <path d="M 488.38148 248.32452 
+L 534.476546 248.32452 
+L 534.476546 156.527992 
+L 488.38148 156.527992 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #27745b"/>
+   </g>
+   <g id="chart6-patch_7">
+    <path d="M 628.063496 248.32452 
+L 674.158562 248.32452 
+L 674.158562 123.10898 
+L 628.063496 123.10898 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #27745b"/>
+   </g>
+   <g id="chart6-patch_8">
+    <path d="M 119.620958 248.32452 
+L 165.716024 248.32452 
+L 165.716024 120.72983 
+L 119.620958 120.72983 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #bd8752"/>
+   </g>
+   <g id="chart6-patch_9">
+    <path d="M 259.302974 248.32452 
+L 305.39804 248.32452 
+L 305.39804 161.378573 
+L 259.302974 161.378573 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #bd8752"/>
+   </g>
+   <g id="chart6-patch_10">
+    <path d="M 398.98499 248.32452 
+L 445.080055 248.32452 
+L 445.080055 181.054414 
+L 398.98499 181.054414 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #bd8752"/>
+   </g>
+   <g id="chart6-patch_11">
+    <path d="M 538.667006 248.32452 
+L 584.762071 248.32452 
+L 584.762071 165.304356 
+L 538.667006 165.304356 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #bd8752"/>
+   </g>
+   <g id="chart6-patch_12">
+    <path d="M 678.349022 248.32452 
+L 724.444087 248.32452 
+L 724.444087 33.696211 
+L 678.349022 33.696211 
+z
+" clip-path="url(#chart6-p1c17da8015)" style="fill: #bd8752"/>
+   </g>
+   <g id="chart6-legend_1">
+    <g id="chart6-patch_13">
+     <path d="M 46.48 25.855312 
+L 68.48 25.855312 
+L 68.48 18.155312 
+L 46.48 18.155312 
+z
+" style="fill: #27745b"/>
+    </g>
+    <g id="chart6-text_13">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="77.28" y="25.855312" transform="rotate(-0 77.28 25.855312)">ATR10 %</text>
+    </g>
+    <g id="chart6-patch_14">
+     <path d="M 144.347344 25.855312 
+L 166.347344 25.855312 
+L 166.347344 18.155312 
+L 144.347344 18.155312 
+z
+" style="fill: #bd8752"/>
+    </g>
+    <g id="chart6-text_14">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="175.147344" y="25.855312" transform="rotate(-0 175.147344 25.855312)">初始停損距離 %</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart6-p1c17da8015">
+   <rect x="36.58" y="7.2" width="720.61952" height="241.12452"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">ATR10% 是平均日波動相對股價；停損距離按進場上限計算。HACK／GE 的停損約只有半個 ATR，因此風險預算更低。</div></div></section><section id="plan-DIS"><h2>DIS · Walt Disney｜第一順位</h2><hr class="rule"><p class="lede">媒體與娛樂 · 突破新高後回測 · 11/30 收盤 128.59（+1.06%）</p><div class="chart-panel"><div class="plot"><svg role="img" aria-label="DIS 收盤、進場上限與停損" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.439705</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart7-figure_1">
+  <g id="chart7-patch_1">
+   <path d="M 0 260.39952 
+L 764.39952 260.39952 
+L 764.39952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart7-axes_1">
+   <g id="chart7-patch_2">
+    <path d="M 48.79 233.92452 
+L 757.19952 233.92452 
+L 757.19952 32.547188 
+L 48.79 32.547188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart7-matplotlib.axis_1">
+    <g id="chart7-xtick_1">
+     <g id="chart7-line2d_1"/>
+     <g id="chart7-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="48.79" y="250.679833" transform="rotate(-0 48.79 250.679833)">09-04</text>
+     </g>
+    </g>
+    <g id="chart7-xtick_2">
+     <g id="chart7-line2d_2"/>
+     <g id="chart7-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="157.019232" y="250.679833" transform="rotate(-0 157.019232 250.679833)">09-22</text>
+     </g>
+    </g>
+    <g id="chart7-xtick_3">
+     <g id="chart7-line2d_3"/>
+     <g id="chart7-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="275.087486" y="250.679833" transform="rotate(-0 275.087486 250.679833)">10-08</text>
+     </g>
+    </g>
+    <g id="chart7-xtick_4">
+     <g id="chart7-line2d_4"/>
+     <g id="chart7-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="393.155739" y="250.679833" transform="rotate(-0 393.155739 250.679833)">10-26</text>
+     </g>
+    </g>
+    <g id="chart7-xtick_5">
+     <g id="chart7-line2d_5"/>
+     <g id="chart7-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="511.223992" y="250.679833" transform="rotate(-0 511.223992 250.679833)">11-11</text>
+     </g>
+    </g>
+    <g id="chart7-xtick_6">
+     <g id="chart7-line2d_6"/>
+     <g id="chart7-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="629.292246" y="250.679833" transform="rotate(-0 629.292246 250.679833)">11-30</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart7-matplotlib.axis_2">
+    <g id="chart7-ytick_1">
+     <g id="chart7-line2d_7">
+      <path d="M 48.79 233.476171 
+L 757.19952 233.476171 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_8"/>
+     <g id="chart7-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="237.853827" transform="rotate(-0 40.79 237.853827)">100</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_2">
+     <g id="chart7-line2d_9">
+      <path d="M 48.79 200.749982 
+L 757.19952 200.749982 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_10"/>
+     <g id="chart7-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="205.127638" transform="rotate(-0 40.79 205.127638)">105</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_3">
+     <g id="chart7-line2d_11">
+      <path d="M 48.79 168.023793 
+L 757.19952 168.023793 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_12"/>
+     <g id="chart7-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="172.401449" transform="rotate(-0 40.79 172.401449)">110</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_4">
+     <g id="chart7-line2d_13">
+      <path d="M 48.79 135.297604 
+L 757.19952 135.297604 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_14"/>
+     <g id="chart7-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="139.67526" transform="rotate(-0 40.79 139.67526)">115</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_5">
+     <g id="chart7-line2d_15">
+      <path d="M 48.79 102.571414 
+L 757.19952 102.571414 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_16"/>
+     <g id="chart7-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="106.949071" transform="rotate(-0 40.79 106.949071)">120</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_6">
+     <g id="chart7-line2d_17">
+      <path d="M 48.79 69.845225 
+L 757.19952 69.845225 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_18"/>
+     <g id="chart7-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="74.222882" transform="rotate(-0 40.79 74.222882)">125</text>
+     </g>
+    </g>
+    <g id="chart7-ytick_7">
+     <g id="chart7-line2d_19">
+      <path d="M 48.79 37.119036 
+L 757.19952 37.119036 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart7-line2d_20"/>
+     <g id="chart7-text_13">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="41.496692" transform="rotate(-0 40.79 41.496692)">130</text>
+     </g>
+    </g>
+    <g id="chart7-text_14">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.235854" transform="rotate(-90 15.955313 133.235854)">USD</text>
+    </g>
+   </g>
+   <g id="chart7-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="chart7-mda29367f62" d="M 48.79 -61.678562 
+L 48.79 -35.628515 
+L 58.629021 -35.628515 
+L 68.468042 -35.628515 
+L 78.307063 -35.628515 
+L 88.146084 -35.628515 
+L 97.985106 -35.628515 
+L 107.824127 -35.628515 
+L 117.663148 -35.628515 
+L 127.502169 -35.628515 
+L 137.34119 -35.628515 
+L 147.180211 -35.628515 
+L 157.019232 -35.628515 
+L 166.858253 -35.628515 
+L 176.697274 -35.628515 
+L 186.536296 -35.628515 
+L 196.375317 -35.628515 
+L 206.214338 -35.628515 
+L 216.053359 -35.628515 
+L 225.89238 -35.628515 
+L 235.731401 -35.628515 
+L 245.570422 -35.628515 
+L 255.409443 -35.628515 
+L 265.248464 -35.628515 
+L 275.087486 -35.628515 
+L 284.926507 -35.628515 
+L 294.765528 -35.628515 
+L 304.604549 -35.628515 
+L 314.44357 -35.628515 
+L 324.282591 -35.628515 
+L 334.121612 -35.628515 
+L 343.960633 -35.628515 
+L 353.799654 -35.628515 
+L 363.638676 -35.628515 
+L 373.477697 -35.628515 
+L 383.316718 -35.628515 
+L 393.155739 -35.628515 
+L 402.99476 -35.628515 
+L 412.833781 -35.628515 
+L 422.672802 -35.628515 
+L 432.511823 -35.628515 
+L 442.350844 -35.628515 
+L 452.189866 -35.628515 
+L 462.028887 -35.628515 
+L 471.867908 -35.628515 
+L 481.706929 -35.628515 
+L 491.54595 -35.628515 
+L 501.384971 -35.628515 
+L 511.223992 -35.628515 
+L 521.063013 -35.628515 
+L 530.902034 -35.628515 
+L 540.741056 -35.628515 
+L 550.580077 -35.628515 
+L 560.419098 -35.628515 
+L 570.258119 -35.628515 
+L 580.09714 -35.628515 
+L 589.936161 -35.628515 
+L 599.775182 -35.628515 
+L 609.614203 -35.628515 
+L 619.453224 -35.628515 
+L 629.292246 -35.628515 
+L 629.292246 -214.051699 
+L 629.292246 -214.051699 
+L 619.453224 -205.215627 
+L 609.614203 -194.481437 
+L 599.775182 -174.256652 
+L 589.936161 -159.59532 
+L 580.09714 -144.606725 
+L 570.258119 -159.464415 
+L 560.419098 -173.274867 
+L 550.580077 -137.799678 
+L 540.741056 -149.319296 
+L 530.902034 -151.086511 
+L 521.063013 -146.243035 
+L 511.223992 -155.537272 
+L 501.384971 -152.657368 
+L 491.54595 -152.068296 
+L 481.706929 -136.556083 
+L 471.867908 -139.632344 
+L 462.028887 -150.955606 
+L 452.189866 -119.734821 
+L 442.350844 -112.731417 
+L 432.511823 -98.528251 
+L 422.672802 -98.331894 
+L 412.833781 -86.092299 
+L 402.99476 -93.881132 
+L 393.155739 -94.993822 
+L 383.316718 -108.869726 
+L 373.477697 -112.862322 
+L 363.638676 -104.353512 
+L 353.799654 -103.306274 
+L 343.960633 -89.69218 
+L 334.121612 -96.237417 
+L 324.282591 -96.826489 
+L 314.44357 -85.765037 
+L 304.604549 -83.081489 
+L 294.765528 -82.492418 
+L 284.926507 -79.612513 
+L 275.087486 -72.870918 
+L 265.248464 -58.013229 
+L 255.409443 -53.300657 
+L 245.570422 -50.551657 
+L 235.731401 -41.25742 
+L 225.89238 -35.628515 
+L 216.053359 -58.995014 
+L 206.214338 -62.333085 
+L 196.375317 -63.511228 
+L 186.536296 -67.176561 
+L 176.697274 -63.314871 
+L 166.858253 -49.569872 
+L 157.019232 -51.926157 
+L 147.180211 -54.609705 
+L 137.34119 -44.399134 
+L 127.502169 -61.940371 
+L 117.663148 -72.674561 
+L 107.824127 -68.943776 
+L 97.985106 -83.146942 
+L 88.146084 -69.794657 
+L 78.307063 -65.016633 
+L 68.468042 -54.282443 
+L 58.629021 -60.042252 
+L 48.79 -61.678562 
+z
+" style="stroke: #27745b; stroke-opacity: 0.045"/>
+    </defs>
+    <g clip-path="url(#chart7-p0ec8cacf24)">
+     <use xlink:href="#chart7-mda29367f62" x="0" y="260.39952" style="fill: #27745b; fill-opacity: 0.045; stroke: #27745b; stroke-opacity: 0.045"/>
+    </g>
+   </g>
+   <g id="chart7-line2d_21">
+    <path d="M 48.79 198.720958 
+L 58.629021 200.357268 
+L 68.468042 206.117077 
+L 78.307063 195.382887 
+L 88.146084 190.604863 
+L 97.985106 177.252578 
+L 107.824127 191.455744 
+L 117.663148 187.724959 
+L 127.502169 198.459149 
+L 137.34119 216.000386 
+L 147.180211 205.789815 
+L 157.019232 208.473363 
+L 166.858253 210.829648 
+L 176.697274 197.084649 
+L 186.536296 193.222959 
+L 196.375317 196.888292 
+L 206.214338 198.066435 
+L 216.053359 201.404506 
+L 225.89238 224.771005 
+L 235.731401 219.1421 
+L 245.570422 209.847863 
+L 255.409443 207.098863 
+L 265.248464 202.386291 
+L 275.087486 187.528602 
+L 284.926507 180.787007 
+L 294.765528 177.907102 
+L 304.604549 177.318031 
+L 314.44357 174.634483 
+L 324.282591 163.573031 
+L 334.121612 164.162103 
+L 343.960633 170.70734 
+L 353.799654 157.093246 
+L 363.638676 156.046008 
+L 373.477697 147.537198 
+L 383.316718 151.529794 
+L 393.155739 165.405698 
+L 402.99476 166.518388 
+L 412.833781 174.307221 
+L 422.672802 162.067626 
+L 432.511823 161.871269 
+L 442.350844 147.668103 
+L 452.189866 140.664699 
+L 462.028887 109.443914 
+L 471.867908 120.767176 
+L 481.706929 123.843437 
+L 491.54595 108.331224 
+L 501.384971 107.742152 
+L 511.223992 104.862248 
+L 521.063013 114.156485 
+L 530.902034 109.313009 
+L 540.741056 111.080224 
+L 550.580077 122.599842 
+L 560.419098 87.124653 
+L 570.258119 100.935105 
+L 580.09714 115.792795 
+L 589.936161 100.8042 
+L 599.775182 86.142868 
+L 609.614203 65.918083 
+L 619.453224 55.183893 
+L 629.292246 46.347821 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke: #173b42; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="chart7-line2d_22">
+    <path d="M 48.79 41.700703 
+L 757.19952 41.700703 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #27745b"/>
+   </g>
+   <g id="chart7-line2d_23">
+    <path d="M 48.79 67.22713 
+L 757.19952 67.22713 
+" clip-path="url(#chart7-p0ec8cacf24)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #b55243"/>
+   </g>
+   <g id="chart7-text_15">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #27745b" x="629.292246" y="44.25164" transform="rotate(-0 629.292246 44.25164)"> 進場上限 129.30</text>
+   </g>
+   <g id="chart7-text_16">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #b55243" x="629.292246" y="69.778068" transform="rotate(-0 629.292246 69.778068)"> 硬停損 125.40</text>
+   </g>
+   <g id="chart7-PathCollection_1">
+    <defs>
+     <path id="chart7-mcbd6909f6e" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #173b42"/>
+    </defs>
+    <g clip-path="url(#chart7-p0ec8cacf24)">
+     <use xlink:href="#chart7-mcbd6909f6e" x="629.292246" y="46.347821" style="fill: #173b42; stroke: #173b42"/>
+    </g>
+   </g>
+   <g id="chart7-text_17">
+    <text style="font-size: 13px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="48.79" y="17.547188" transform="rotate(-0 48.79 17.547188)">DIS  ·  最近 60 個交易日</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart7-p0ec8cacf24">
+   <rect x="48.79" y="32.547188" width="708.40952" height="201.377333"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">最近 60 個交易日收盤；線條標示進場上限與硬停損。目標價屬管理規則，未當成未來價格繪製。</div></div><ul class="highlights"><li><strong>為什麼選它：</strong>C1 多頭、CE 多頭，11/30 收盤接近當日高點，RVOL 2.16；在指數中期偏弱時仍創本次 60 日樣本高點。</li><li><strong>必要觸發：</strong>15 分 K 收在 128.72 上方，回測 128.72 不破後，於 129.00–129.30 重新站上當日 VWAP 才進場；同時段 RVOL ≥ 1.2。</li><li><strong>價位依據：</strong>128.72 為 11/30 與本次 60 日最高價；125.40 略低於 11/27 低點 125.45。兩個出場價依最差允許成交價的 2R、3R 計算，屬管理規則，並非預測價。</li><li><strong>失效與風險：</strong>已高於 EMA20 約 7.2%，直接追開盤容易買在短線延伸段。跳過進場上限、回測跌破 128.72 後未收復，或當日 VWAP 持續失守就放棄。 初始停損距離 3.90，約 1.22 個 ATR10。</li><li><strong>持倉管理：</strong>137.10 出一半；其餘以 141.00 或持倉後最高日收盤 − 2×ATR10 的上移停損管理，先到者執行。 成交後若日收盤跌破當日 CE，下一常規交易時段優先退出；初始硬停損始終有效，絕不向下放寬。</li><li><strong>量化快照：</strong>EMA20 120.00；CE 122.33；ATR10 3.20；全天 RVOL 2.16；近 20 日價格報酬 +15.91%。同時段 RVOL 需另行取得，不能用這個全天數字替代。</li><li><strong>期權只作背景：</strong>11/30 全到期鏈淨 GEX 46.06M；Put／Call OI 0.32；最大 Call OI 履約價 150。OI 不能識別買方／賣方或當日資金流。</li></ul></section><section id="plan-HACK"><h2>HACK · Amplify Cybersecurity ETF｜回測才接</h2><hr class="rule"><p class="lede">資安 ETF · 回測跳空區止跌 · 11/30 收盤 128.47（+3.60%）</p><div class="chart-panel"><div class="plot"><svg role="img" aria-label="HACK 收盤、進場上限與停損" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.538624</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart8-figure_1">
+  <g id="chart8-patch_1">
+   <path d="M 0 260.39952 
+L 764.39952 260.39952 
+L 764.39952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart8-axes_1">
+   <g id="chart8-patch_2">
+    <path d="M 48.79 233.92452 
+L 757.19952 233.92452 
+L 757.19952 32.547188 
+L 48.79 32.547188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart8-matplotlib.axis_1">
+    <g id="chart8-xtick_1">
+     <g id="chart8-line2d_1"/>
+     <g id="chart8-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="48.79" y="250.679833" transform="rotate(-0 48.79 250.679833)">09-04</text>
+     </g>
+    </g>
+    <g id="chart8-xtick_2">
+     <g id="chart8-line2d_2"/>
+     <g id="chart8-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="157.019232" y="250.679833" transform="rotate(-0 157.019232 250.679833)">09-22</text>
+     </g>
+    </g>
+    <g id="chart8-xtick_3">
+     <g id="chart8-line2d_3"/>
+     <g id="chart8-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="275.087486" y="250.679833" transform="rotate(-0 275.087486 250.679833)">10-08</text>
+     </g>
+    </g>
+    <g id="chart8-xtick_4">
+     <g id="chart8-line2d_4"/>
+     <g id="chart8-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="393.155739" y="250.679833" transform="rotate(-0 393.155739 250.679833)">10-26</text>
+     </g>
+    </g>
+    <g id="chart8-xtick_5">
+     <g id="chart8-line2d_5"/>
+     <g id="chart8-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="511.223992" y="250.679833" transform="rotate(-0 511.223992 250.679833)">11-11</text>
+     </g>
+    </g>
+    <g id="chart8-xtick_6">
+     <g id="chart8-line2d_6"/>
+     <g id="chart8-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="629.292246" y="250.679833" transform="rotate(-0 629.292246 250.679833)">11-30</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart8-matplotlib.axis_2">
+    <g id="chart8-ytick_1">
+     <g id="chart8-line2d_7">
+      <path d="M 48.79 223.99594 
+L 757.19952 223.99594 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart8-line2d_8"/>
+     <g id="chart8-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="228.373596" transform="rotate(-0 40.79 228.373596)">110</text>
+     </g>
+    </g>
+    <g id="chart8-ytick_2">
+     <g id="chart8-line2d_9">
+      <path d="M 48.79 185.242701 
+L 757.19952 185.242701 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart8-line2d_10"/>
+     <g id="chart8-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="189.620357" transform="rotate(-0 40.79 189.620357)">115</text>
+     </g>
+    </g>
+    <g id="chart8-ytick_3">
+     <g id="chart8-line2d_11">
+      <path d="M 48.79 146.489462 
+L 757.19952 146.489462 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart8-line2d_12"/>
+     <g id="chart8-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="150.867118" transform="rotate(-0 40.79 150.867118)">120</text>
+     </g>
+    </g>
+    <g id="chart8-ytick_4">
+     <g id="chart8-line2d_13">
+      <path d="M 48.79 107.736222 
+L 757.19952 107.736222 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart8-line2d_14"/>
+     <g id="chart8-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="112.113879" transform="rotate(-0 40.79 112.113879)">125</text>
+     </g>
+    </g>
+    <g id="chart8-ytick_5">
+     <g id="chart8-line2d_15">
+      <path d="M 48.79 68.982983 
+L 757.19952 68.982983 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart8-line2d_16"/>
+     <g id="chart8-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="73.360639" transform="rotate(-0 40.79 73.360639)">130</text>
+     </g>
+    </g>
+    <g id="chart8-text_12">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.235854" transform="rotate(-90 15.955313 133.235854)">USD</text>
+    </g>
+   </g>
+   <g id="chart8-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="chart8-m71ccb82dcd" d="M 48.79 -42.216566 
+L 48.79 -35.628515 
+L 58.629021 -35.628515 
+L 68.468042 -35.628515 
+L 78.307063 -35.628515 
+L 88.146084 -35.628515 
+L 97.985106 -35.628515 
+L 107.824127 -35.628515 
+L 117.663148 -35.628515 
+L 127.502169 -35.628515 
+L 137.34119 -35.628515 
+L 147.180211 -35.628515 
+L 157.019232 -35.628515 
+L 166.858253 -35.628515 
+L 176.697274 -35.628515 
+L 186.536296 -35.628515 
+L 196.375317 -35.628515 
+L 206.214338 -35.628515 
+L 216.053359 -35.628515 
+L 225.89238 -35.628515 
+L 235.731401 -35.628515 
+L 245.570422 -35.628515 
+L 255.409443 -35.628515 
+L 265.248464 -35.628515 
+L 275.087486 -35.628515 
+L 284.926507 -35.628515 
+L 294.765528 -35.628515 
+L 304.604549 -35.628515 
+L 314.44357 -35.628515 
+L 324.282591 -35.628515 
+L 334.121612 -35.628515 
+L 343.960633 -35.628515 
+L 353.799654 -35.628515 
+L 363.638676 -35.628515 
+L 373.477697 -35.628515 
+L 383.316718 -35.628515 
+L 393.155739 -35.628515 
+L 402.99476 -35.628515 
+L 412.833781 -35.628515 
+L 422.672802 -35.628515 
+L 432.511823 -35.628515 
+L 442.350844 -35.628515 
+L 452.189866 -35.628515 
+L 462.028887 -35.628515 
+L 471.867908 -35.628515 
+L 481.706929 -35.628515 
+L 491.54595 -35.628515 
+L 501.384971 -35.628515 
+L 511.223992 -35.628515 
+L 521.063013 -35.628515 
+L 530.902034 -35.628515 
+L 540.741056 -35.628515 
+L 550.580077 -35.628515 
+L 560.419098 -35.628515 
+L 570.258119 -35.628515 
+L 580.09714 -35.628515 
+L 589.936161 -35.628515 
+L 599.775182 -35.628515 
+L 609.614203 -35.628515 
+L 619.453224 -35.628515 
+L 629.292246 -35.628515 
+L 629.292246 -179.558046 
+L 629.292246 -179.558046 
+L 619.453224 -144.91265 
+L 609.614203 -117.010318 
+L 599.775182 -109.182163 
+L 589.936161 -119.180499 
+L 580.09714 -77.482014 
+L 570.258119 -123.520862 
+L 560.419098 -110.809799 
+L 550.580077 -57.330329 
+L 540.741056 -70.583937 
+L 530.902034 -81.51235 
+L 521.063013 -90.580608 
+L 511.223992 -94.610945 
+L 501.384971 -77.404507 
+L 491.54595 -81.899883 
+L 481.706929 -42.914124 
+L 471.867908 -47.254487 
+L 462.028887 -111.042319 
+L 452.189866 -112.592448 
+L 442.350844 -104.066736 
+L 432.511823 -148.555454 
+L 422.672802 -188.083758 
+L 412.833781 -201.182353 
+L 402.99476 -218.698817 
+L 393.155739 -202.34495 
+L 383.316718 -174.597631 
+L 373.477697 -134.991821 
+L 363.638676 -131.03899 
+L 353.799654 -101.354009 
+L 343.960633 -98.563776 
+L 334.121612 -91.355673 
+L 324.282591 -131.27151 
+L 314.44357 -132.279094 
+L 304.604549 -168.862152 
+L 294.765528 -170.024749 
+L 284.926507 -197.307029 
+L 275.087486 -155.376024 
+L 265.248464 -158.941322 
+L 255.409443 -173.280021 
+L 245.570422 -152.508285 
+L 235.731401 -137.782054 
+L 225.89238 -127.628705 
+L 216.053359 -123.520862 
+L 206.214338 -112.437435 
+L 196.375317 -109.724709 
+L 186.536296 -101.121489 
+L 176.697274 -130.806471 
+L 166.858253 -145.455195 
+L 157.019232 -129.256341 
+L 147.180211 -137.006989 
+L 137.34119 -103.601697 
+L 127.502169 -117.630369 
+L 117.663148 -109.724709 
+L 107.824127 -118.482941 
+L 97.985106 -102.749126 
+L 88.146084 -35.628515 
+L 78.307063 -40.278904 
+L 68.468042 -43.844202 
+L 58.629021 -37.798697 
+L 48.79 -42.216566 
+z
+" style="stroke: #27745b; stroke-opacity: 0.045"/>
+    </defs>
+    <g clip-path="url(#chart8-p1be6dd7804)">
+     <use xlink:href="#chart8-m71ccb82dcd" x="0" y="260.39952" style="fill: #27745b; fill-opacity: 0.045; stroke: #27745b; stroke-opacity: 0.045"/>
+    </g>
+   </g>
+   <g id="chart8-line2d_17">
+    <path d="M 48.79 218.182954 
+L 58.629021 222.600823 
+L 68.468042 216.555318 
+L 78.307063 220.120616 
+L 88.146084 224.771005 
+L 97.985106 157.650394 
+L 107.824127 141.916579 
+L 117.663148 150.674811 
+L 127.502169 142.769151 
+L 137.34119 156.797823 
+L 147.180211 123.392531 
+L 157.019232 131.143179 
+L 166.858253 114.944325 
+L 176.697274 129.593049 
+L 186.536296 159.278031 
+L 196.375317 150.674811 
+L 206.214338 147.962085 
+L 216.053359 136.878658 
+L 225.89238 132.770815 
+L 235.731401 122.617466 
+L 245.570422 107.891235 
+L 255.409443 87.119499 
+L 265.248464 101.458198 
+L 275.087486 105.023496 
+L 284.926507 63.092491 
+L 294.765528 90.374771 
+L 304.604549 91.537368 
+L 314.44357 128.120426 
+L 324.282591 129.12801 
+L 334.121612 169.043847 
+L 343.960633 161.835744 
+L 353.799654 159.045511 
+L 363.638676 129.36053 
+L 373.477697 125.407699 
+L 383.316718 85.801889 
+L 393.155739 58.05457 
+L 402.99476 41.700703 
+L 412.833781 59.217167 
+L 422.672802 72.315762 
+L 432.511823 111.844066 
+L 442.350844 156.332784 
+L 452.189866 147.807072 
+L 462.028887 149.357201 
+L 471.867908 213.145033 
+L 481.706929 217.485396 
+L 491.54595 178.499637 
+L 501.384971 182.995013 
+L 511.223992 165.788575 
+L 521.063013 169.818912 
+L 530.902034 178.88717 
+L 540.741056 189.815583 
+L 550.580077 203.069191 
+L 560.419098 149.589721 
+L 570.258119 136.878658 
+L 580.09714 182.917506 
+L 589.936161 141.219021 
+L 599.775182 151.217357 
+L 609.614203 143.389202 
+L 619.453224 115.48687 
+L 629.292246 80.841474 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke: #173b42; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="chart8-line2d_18">
+    <path d="M 48.79 96.110251 
+L 757.19952 96.110251 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #27745b"/>
+   </g>
+   <g id="chart8-line2d_19">
+    <path d="M 48.79 116.261935 
+L 757.19952 116.261935 
+" clip-path="url(#chart8-p1be6dd7804)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #b55243"/>
+   </g>
+   <g id="chart8-text_13">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #27745b" x="629.292246" y="98.661188" transform="rotate(-0 629.292246 98.661188)"> 進場上限 126.50</text>
+   </g>
+   <g id="chart8-text_14">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #b55243" x="629.292246" y="118.812872" transform="rotate(-0 629.292246 118.812872)"> 硬停損 123.90</text>
+   </g>
+   <g id="chart8-PathCollection_1">
+    <defs>
+     <path id="chart8-ma79e04237c" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #173b42"/>
+    </defs>
+    <g clip-path="url(#chart8-p1be6dd7804)">
+     <use xlink:href="#chart8-ma79e04237c" x="629.292246" y="80.841474" style="fill: #173b42; stroke: #173b42"/>
+    </g>
+   </g>
+   <g id="chart8-text_15">
+    <text style="font-size: 13px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="48.79" y="17.547188" transform="rotate(-0 48.79 17.547188)">HACK  ·  最近 60 個交易日</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart8-p1be6dd7804">
+   <rect x="48.79" y="32.547188" width="708.40952" height="201.377333"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">最近 60 個交易日收盤；線條標示進場上限與硬停損。目標價屬管理規則，未當成未來價格繪製。</div></div><ul class="highlights"><li><strong>為什麼選它：</strong>11/30 由 C6 轉 C1、CE 多頭、RVOL 1.41；選 ETF 降低單一公司事件集中度，但資安產業風險仍在。</li><li><strong>必要觸發：</strong>回測 125.79 附近守住，15 分 K 止跌且收回當日 VWAP，於 126.00–126.50 進場；同時段 RVOL ≥ 1.2。若 VWAP 已高於進場上限就放棄。</li><li><strong>價位依據：</strong>125.79 為 11/30 低點；123.90 放在 11/27 高點 124.25 下方。129.80 略低於 11/30 高點 129.85；134.00 略低於本次 60 日高點 134.12。</li><li><strong>失效與風險：</strong>不追 128.47 附近的收盤位置。原廠公布 30 日買賣價差中位數 0.16%；本次要求實際價差 ≤ 0.20%，使用限價。ETF 仍受成分股財報影響。 初始停損距離 2.60，約 0.52 個 ATR10。</li><li><strong>持倉管理：</strong>129.80 出一半，134.00 出其餘；到第一段後，剩餘停損至少升至實際買價。兩段都成交的理論加權報酬風險比約 2.08R，未計成本與跳空。 成交後若日收盤跌破當日 CE，下一常規交易時段優先退出；初始硬停損始終有效，絕不向下放寬。</li><li><strong>量化快照：</strong>EMA20 120.22；CE 119.78；ATR10 5.04；全天 RVOL 1.41；近 20 日價格報酬 +3.21%。同時段 RVOL 需另行取得，不能用這個全天數字替代。</li><li><strong>期權只作背景：</strong>11/30 全到期鏈淨 GEX 0.99M；Put／Call OI 0.23；最大 Call OI 履約價 130。OI 不能識別買方／賣方或當日資金流。</li></ul><p class="lede"><a href="https://amplifyetfs.com/HACK/">Amplify 官方</a>核對 11/30 收盤為 128.47；其 12/1 持股表顯示 NTSK、CRWD、RBRK 等成分股，因此仍有產業財報事件風險。</p></section><section id="plan-GE"><h2>GE · GE Aerospace｜量能確認</h2><hr class="rule"><p class="lede">航空工業 · 回測支撐止跌 · 11/30 收盤 331.70（+2.40%）</p><div class="chart-panel"><div class="plot"><svg role="img" aria-label="GE 收盤、進場上限與停損" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.644745</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart9-figure_1">
+  <g id="chart9-patch_1">
+   <path d="M 0 260.39952 
+L 764.39952 260.39952 
+L 764.39952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart9-axes_1">
+   <g id="chart9-patch_2">
+    <path d="M 48.79 233.92452 
+L 757.19952 233.92452 
+L 757.19952 32.547188 
+L 48.79 32.547188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart9-matplotlib.axis_1">
+    <g id="chart9-xtick_1">
+     <g id="chart9-line2d_1"/>
+     <g id="chart9-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="48.79" y="250.679833" transform="rotate(-0 48.79 250.679833)">09-04</text>
+     </g>
+    </g>
+    <g id="chart9-xtick_2">
+     <g id="chart9-line2d_2"/>
+     <g id="chart9-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="157.019232" y="250.679833" transform="rotate(-0 157.019232 250.679833)">09-22</text>
+     </g>
+    </g>
+    <g id="chart9-xtick_3">
+     <g id="chart9-line2d_3"/>
+     <g id="chart9-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="275.087486" y="250.679833" transform="rotate(-0 275.087486 250.679833)">10-08</text>
+     </g>
+    </g>
+    <g id="chart9-xtick_4">
+     <g id="chart9-line2d_4"/>
+     <g id="chart9-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="393.155739" y="250.679833" transform="rotate(-0 393.155739 250.679833)">10-26</text>
+     </g>
+    </g>
+    <g id="chart9-xtick_5">
+     <g id="chart9-line2d_5"/>
+     <g id="chart9-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="511.223992" y="250.679833" transform="rotate(-0 511.223992 250.679833)">11-11</text>
+     </g>
+    </g>
+    <g id="chart9-xtick_6">
+     <g id="chart9-line2d_6"/>
+     <g id="chart9-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="629.292246" y="250.679833" transform="rotate(-0 629.292246 250.679833)">11-30</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart9-matplotlib.axis_2">
+    <g id="chart9-ytick_1">
+     <g id="chart9-line2d_7">
+      <path d="M 48.79 210.794704 
+L 757.19952 210.794704 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_8"/>
+     <g id="chart9-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="215.172361" transform="rotate(-0 40.79 215.172361)">290</text>
+     </g>
+    </g>
+    <g id="chart9-ytick_2">
+     <g id="chart9-line2d_9">
+      <path d="M 48.79 178.73897 
+L 757.19952 178.73897 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_10"/>
+     <g id="chart9-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="183.116626" transform="rotate(-0 40.79 183.116626)">300</text>
+     </g>
+    </g>
+    <g id="chart9-ytick_3">
+     <g id="chart9-line2d_11">
+      <path d="M 48.79 146.683235 
+L 757.19952 146.683235 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_12"/>
+     <g id="chart9-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="151.060891" transform="rotate(-0 40.79 151.060891)">310</text>
+     </g>
+    </g>
+    <g id="chart9-ytick_4">
+     <g id="chart9-line2d_13">
+      <path d="M 48.79 114.6275 
+L 757.19952 114.6275 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_14"/>
+     <g id="chart9-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="119.005156" transform="rotate(-0 40.79 119.005156)">320</text>
+     </g>
+    </g>
+    <g id="chart9-ytick_5">
+     <g id="chart9-line2d_15">
+      <path d="M 48.79 82.571765 
+L 757.19952 82.571765 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_16"/>
+     <g id="chart9-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="86.949421" transform="rotate(-0 40.79 86.949421)">330</text>
+     </g>
+    </g>
+    <g id="chart9-ytick_6">
+     <g id="chart9-line2d_17">
+      <path d="M 48.79 50.51603 
+L 757.19952 50.51603 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart9-line2d_18"/>
+     <g id="chart9-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="54.893686" transform="rotate(-0 40.79 54.893686)">340</text>
+     </g>
+    </g>
+    <g id="chart9-text_13">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.235854" transform="rotate(-90 15.955313 133.235854)">USD</text>
+    </g>
+   </g>
+   <g id="chart9-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="chart9-m66dc2ba0ff" d="M 48.79 -200.651439 
+L 48.79 -35.628515 
+L 58.629021 -35.628515 
+L 68.468042 -35.628515 
+L 78.307063 -35.628515 
+L 88.146084 -35.628515 
+L 97.985106 -35.628515 
+L 107.824127 -35.628515 
+L 117.663148 -35.628515 
+L 127.502169 -35.628515 
+L 137.34119 -35.628515 
+L 147.180211 -35.628515 
+L 157.019232 -35.628515 
+L 166.858253 -35.628515 
+L 176.697274 -35.628515 
+L 186.536296 -35.628515 
+L 196.375317 -35.628515 
+L 206.214338 -35.628515 
+L 216.053359 -35.628515 
+L 225.89238 -35.628515 
+L 235.731401 -35.628515 
+L 245.570422 -35.628515 
+L 255.409443 -35.628515 
+L 265.248464 -35.628515 
+L 275.087486 -35.628515 
+L 284.926507 -35.628515 
+L 294.765528 -35.628515 
+L 304.604549 -35.628515 
+L 314.44357 -35.628515 
+L 324.282591 -35.628515 
+L 334.121612 -35.628515 
+L 343.960633 -35.628515 
+L 353.799654 -35.628515 
+L 363.638676 -35.628515 
+L 373.477697 -35.628515 
+L 383.316718 -35.628515 
+L 393.155739 -35.628515 
+L 402.99476 -35.628515 
+L 412.833781 -35.628515 
+L 422.672802 -35.628515 
+L 432.511823 -35.628515 
+L 442.350844 -35.628515 
+L 452.189866 -35.628515 
+L 462.028887 -35.628515 
+L 471.867908 -35.628515 
+L 481.706929 -35.628515 
+L 491.54595 -35.628515 
+L 501.384971 -35.628515 
+L 511.223992 -35.628515 
+L 521.063013 -35.628515 
+L 530.902034 -35.628515 
+L 540.741056 -35.628515 
+L 550.580077 -35.628515 
+L 560.419098 -35.628515 
+L 570.258119 -35.628515 
+L 580.09714 -35.628515 
+L 589.936161 -35.628515 
+L 599.775182 -35.628515 
+L 609.614203 -35.628515 
+L 619.453224 -35.628515 
+L 629.292246 -35.628515 
+L 629.292246 -183.27723 
+L 629.292246 -183.27723 
+L 619.453224 -158.40198 
+L 609.614203 -136.091188 
+L 599.775182 -139.457041 
+L 589.936161 -149.811043 
+L 580.09714 -112.818725 
+L 570.258119 -142.181778 
+L 560.419098 -171.737166 
+L 550.580077 -166.287691 
+L 540.741056 -162.376891 
+L 530.902034 -183.629843 
+L 521.063013 -180.584549 
+L 511.223992 -218.698817 
+L 501.384971 -203.183842 
+L 491.54595 -195.586632 
+L 481.706929 -156.158079 
+L 471.867908 -128.878648 
+L 462.028887 -176.06469 
+L 452.189866 -147.919755 
+L 442.350844 -132.2445 
+L 432.511823 -87.430583 
+L 422.672802 -123.493285 
+L 412.833781 -85.282849 
+L 402.99476 -74.159509 
+L 393.155739 -44.572065 
+L 383.316718 -35.628515 
+L 373.477697 -60.952546 
+L 363.638676 -68.453588 
+L 353.799654 -81.243826 
+L 343.960633 -117.81942 
+L 334.121612 -125.993632 
+L 324.282591 -120.127432 
+L 314.44357 -104.163676 
+L 304.604549 -106.119076 
+L 294.765528 -109.356705 
+L 284.926507 -107.946253 
+L 275.087486 -99.675874 
+L 265.248464 -93.264727 
+L 255.409443 -111.760886 
+L 245.570422 -101.983886 
+L 235.731401 -112.305833 
+L 225.89238 -121.377606 
+L 216.053359 -121.057049 
+L 206.214338 -139.00826 
+L 196.375317 -140.130211 
+L 186.536296 -168.499536 
+L 176.697274 -145.066794 
+L 166.858253 -145.130906 
+L 157.019232 -143.271673 
+L 147.180211 -142.598503 
+L 137.34119 -127.404084 
+L 127.502169 -124.839625 
+L 117.663148 -123.012449 
+L 107.824127 -104.259844 
+L 97.985106 -137.950421 
+L 88.146084 -157.504419 
+L 78.307063 -159.07515 
+L 68.468042 -163.146229 
+L 58.629021 -193.567121 
+L 48.79 -200.651439 
+z
+" style="stroke: #27745b; stroke-opacity: 0.045"/>
+    </defs>
+    <g clip-path="url(#chart9-pe33346f80f)">
+     <use xlink:href="#chart9-m66dc2ba0ff" x="0" y="260.39952" style="fill: #27745b; fill-opacity: 0.045; stroke: #27745b; stroke-opacity: 0.045"/>
+    </g>
+   </g>
+   <g id="chart9-line2d_19">
+    <path d="M 48.79 59.748081 
+L 58.629021 66.832399 
+L 68.468042 97.253291 
+L 78.307063 101.32437 
+L 88.146084 102.895101 
+L 97.985106 122.449099 
+L 107.824127 156.139676 
+L 117.663148 137.387071 
+L 127.502169 135.559895 
+L 137.34119 132.995436 
+L 147.180211 117.801017 
+L 157.019232 117.127847 
+L 166.858253 115.268614 
+L 176.697274 115.332726 
+L 186.536296 91.899984 
+L 196.375317 120.269309 
+L 206.214338 121.39126 
+L 216.053359 139.342471 
+L 225.89238 139.021914 
+L 235.731401 148.093687 
+L 245.570422 158.415634 
+L 255.409443 148.638634 
+L 265.248464 167.134793 
+L 275.087486 160.723646 
+L 284.926507 152.453267 
+L 294.765528 151.042815 
+L 304.604549 154.280444 
+L 314.44357 156.235844 
+L 324.282591 140.272088 
+L 334.121612 134.405888 
+L 343.960633 142.5801 
+L 353.799654 179.155694 
+L 363.638676 191.945932 
+L 373.477697 199.446974 
+L 383.316718 224.771005 
+L 393.155739 215.827455 
+L 402.99476 186.240011 
+L 412.833781 175.116671 
+L 422.672802 136.906235 
+L 432.511823 172.968937 
+L 442.350844 128.15502 
+L 452.189866 112.479765 
+L 462.028887 84.33483 
+L 471.867908 131.520872 
+L 481.706929 104.241441 
+L 491.54595 64.812888 
+L 501.384971 57.215678 
+L 511.223992 41.700703 
+L 521.063013 79.814971 
+L 530.902034 76.769677 
+L 540.741056 98.022629 
+L 550.580077 94.111829 
+L 560.419098 88.662354 
+L 570.258119 118.217742 
+L 580.09714 147.580795 
+L 589.936161 110.588477 
+L 599.775182 120.942479 
+L 609.614203 124.308332 
+L 619.453224 101.99754 
+L 629.292246 77.12229 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke: #173b42; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="chart9-line2d_20">
+    <path d="M 48.79 92.188485 
+L 757.19952 92.188485 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #27745b"/>
+   </g>
+   <g id="chart9-line2d_21">
+    <path d="M 48.79 108.857467 
+L 757.19952 108.857467 
+" clip-path="url(#chart9-pe33346f80f)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #b55243"/>
+   </g>
+   <g id="chart9-text_14">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #27745b" x="629.292246" y="94.739423" transform="rotate(-0 629.292246 94.739423)"> 進場上限 327.00</text>
+   </g>
+   <g id="chart9-text_15">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #b55243" x="629.292246" y="111.408405" transform="rotate(-0 629.292246 111.408405)"> 硬停損 321.80</text>
+   </g>
+   <g id="chart9-PathCollection_1">
+    <defs>
+     <path id="chart9-m3e9ec55a9c" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #173b42"/>
+    </defs>
+    <g clip-path="url(#chart9-pe33346f80f)">
+     <use xlink:href="#chart9-m3e9ec55a9c" x="629.292246" y="77.12229" style="fill: #173b42; stroke: #173b42"/>
+    </g>
+   </g>
+   <g id="chart9-text_16">
+    <text style="font-size: 13px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="48.79" y="17.547188" transform="rotate(-0 48.79 17.547188)">GE  ·  最近 60 個交易日</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart9-pe33346f80f">
+   <rect x="48.79" y="32.547188" width="708.40952" height="201.377333"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">最近 60 個交易日收盤；線條標示進場上限與硬停損。目標價屬管理規則，未當成未來價格繪製。</div></div><ul class="highlights"><li><strong>為什麼選它：</strong>11/30 同日轉 C1 與 CE 多頭，收漲 2.40%；是新的趨勢觸發，但全天 RVOL 0.98 尚未證明放量突破。</li><li><strong>必要觸發：</strong>回測 325.77 附近未跌破，15 分 K 重新站回當日 VWAP，且可在 326.50–327.00 成交；同時段 RVOL ≥ 1.2，否則維持觀望。</li><li><strong>價位依據：</strong>325.77 為 11/30 低點；321.80 低於 CE 322.64，接近 EMA20 321.59。332.80 略低於 11/30 高點；343.00 略低於 20 日高點 343.59。</li><li><strong>失效與風險：</strong>332.85 與 343.59 是已知上方價位，所以等待較佳成本，不在 333 上方追第一根突破。回測時跌破 325.77，此套接回測策略即取消。 初始停損距離 5.20，約 0.50 個 ATR10。</li><li><strong>持倉管理：</strong>332.80 出一半，343.00 出其餘；到第一段後，剩餘停損至少升至實際買價。兩段皆完成的理論加權報酬風險比約 2.10R。 成交後若日收盤跌破當日 CE，下一常規交易時段優先退出；初始硬停損始終有效，絕不向下放寬。</li><li><strong>量化快照：</strong>EMA20 321.59；CE 322.64；ATR10 10.47；全天 RVOL 0.98；近 20 日價格報酬 +9.91%。同時段 RVOL 需另行取得，不能用這個全天數字替代。</li><li><strong>期權只作背景：</strong>11/30 全到期鏈淨 GEX 83.23M；Put／Call OI 0.30；最大 Call OI 履約價 360。OI 不能識別買方／賣方或當日資金流。</li></ul></section><section id="plan-CTAS"><h2>CTAS · Cintas｜條件較嚴格</h2><hr class="rule"><p class="lede">企業工作服與設施服務 · 回測均線、等待賣壓消退 · 11/30 收盤 225.80（-1.22%）</p><div class="chart-panel"><div class="plot"><svg role="img" aria-label="CTAS 收盤、進場上限與停損" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.774342</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart10-figure_1">
+  <g id="chart10-patch_1">
+   <path d="M 0 260.39952 
+L 764.39952 260.39952 
+L 764.39952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart10-axes_1">
+   <g id="chart10-patch_2">
+    <path d="M 48.79 233.92452 
+L 757.19952 233.92452 
+L 757.19952 32.547188 
+L 48.79 32.547188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart10-matplotlib.axis_1">
+    <g id="chart10-xtick_1">
+     <g id="chart10-line2d_1"/>
+     <g id="chart10-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="48.79" y="250.679833" transform="rotate(-0 48.79 250.679833)">09-04</text>
+     </g>
+    </g>
+    <g id="chart10-xtick_2">
+     <g id="chart10-line2d_2"/>
+     <g id="chart10-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="157.019232" y="250.679833" transform="rotate(-0 157.019232 250.679833)">09-22</text>
+     </g>
+    </g>
+    <g id="chart10-xtick_3">
+     <g id="chart10-line2d_3"/>
+     <g id="chart10-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="275.087486" y="250.679833" transform="rotate(-0 275.087486 250.679833)">10-08</text>
+     </g>
+    </g>
+    <g id="chart10-xtick_4">
+     <g id="chart10-line2d_4"/>
+     <g id="chart10-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="393.155739" y="250.679833" transform="rotate(-0 393.155739 250.679833)">10-26</text>
+     </g>
+    </g>
+    <g id="chart10-xtick_5">
+     <g id="chart10-line2d_5"/>
+     <g id="chart10-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="511.223992" y="250.679833" transform="rotate(-0 511.223992 250.679833)">11-11</text>
+     </g>
+    </g>
+    <g id="chart10-xtick_6">
+     <g id="chart10-line2d_6"/>
+     <g id="chart10-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="629.292246" y="250.679833" transform="rotate(-0 629.292246 250.679833)">11-30</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart10-matplotlib.axis_2">
+    <g id="chart10-ytick_1">
+     <g id="chart10-line2d_7">
+      <path d="M 48.79 209.803303 
+L 757.19952 209.803303 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_8"/>
+     <g id="chart10-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="214.18096" transform="rotate(-0 40.79 214.18096)">195</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_2">
+     <g id="chart10-line2d_9">
+      <path d="M 48.79 185.104126 
+L 757.19952 185.104126 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_10"/>
+     <g id="chart10-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="189.481782" transform="rotate(-0 40.79 189.481782)">200</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_3">
+     <g id="chart10-line2d_11">
+      <path d="M 48.79 160.404949 
+L 757.19952 160.404949 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_12"/>
+     <g id="chart10-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="164.782605" transform="rotate(-0 40.79 164.782605)">205</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_4">
+     <g id="chart10-line2d_13">
+      <path d="M 48.79 135.705771 
+L 757.19952 135.705771 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_14"/>
+     <g id="chart10-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="140.083428" transform="rotate(-0 40.79 140.083428)">210</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_5">
+     <g id="chart10-line2d_15">
+      <path d="M 48.79 111.006594 
+L 757.19952 111.006594 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_16"/>
+     <g id="chart10-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="115.38425" transform="rotate(-0 40.79 115.38425)">215</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_6">
+     <g id="chart10-line2d_17">
+      <path d="M 48.79 86.307417 
+L 757.19952 86.307417 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_18"/>
+     <g id="chart10-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="90.685073" transform="rotate(-0 40.79 90.685073)">220</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_7">
+     <g id="chart10-line2d_19">
+      <path d="M 48.79 61.60824 
+L 757.19952 61.60824 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_20"/>
+     <g id="chart10-text_13">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="65.985896" transform="rotate(-0 40.79 65.985896)">225</text>
+     </g>
+    </g>
+    <g id="chart10-ytick_8">
+     <g id="chart10-line2d_21">
+      <path d="M 48.79 36.909062 
+L 757.19952 36.909062 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart10-line2d_22"/>
+     <g id="chart10-text_14">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.79" y="41.286718" transform="rotate(-0 40.79 41.286718)">230</text>
+     </g>
+    </g>
+    <g id="chart10-text_15">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.235854" transform="rotate(-90 15.955313 133.235854)">USD</text>
+    </g>
+   </g>
+   <g id="chart10-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="chart10-mfa51768f5d" d="M 48.79 -77.617117 
+L 48.79 -35.628515 
+L 58.629021 -35.628515 
+L 68.468042 -35.628515 
+L 78.307063 -35.628515 
+L 88.146084 -35.628515 
+L 97.985106 -35.628515 
+L 107.824127 -35.628515 
+L 117.663148 -35.628515 
+L 127.502169 -35.628515 
+L 137.34119 -35.628515 
+L 147.180211 -35.628515 
+L 157.019232 -35.628515 
+L 166.858253 -35.628515 
+L 176.697274 -35.628515 
+L 186.536296 -35.628515 
+L 196.375317 -35.628515 
+L 206.214338 -35.628515 
+L 216.053359 -35.628515 
+L 225.89238 -35.628515 
+L 235.731401 -35.628515 
+L 245.570422 -35.628515 
+L 255.409443 -35.628515 
+L 265.248464 -35.628515 
+L 275.087486 -35.628515 
+L 284.926507 -35.628515 
+L 294.765528 -35.628515 
+L 304.604549 -35.628515 
+L 314.44357 -35.628515 
+L 324.282591 -35.628515 
+L 334.121612 -35.628515 
+L 343.960633 -35.628515 
+L 353.799654 -35.628515 
+L 363.638676 -35.628515 
+L 373.477697 -35.628515 
+L 383.316718 -35.628515 
+L 393.155739 -35.628515 
+L 402.99476 -35.628515 
+L 412.833781 -35.628515 
+L 422.672802 -35.628515 
+L 432.511823 -35.628515 
+L 442.350844 -35.628515 
+L 452.189866 -35.628515 
+L 462.028887 -35.628515 
+L 471.867908 -35.628515 
+L 481.706929 -35.628515 
+L 491.54595 -35.628515 
+L 501.384971 -35.628515 
+L 511.223992 -35.628515 
+L 521.063013 -35.628515 
+L 530.902034 -35.628515 
+L 540.741056 -35.628515 
+L 550.580077 -35.628515 
+L 560.419098 -35.628515 
+L 570.258119 -35.628515 
+L 580.09714 -35.628515 
+L 589.936161 -35.628515 
+L 599.775182 -35.628515 
+L 609.614203 -35.628515 
+L 619.453224 -35.628515 
+L 629.292246 -35.628515 
+L 629.292246 -202.743149 
+L 629.292246 -202.743149 
+L 619.453224 -216.475891 
+L 609.614203 -211.881844 
+L 599.775182 -202.545555 
+L 589.936161 -192.270698 
+L 580.09714 -174.141502 
+L 570.258119 -168.757081 
+L 560.419098 -183.971774 
+L 550.580077 -184.959741 
+L 540.741056 -194.641819 
+L 530.902034 -204.916676 
+L 521.063013 -211.239666 
+L 511.223992 -209.955309 
+L 501.384971 -200.174434 
+L 491.54595 -189.701983 
+L 481.706929 -185.750115 
+L 471.867908 -205.756448 
+L 462.028887 -218.698817 
+L 452.189866 -192.567088 
+L 442.350844 -197.655118 
+L 432.511823 -173.202933 
+L 422.672802 -164.558221 
+L 412.833781 -138.574686 
+L 402.99476 -148.404959 
+L 393.155739 -203.385327 
+L 383.316718 -194.345429 
+L 373.477697 -194.049038 
+L 363.638676 -174.833078 
+L 353.799654 -159.420792 
+L 343.960633 -136.05537 
+L 334.121612 -142.921741 
+L 324.282591 -139.809645 
+L 314.44357 -117.926174 
+L 304.604549 -106.811544 
+L 294.765528 -101.130733 
+L 284.926507 -87.200397 
+L 275.087486 -80.82801 
+L 265.248464 -61.414456 
+L 255.409443 -55.338459 
+L 245.570422 -52.572151 
+L 235.731401 -40.815342 
+L 225.89238 -53.560118 
+L 216.053359 -50.892607 
+L 206.214338 -64.131366 
+L 196.375317 -78.160498 
+L 186.536296 -74.850809 
+L 176.697274 -63.834976 
+L 166.858253 -35.628515 
+L 157.019232 -69.367591 
+L 147.180211 -59.883107 
+L 137.34119 -63.637382 
+L 127.502169 -65.21813 
+L 117.663148 -72.627883 
+L 107.824127 -70.108567 
+L 97.985106 -79.346059 
+L 88.146084 -82.705147 
+L 78.307063 -67.589251 
+L 68.468042 -75.492987 
+L 58.629021 -77.765312 
+L 48.79 -77.617117 
+z
+" style="stroke: #27745b; stroke-opacity: 0.045"/>
+    </defs>
+    <g clip-path="url(#chart10-pc09995c62c)">
+     <use xlink:href="#chart10-mfa51768f5d" x="0" y="260.39952" style="fill: #27745b; fill-opacity: 0.045; stroke: #27745b; stroke-opacity: 0.045"/>
+    </g>
+   </g>
+   <g id="chart10-line2d_23">
+    <path d="M 48.79 182.782403 
+L 58.629021 182.634208 
+L 68.468042 184.906533 
+L 78.307063 192.810269 
+L 88.146084 177.694373 
+L 97.985106 181.053461 
+L 107.824127 190.290953 
+L 117.663148 187.771637 
+L 127.502169 195.18139 
+L 137.34119 196.762138 
+L 147.180211 200.516413 
+L 157.019232 191.031929 
+L 166.858253 224.771005 
+L 176.697274 196.564544 
+L 186.536296 185.548711 
+L 196.375317 182.239022 
+L 206.214338 196.268154 
+L 216.053359 209.506913 
+L 225.89238 206.839402 
+L 235.731401 219.584178 
+L 245.570422 207.827369 
+L 255.409443 205.061061 
+L 265.248464 198.985064 
+L 275.087486 179.57151 
+L 284.926507 173.199123 
+L 294.765528 159.268787 
+L 304.604549 153.587976 
+L 314.44357 142.473346 
+L 324.282591 120.589875 
+L 334.121612 117.477779 
+L 343.960633 124.34415 
+L 353.799654 100.978728 
+L 363.638676 85.566442 
+L 373.477697 66.350482 
+L 383.316718 66.054091 
+L 393.155739 57.014193 
+L 402.99476 111.994561 
+L 412.833781 121.824834 
+L 422.672802 95.841299 
+L 432.511823 87.196587 
+L 442.350844 62.744402 
+L 452.189866 67.832432 
+L 462.028887 41.700703 
+L 471.867908 54.643072 
+L 481.706929 74.649405 
+L 491.54595 70.697537 
+L 501.384971 60.225086 
+L 511.223992 50.444211 
+L 521.063013 49.159854 
+L 530.902034 55.482844 
+L 540.741056 65.757701 
+L 550.580077 75.439779 
+L 560.419098 76.427746 
+L 570.258119 91.642439 
+L 580.09714 86.258018 
+L 589.936161 68.128822 
+L 599.775182 57.853965 
+L 609.614203 48.517676 
+L 619.453224 43.923629 
+L 629.292246 57.656371 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke: #173b42; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="chart10-line2d_24">
+    <path d="M 48.79 65.560108 
+L 757.19952 65.560108 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #27745b"/>
+   </g>
+   <g id="chart10-line2d_25">
+    <path d="M 48.79 87.295384 
+L 757.19952 87.295384 
+" clip-path="url(#chart10-pc09995c62c)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #b55243"/>
+   </g>
+   <g id="chart10-text_16">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #27745b" x="629.292246" y="68.111045" transform="rotate(-0 629.292246 68.111045)"> 進場上限 224.20</text>
+   </g>
+   <g id="chart10-text_17">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #b55243" x="629.292246" y="89.846321" transform="rotate(-0 629.292246 89.846321)"> 硬停損 219.80</text>
+   </g>
+   <g id="chart10-PathCollection_1">
+    <defs>
+     <path id="chart10-m455b6c3cd7" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #173b42"/>
+    </defs>
+    <g clip-path="url(#chart10-pc09995c62c)">
+     <use xlink:href="#chart10-m455b6c3cd7" x="629.292246" y="57.656371" style="fill: #173b42; stroke: #173b42"/>
+    </g>
+   </g>
+   <g id="chart10-text_18">
+    <text style="font-size: 13px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="48.79" y="17.547188" transform="rotate(-0 48.79 17.547188)">CTAS  ·  最近 60 個交易日</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart10-pc09995c62c">
+   <rect x="48.79" y="32.547188" width="708.40952" height="201.377333"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">最近 60 個交易日收盤；線條標示進場上限與硬停損。目標價屬管理規則，未當成未來價格繪製。</div></div><ul class="highlights"><li><strong>為什麼選它：</strong>C1 與 CE 仍多頭；ATR10 占股價 2.17%，是五檔中最低，布林帶寬 4.90%，具整理後選方向的觀察價值。</li><li><strong>必要觸發：</strong>223.20–223.40 的 EMA20／CE 區守住，15 分 K 收回 224.00 與當日 VWAP，於 224.00–224.20 進場；反彈量須高於前一段下跌量。任一條件不符就不接。</li><li><strong>價位依據：</strong>223.21 為 EMA20、223.37 為 CE；219.80 略低於 11/23 低點 219.99。233.00 在 20 日高點 233.46 前；237.40 為最大允許進場價的 3R。</li><li><strong>失效與風險：</strong>11/30 下跌 1.22%、RVOL 1.61，可能有賣壓，不能把低波動當成安全。P1 預估 12/17 財報，官方尚未在已查頁面確認；本計畫不持倉跨該事件。 初始停損距離 4.40，約 0.90 個 ATR10。</li><li><strong>持倉管理：</strong>233.00 出一半（2R），其餘以 237.40 或日收盤跌破當日 CE 線管理；本次最遲 12/8 美股收盤前出清；若財報提前則提前處理。 成交後若日收盤跌破當日 CE，下一常規交易時段優先退出；初始硬停損始終有效，絕不向下放寬。</li><li><strong>量化快照：</strong>EMA20 223.21；CE 223.37；ATR10 4.89；全天 RVOL 1.61；近 20 日價格報酬 +2.72%。同時段 RVOL 需另行取得，不能用這個全天數字替代。</li><li><strong>期權只作背景：</strong>11/30 全到期鏈淨 GEX 3.61M；Put／Call OI 0.50；最大 Call OI 履約價 210。OI 不能識別買方／賣方或當日資金流。</li></ul></section><section id="plan-PYPL"><h2>PYPL · PayPal｜突破才接</h2><hr class="rule"><p class="lede">支付服務 · 突破完整箱頂 · 11/30 收盤 59.16（+0.03%）</p><div class="chart-panel"><div class="plot"><svg role="img" aria-label="PYPL 收盤、進場上限與停損" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 260.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.880795</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart11-figure_1">
+  <g id="chart11-patch_1">
+   <path d="M 0 260.39952 
+L 764.39952 260.39952 
+L 764.39952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart11-axes_1">
+   <g id="chart11-patch_2">
+    <path d="M 42.685 233.92452 
+L 757.19952 233.92452 
+L 757.19952 32.547188 
+L 42.685 32.547188 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart11-matplotlib.axis_1">
+    <g id="chart11-xtick_1">
+     <g id="chart11-line2d_1"/>
+     <g id="chart11-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="42.685" y="250.679833" transform="rotate(-0 42.685 250.679833)">09-04</text>
+     </g>
+    </g>
+    <g id="chart11-xtick_2">
+     <g id="chart11-line2d_2"/>
+     <g id="chart11-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="151.846941" y="250.679833" transform="rotate(-0 151.846941 250.679833)">09-22</text>
+     </g>
+    </g>
+    <g id="chart11-xtick_3">
+     <g id="chart11-line2d_3"/>
+     <g id="chart11-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="270.932694" y="250.679833" transform="rotate(-0 270.932694 250.679833)">10-08</text>
+     </g>
+    </g>
+    <g id="chart11-xtick_4">
+     <g id="chart11-line2d_4"/>
+     <g id="chart11-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="390.018447" y="250.679833" transform="rotate(-0 390.018447 250.679833)">10-26</text>
+     </g>
+    </g>
+    <g id="chart11-xtick_5">
+     <g id="chart11-line2d_5"/>
+     <g id="chart11-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="509.104201" y="250.679833" transform="rotate(-0 509.104201 250.679833)">11-11</text>
+     </g>
+    </g>
+    <g id="chart11-xtick_6">
+     <g id="chart11-line2d_6"/>
+     <g id="chart11-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="628.189954" y="250.679833" transform="rotate(-0 628.189954 250.679833)">11-30</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart11-matplotlib.axis_2">
+    <g id="chart11-ytick_1">
+     <g id="chart11-line2d_7">
+      <path d="M 42.685 228.256106 
+L 757.19952 228.256106 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart11-line2d_8"/>
+     <g id="chart11-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="232.633762" transform="rotate(-0 34.685 232.633762)">52</text>
+     </g>
+    </g>
+    <g id="chart11-ytick_2">
+     <g id="chart11-line2d_9">
+      <path d="M 42.685 187.254918 
+L 757.19952 187.254918 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart11-line2d_10"/>
+     <g id="chart11-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="191.632575" transform="rotate(-0 34.685 191.632575)">54</text>
+     </g>
+    </g>
+    <g id="chart11-ytick_3">
+     <g id="chart11-line2d_11">
+      <path d="M 42.685 146.253731 
+L 757.19952 146.253731 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart11-line2d_12"/>
+     <g id="chart11-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="150.631387" transform="rotate(-0 34.685 150.631387)">56</text>
+     </g>
+    </g>
+    <g id="chart11-ytick_4">
+     <g id="chart11-line2d_13">
+      <path d="M 42.685 105.252543 
+L 757.19952 105.252543 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart11-line2d_14"/>
+     <g id="chart11-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="109.6302" transform="rotate(-0 34.685 109.6302)">58</text>
+     </g>
+    </g>
+    <g id="chart11-ytick_5">
+     <g id="chart11-line2d_15">
+      <path d="M 42.685 64.251356 
+L 757.19952 64.251356 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart11-line2d_16"/>
+     <g id="chart11-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="68.629012" transform="rotate(-0 34.685 68.629012)">60</text>
+     </g>
+    </g>
+    <g id="chart11-text_12">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.235854" transform="rotate(-90 15.955313 133.235854)">USD</text>
+    </g>
+   </g>
+   <g id="chart11-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="chart11-m4293b20d25" d="M 42.685 -92.825172 
+L 42.685 -35.628515 
+L 52.608813 -35.628515 
+L 62.532626 -35.628515 
+L 72.456438 -35.628515 
+L 82.380251 -35.628515 
+L 92.304064 -35.628515 
+L 102.227877 -35.628515 
+L 112.151689 -35.628515 
+L 122.075502 -35.628515 
+L 131.999315 -35.628515 
+L 141.923128 -35.628515 
+L 151.846941 -35.628515 
+L 161.770753 -35.628515 
+L 171.694566 -35.628515 
+L 181.618379 -35.628515 
+L 191.542192 -35.628515 
+L 201.466004 -35.628515 
+L 211.389817 -35.628515 
+L 221.31363 -35.628515 
+L 231.237443 -35.628515 
+L 241.161256 -35.628515 
+L 251.085068 -35.628515 
+L 261.008881 -35.628515 
+L 270.932694 -35.628515 
+L 280.856507 -35.628515 
+L 290.780319 -35.628515 
+L 300.704132 -35.628515 
+L 310.627945 -35.628515 
+L 320.551758 -35.628515 
+L 330.475571 -35.628515 
+L 340.399383 -35.628515 
+L 350.323196 -35.628515 
+L 360.247009 -35.628515 
+L 370.170822 -35.628515 
+L 380.094634 -35.628515 
+L 390.018447 -35.628515 
+L 399.94226 -35.628515 
+L 409.866073 -35.628515 
+L 419.789886 -35.628515 
+L 429.713698 -35.628515 
+L 439.637511 -35.628515 
+L 449.561324 -35.628515 
+L 459.485137 -35.628515 
+L 469.408949 -35.628515 
+L 479.332762 -35.628515 
+L 489.256575 -35.628515 
+L 499.180388 -35.628515 
+L 509.104201 -35.628515 
+L 519.028013 -35.628515 
+L 528.951826 -35.628515 
+L 538.875639 -35.628515 
+L 548.799452 -35.628515 
+L 558.723264 -35.628515 
+L 568.647077 -35.628515 
+L 578.57089 -35.628515 
+L 588.494703 -35.628515 
+L 598.418516 -35.628515 
+L 608.342328 -35.628515 
+L 618.266141 -35.628515 
+L 628.189954 -35.628515 
+L 628.189954 -178.927665 
+L 628.189954 -178.927665 
+L 618.266141 -178.517654 
+L 608.342328 -151.251864 
+L 598.418516 -117.63089 
+L 588.494703 -98.565338 
+L 578.57089 -58.58918 
+L 568.647077 -121.731009 
+L 558.723264 -152.891911 
+L 548.799452 -157.402042 
+L 538.875639 -172.16247 
+L 528.951826 -181.387737 
+L 519.028013 -161.297155 
+L 509.104201 -185.487855 
+L 499.180388 -171.13744 
+L 489.256575 -197.173194 
+L 479.332762 -180.567713 
+L 469.408949 -174.827547 
+L 459.485137 -200.248283 
+L 449.561324 -159.452101 
+L 439.637511 -171.13744 
+L 429.713698 -134.851389 
+L 419.789886 -133.621353 
+L 409.866073 -125.421116 
+L 399.94226 -115.990843 
+L 390.018447 -93.44019 
+L 380.094634 -135.056395 
+L 370.170822 -145.716704 
+L 360.247009 -138.746502 
+L 350.323196 -137.516466 
+L 340.399383 -124.601092 
+L 330.475571 -128.496205 
+L 320.551758 -137.926478 
+L 310.627945 -116.195849 
+L 300.704132 -117.63089 
+L 290.780319 -115.170819 
+L 280.856507 -104.51051 
+L 270.932694 -94.055207 
+L 261.008881 -92.620166 
+L 251.085068 -85.649964 
+L 241.161256 -81.549845 
+L 231.237443 -48.543889 
+L 221.31363 -53.874044 
+L 211.389817 -43.008729 
+L 201.466004 -70.889536 
+L 191.542192 -78.884768 
+L 181.618379 -94.465219 
+L 171.694566 -44.44377 
+L 161.770753 -42.598717 
+L 151.846941 -50.388943 
+L 141.923128 -44.853782 
+L 131.999315 -40.548658 
+L 122.075502 -51.413972 
+L 112.151689 -46.698836 
+L 102.227877 -69.249489 
+L 92.304064 -73.75962 
+L 82.380251 -67.404435 
+L 72.456438 -58.999192 
+L 62.532626 -35.628515 
+L 52.608813 -56.334115 
+L 42.685 -92.825172 
+z
+" style="stroke: #27745b; stroke-opacity: 0.045"/>
+    </defs>
+    <g clip-path="url(#chart11-p6d3759717b)">
+     <use xlink:href="#chart11-m4293b20d25" x="0" y="260.39952" style="fill: #27745b; fill-opacity: 0.045; stroke: #27745b; stroke-opacity: 0.045"/>
+    </g>
+   </g>
+   <g id="chart11-line2d_17">
+    <path d="M 42.685 167.574348 
+L 52.608813 204.065405 
+L 62.532626 224.771005 
+L 72.456438 201.400328 
+L 82.380251 192.995085 
+L 92.304064 186.6399 
+L 102.227877 191.150031 
+L 112.151689 213.700684 
+L 122.075502 208.985548 
+L 131.999315 219.850862 
+L 141.923128 215.545738 
+L 151.846941 210.010577 
+L 161.770753 217.800803 
+L 171.694566 215.95575 
+L 181.618379 165.934301 
+L 191.542192 181.514752 
+L 201.466004 189.509984 
+L 211.389817 217.390791 
+L 221.31363 206.525476 
+L 231.237443 211.855631 
+L 241.161256 178.849675 
+L 251.085068 174.749556 
+L 261.008881 167.779354 
+L 270.932694 166.344313 
+L 280.856507 155.88901 
+L 290.780319 145.228701 
+L 300.704132 142.76863 
+L 310.627945 144.203671 
+L 320.551758 122.473042 
+L 330.475571 131.903315 
+L 340.399383 135.798428 
+L 350.323196 122.883054 
+L 360.247009 121.653018 
+L 370.170822 114.682816 
+L 380.094634 125.343125 
+L 390.018447 166.95933 
+L 399.94226 144.408677 
+L 409.866073 134.978404 
+L 419.789886 126.778167 
+L 429.713698 125.548131 
+L 439.637511 89.26208 
+L 449.561324 100.947419 
+L 459.485137 60.151237 
+L 469.408949 85.571973 
+L 479.332762 79.831807 
+L 489.256575 63.226326 
+L 499.180388 89.26208 
+L 509.104201 74.911665 
+L 519.028013 99.102365 
+L 528.951826 79.011783 
+L 538.875639 88.23705 
+L 548.799452 102.997478 
+L 558.723264 107.507609 
+L 568.647077 138.668511 
+L 578.57089 201.81034 
+L 588.494703 161.834182 
+L 598.418516 142.76863 
+L 608.342328 109.147656 
+L 618.266141 81.881866 
+L 628.189954 81.471855 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke: #173b42; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="chart11-line2d_18">
+    <path d="M 42.685 41.700703 
+L 757.19952 41.700703 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #27745b"/>
+   </g>
+   <g id="chart11-line2d_19">
+    <path d="M 42.685 105.252543 
+L 757.19952 105.252543 
+" clip-path="url(#chart11-p6d3759717b)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #b55243"/>
+   </g>
+   <g id="chart11-text_13">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #27745b" x="628.189954" y="44.25164" transform="rotate(-0 628.189954 44.25164)"> 進場上限 61.10</text>
+   </g>
+   <g id="chart11-text_14">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #b55243" x="628.189954" y="107.803481" transform="rotate(-0 628.189954 107.803481)"> 硬停損 58.00</text>
+   </g>
+   <g id="chart11-PathCollection_1">
+    <defs>
+     <path id="chart11-mcd4d309195" d="M 0 2.5 
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767 
+C 2.236584 1.29895 2.5 0.663008 2.5 0 
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767 
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5 
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767 
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0 
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767 
+C -1.29895 2.236584 -0.663008 2.5 0 2.5 
+z
+" style="stroke: #173b42"/>
+    </defs>
+    <g clip-path="url(#chart11-p6d3759717b)">
+     <use xlink:href="#chart11-mcd4d309195" x="628.189954" y="81.471855" style="fill: #173b42; stroke: #173b42"/>
+    </g>
+   </g>
+   <g id="chart11-text_15">
+    <text style="font-size: 13px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #173b42" x="42.685" y="17.547188" transform="rotate(-0 42.685 17.547188)">PYPL  ·  最近 60 個交易日</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart11-p6d3759717b">
+   <rect x="42.685" y="32.547188" width="714.51452" height="201.377333"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">最近 60 個交易日收盤；線條標示進場上限與硬停損。目標價屬管理規則，未當成未來價格繪製。</div></div><ul class="highlights"><li><strong>為什麼選它：</strong>C1 第 2 天、CE 多頭、RVOL 1.32；先等整個 20 日箱頂突破，避開 59.54 至 60.87 的密集上方區域。</li><li><strong>必要觸發：</strong>15 分 K 收在 60.87 上方，回測 60.87 守住，且 61.00–61.10 能成交；需站上當日 VWAP、同時段 RVOL ≥ 1.2。</li><li><strong>價位依據：</strong>60.87 是本次 20 日與 60 日高點；58.00 低於 11/30 低點 58.12。67.30／70.40 是依最差成交價計算的 2R／3R 管理價。</li><li><strong>失效與風險：</strong>59.16 仍在箱內，今天沒有突破就沒有這筆交易。最大 Call OI 在 60，這只是持倉集中度，不能當作主力買進訊號。 初始停損距離 3.10，約 1.77 個 ATR10。</li><li><strong>持倉管理：</strong>67.30 出一半；其餘以 70.40 或持倉後最高日收盤 − 2×ATR10 的上移停損管理，先到者執行。 成交後若日收盤跌破當日 CE，下一常規交易時段優先退出；初始硬停損始終有效，絕不向下放寬。</li><li><strong>量化快照：</strong>EMA20 57.56；CE 57.07；ATR10 1.75；全天 RVOL 1.32；近 20 日價格報酬 +3.77%。同時段 RVOL 需另行取得，不能用這個全天數字替代。</li><li><strong>期權只作背景：</strong>11/30 全到期鏈淨 GEX 22.35M；Put／Call OI 0.55；最大 Call OI 履約價 60。OI 不能識別買方／賣方或當日資金流。</li></ul></section><section><h2>03 · 如何篩選：避免熱度帶著交易走</h2><hr class="rule"><div class="tw"><table class="shipped"><thead><tr><th>本次檢查但未選</th><th>原因</th></tr></thead><tbody><tr><td>PANW</td><td>單日 +10.14%，距 EMA20 約 +14.4%，ATR10% 5.89%；當前成本不符合本次防禦型試單。</td></tr><tr><td>BB</td><td>ATR10% 6.18%、全天 RVOL 0.93；新轉多不足以抵銷高波動與量能未確認。</td></tr><tr><td>HCA</td><td>單日 −2.06%、RVOL 1.82，收盤接近日低；放量下跌需先處理。</td></tr><tr><td>APO</td><td>仍是 C6，尚未完成 C1；US10Y 升至 5% 的環境下，本次不優先承擔金融敏感度。</td></tr><tr><td>AAPL</td><td>C1 與 CE 多頭，但 11/30 下跌 1.27%，仍在 360.83 箱頂下方；本次優先選不同產業的觸發結構。</td></tr></tbody></table></div><div class="chart-panel"><div class="plot"><svg role="img" aria-label="近 20 日價格報酬 (%)" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.005637</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart2-figure_1">
+  <g id="chart2-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart2-axes_1">
+   <g id="chart2-patch_2">
+    <path d="M 42.815625 248.32452 
+L 757.19952 248.32452 
+L 757.19952 7.2 
+L 42.815625 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart2-matplotlib.axis_1">
+    <g id="chart2-xtick_1">
+     <g id="chart2-line2d_1"/>
+     <g id="chart2-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="104.807616" y="265.079833" transform="rotate(-0 104.807616 265.079833)">DIS</text>
+     </g>
+    </g>
+    <g id="chart2-xtick_2">
+     <g id="chart2-line2d_2"/>
+     <g id="chart2-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="222.887599" y="265.079833" transform="rotate(-0 222.887599 265.079833)">HACK</text>
+     </g>
+    </g>
+    <g id="chart2-xtick_3">
+     <g id="chart2-line2d_3"/>
+     <g id="chart2-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="340.967581" y="265.079833" transform="rotate(-0 340.967581 265.079833)">GE</text>
+     </g>
+    </g>
+    <g id="chart2-xtick_4">
+     <g id="chart2-line2d_4"/>
+     <g id="chart2-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="459.047564" y="265.079833" transform="rotate(-0 459.047564 265.079833)">CTAS</text>
+     </g>
+    </g>
+    <g id="chart2-xtick_5">
+     <g id="chart2-line2d_5"/>
+     <g id="chart2-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="577.127546" y="265.079833" transform="rotate(-0 577.127546 265.079833)">PYPL</text>
+     </g>
+    </g>
+    <g id="chart2-xtick_6">
+     <g id="chart2-line2d_6"/>
+     <g id="chart2-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="695.207529" y="265.079833" transform="rotate(-0 695.207529 265.079833)">SPY</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart2-matplotlib.axis_2">
+    <g id="chart2-ytick_1">
+     <g id="chart2-line2d_7">
+      <path d="M 42.815625 240.12525 
+L 757.19952 240.12525 
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart2-line2d_8"/>
+     <g id="chart2-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.815625" y="244.502907" transform="rotate(-0 34.815625 244.502907)">-5</text>
+     </g>
+    </g>
+    <g id="chart2-ytick_2">
+     <g id="chart2-line2d_9">
+      <path d="M 42.815625 192.23031 
+L 757.19952 192.23031 
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart2-line2d_10"/>
+     <g id="chart2-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.815625" y="196.607966" transform="rotate(-0 34.815625 196.607966)">0</text>
+     </g>
+    </g>
+    <g id="chart2-ytick_3">
+     <g id="chart2-line2d_11">
+      <path d="M 42.815625 144.33537 
+L 757.19952 144.33537 
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart2-line2d_12"/>
+     <g id="chart2-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.815625" y="148.713026" transform="rotate(-0 34.815625 148.713026)">5</text>
+     </g>
+    </g>
+    <g id="chart2-ytick_4">
+     <g id="chart2-line2d_13">
+      <path d="M 42.815625 96.44043 
+L 757.19952 96.44043 
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart2-line2d_14"/>
+     <g id="chart2-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.815625" y="100.818086" transform="rotate(-0 34.815625 100.818086)">10</text>
+     </g>
+    </g>
+    <g id="chart2-ytick_5">
+     <g id="chart2-line2d_15">
+      <path d="M 42.815625 48.545489 
+L 757.19952 48.545489 
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart2-line2d_16"/>
+     <g id="chart2-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.815625" y="52.923146" transform="rotate(-0 34.815625 52.923146)">15</text>
+     </g>
+    </g>
+    <g id="chart2-text_12">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="16.085938" y="127.76226" transform="rotate(-90 16.085938 127.76226)">近 20 日價格報酬 (%)</text>
+    </g>
+   </g>
+   <g id="chart2-patch_3">
+    <path d="M 75.28762 192.23031 
+L 134.327612 192.23031 
+L 134.327612 39.833394 
+L 75.28762 39.833394 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #27745b"/>
+   </g>
+   <g id="chart2-patch_4">
+    <path d="M 193.367603 192.23031 
+L 252.407594 192.23031 
+L 252.407594 161.447027 
+L 193.367603 161.447027 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #27745b"/>
+   </g>
+   <g id="chart2-patch_5">
+    <path d="M 311.447586 192.23031 
+L 370.487577 192.23031 
+L 370.487577 97.329136 
+L 311.447586 97.329136 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #27745b"/>
+   </g>
+   <g id="chart2-patch_6">
+    <path d="M 429.527568 192.23031 
+L 488.567559 192.23031 
+L 488.567559 166.171558 
+L 429.527568 166.171558 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #27745b"/>
+   </g>
+   <g id="chart2-patch_7">
+    <path d="M 547.607551 192.23031 
+L 606.647542 192.23031 
+L 606.647542 156.105377 
+L 547.607551 156.105377 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #27745b"/>
+   </g>
+   <g id="chart2-patch_8">
+    <path d="M 665.687533 192.23031 
+L 724.727525 192.23031 
+L 724.727525 221.130025 
+L 665.687533 221.130025 
+z
+" clip-path="url(#chart2-pdd7b81e5c4)" style="fill: #b55243"/>
+   </g>
+   <g id="chart2-text_13">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="104.807616" y="31.197387" transform="rotate(-0 104.807616 31.197387)">15.91%</text>
+   </g>
+   <g id="chart2-text_14">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="222.887599" y="152.81102" transform="rotate(-0 222.887599 152.81102)">3.21%</text>
+   </g>
+   <g id="chart2-text_15">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="340.967581" y="88.693129" transform="rotate(-0 340.967581 88.693129)">9.91%</text>
+   </g>
+   <g id="chart2-text_16">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="459.047564" y="157.535551" transform="rotate(-0 459.047564 157.535551)">2.72%</text>
+   </g>
+   <g id="chart2-text_17">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="577.127546" y="147.46937" transform="rotate(-0 577.127546 147.46937)">3.77%</text>
+   </g>
+   <g id="chart2-text_18">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="695.207529" y="235.434782" transform="rotate(-0 695.207529 235.434782)">-3.02%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart2-pdd7b81e5c4">
+   <rect x="42.815625" y="7.2" width="714.383895" height="241.12452"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">近 20 個交易日價格報酬，未含股息。只說明相對走勢，不代表下一段報酬；本次沒有用歷史推薦損益排名。</div></div><div class="chart-panel"><div class="plot"><svg role="img" aria-label="追蹤樣本提及次數" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.095931</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart3-figure_1">
+  <g id="chart3-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart3-axes_1">
+   <g id="chart3-patch_2">
+    <path d="M 42.685 248.32452 
+L 757.19952 248.32452 
+L 757.19952 7.2 
+L 42.685 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart3-matplotlib.axis_1">
+    <g id="chart3-xtick_1">
+     <g id="chart3-line2d_1"/>
+     <g id="chart3-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="96.814888" y="265.079833" transform="rotate(-0 96.814888 265.079833)">NVDA</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_2">
+     <g id="chart3-line2d_2"/>
+     <g id="chart3-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="183.422708" y="265.079833" transform="rotate(-0 183.422708 265.079833)">NBIS</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_3">
+     <g id="chart3-line2d_3"/>
+     <g id="chart3-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="270.030529" y="265.079833" transform="rotate(-0 270.030529 265.079833)">ANT</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_4">
+     <g id="chart3-line2d_4"/>
+     <g id="chart3-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="356.63835" y="265.079833" transform="rotate(-0 356.63835 265.079833)">SPCX</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_5">
+     <g id="chart3-line2d_5"/>
+     <g id="chart3-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="443.24617" y="265.079833" transform="rotate(-0 443.24617 265.079833)">IREN</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_6">
+     <g id="chart3-line2d_6"/>
+     <g id="chart3-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="529.853991" y="265.079833" transform="rotate(-0 529.853991 265.079833)">BE</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_7">
+     <g id="chart3-line2d_7"/>
+     <g id="chart3-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="616.461812" y="265.079833" transform="rotate(-0 616.461812 265.079833)">QQQ</text>
+     </g>
+    </g>
+    <g id="chart3-xtick_8">
+     <g id="chart3-line2d_8"/>
+     <g id="chart3-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="703.069632" y="265.079833" transform="rotate(-0 703.069632 265.079833)">CBRS</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart3-matplotlib.axis_2">
+    <g id="chart3-ytick_1">
+     <g id="chart3-line2d_9">
+      <path d="M 42.685 221.130025 
+L 757.19952 221.130025 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_10"/>
+     <g id="chart3-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="225.507682" transform="rotate(-0 34.685 225.507682)">0</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_2">
+     <g id="chart3-line2d_11">
+      <path d="M 42.685 193.238236 
+L 757.19952 193.238236 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_12"/>
+     <g id="chart3-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="197.615892" transform="rotate(-0 34.685 197.615892)">10</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_3">
+     <g id="chart3-line2d_13">
+      <path d="M 42.685 165.346446 
+L 757.19952 165.346446 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_14"/>
+     <g id="chart3-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="169.724103" transform="rotate(-0 34.685 169.724103)">20</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_4">
+     <g id="chart3-line2d_15">
+      <path d="M 42.685 137.454657 
+L 757.19952 137.454657 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_16"/>
+     <g id="chart3-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="141.832313" transform="rotate(-0 34.685 141.832313)">30</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_5">
+     <g id="chart3-line2d_17">
+      <path d="M 42.685 109.562867 
+L 757.19952 109.562867 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_18"/>
+     <g id="chart3-text_13">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="113.940524" transform="rotate(-0 34.685 113.940524)">40</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_6">
+     <g id="chart3-line2d_19">
+      <path d="M 42.685 81.671078 
+L 757.19952 81.671078 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_20"/>
+     <g id="chart3-text_14">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="86.048734" transform="rotate(-0 34.685 86.048734)">50</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_7">
+     <g id="chart3-line2d_21">
+      <path d="M 42.685 53.779288 
+L 757.19952 53.779288 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_22"/>
+     <g id="chart3-text_15">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="58.156945" transform="rotate(-0 34.685 58.156945)">60</text>
+     </g>
+    </g>
+    <g id="chart3-ytick_8">
+     <g id="chart3-line2d_23">
+      <path d="M 42.685 25.887499 
+L 757.19952 25.887499 
+" clip-path="url(#chart3-pf2767aba61)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart3-line2d_24"/>
+     <g id="chart3-text_16">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="34.685" y="30.265155" transform="rotate(-0 34.685 30.265155)">70</text>
+     </g>
+    </g>
+    <g id="chart3-text_17">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="127.76226" transform="rotate(-90 15.955313 127.76226)">追蹤樣本提及次數</text>
+    </g>
+   </g>
+   <g id="chart3-patch_3">
+    <path d="M 75.162933 221.130025 
+L 118.466843 221.130025 
+L 118.466843 39.833394 
+L 75.162933 39.833394 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_4">
+    <path d="M 161.770753 221.130025 
+L 205.074664 221.130025 
+L 205.074664 84.460257 
+L 161.770753 84.460257 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_5">
+    <path d="M 248.378574 221.130025 
+L 291.682484 221.130025 
+L 291.682484 137.454657 
+L 248.378574 137.454657 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_6">
+    <path d="M 334.986395 221.130025 
+L 378.290305 221.130025 
+L 378.290305 137.454657 
+L 334.986395 137.454657 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_7">
+    <path d="M 421.594215 221.130025 
+L 464.898125 221.130025 
+L 464.898125 140.243836 
+L 421.594215 140.243836 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_8">
+    <path d="M 508.202036 221.130025 
+L 551.505946 221.130025 
+L 551.505946 162.557267 
+L 508.202036 162.557267 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_9">
+    <path d="M 594.809856 221.130025 
+L 638.113767 221.130025 
+L 638.113767 179.292341 
+L 594.809856 179.292341 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-patch_10">
+    <path d="M 681.417677 221.130025 
+L 724.721587 221.130025 
+L 724.721587 179.292341 
+L 681.417677 179.292341 
+z
+" clip-path="url(#chart3-pf2767aba61)" style="fill: #27745b"/>
+   </g>
+   <g id="chart3-text_18">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="96.814888" y="31.197387" transform="rotate(-0 96.814888 31.197387)">65</text>
+   </g>
+   <g id="chart3-text_19">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="183.422708" y="75.82425" transform="rotate(-0 183.422708 75.82425)">49</text>
+   </g>
+   <g id="chart3-text_20">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="270.030529" y="128.81865" transform="rotate(-0 270.030529 128.81865)">30</text>
+   </g>
+   <g id="chart3-text_21">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="356.63835" y="128.81865" transform="rotate(-0 356.63835 128.81865)">30</text>
+   </g>
+   <g id="chart3-text_22">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="443.24617" y="131.607829" transform="rotate(-0 443.24617 131.607829)">29</text>
+   </g>
+   <g id="chart3-text_23">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="529.853991" y="153.92126" transform="rotate(-0 529.853991 153.92126)">21</text>
+   </g>
+   <g id="chart3-text_24">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="616.461812" y="170.656334" transform="rotate(-0 616.461812 170.656334)">15</text>
+   </g>
+   <g id="chart3-text_25">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="703.069632" y="170.656334" transform="rotate(-0 703.069632 170.656334)">15</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart3-pf2767aba61">
+   <rect x="42.685" y="7.2" width="714.51452" height="241.12452"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">追蹤帳號樣本 1313 則去重貼文；11/28 21:51 至 12/1 21:51 台灣時間。不是全 X 市場。</div></div><p class="lede">NVDA／NBIS 提及量 65／49，但本次仍為 C4／CE 空頭。熱門不是做多必要條件；本次五檔由價格結構與風險篩選，未把社群分數當成勝率。</p></section><section><h2>04 · 板塊輪動：反彈集中，未全面轉多</h2><hr class="rule"><div class="chart-panel"><div class="plot"><svg role="img" aria-label="板塊趨勢強度與新轉多密度" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 353.99952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:14.082234</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart12-figure_1">
+  <g id="chart12-patch_1">
+   <path d="M 0 353.99952 
+L 764.39952 353.99952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart12-axes_1">
+   <g id="chart12-patch_2">
+    <path d="M 48.910313 312.24952 
+L 757.19952 312.24952 
+L 757.19952 11.577656 
+L 48.910313 11.577656 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart12-matplotlib.axis_1">
+    <g id="chart12-xtick_1">
+     <g id="chart12-line2d_1"/>
+     <g id="chart12-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="65.774341" y="329.004833" transform="rotate(-0 65.774341 329.004833)">-100</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_2">
+     <g id="chart12-line2d_2"/>
+     <g id="chart12-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="150.094485" y="329.004833" transform="rotate(-0 150.094485 329.004833)">-75</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_3">
+     <g id="chart12-line2d_3"/>
+     <g id="chart12-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="234.414629" y="329.004833" transform="rotate(-0 234.414629 329.004833)">-50</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_4">
+     <g id="chart12-line2d_4"/>
+     <g id="chart12-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="318.734773" y="329.004833" transform="rotate(-0 318.734773 329.004833)">-25</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_5">
+     <g id="chart12-line2d_5"/>
+     <g id="chart12-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="403.054916" y="329.004833" transform="rotate(-0 403.054916 329.004833)">0</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_6">
+     <g id="chart12-line2d_6"/>
+     <g id="chart12-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="487.37506" y="329.004833" transform="rotate(-0 487.37506 329.004833)">25</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_7">
+     <g id="chart12-line2d_7"/>
+     <g id="chart12-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="571.695204" y="329.004833" transform="rotate(-0 571.695204 329.004833)">50</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_8">
+     <g id="chart12-line2d_8"/>
+     <g id="chart12-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="656.015348" y="329.004833" transform="rotate(-0 656.015348 329.004833)">75</text>
+     </g>
+    </g>
+    <g id="chart12-xtick_9">
+     <g id="chart12-line2d_9"/>
+     <g id="chart12-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="740.335491" y="329.004833" transform="rotate(-0 740.335491 329.004833)">100</text>
+     </g>
+    </g>
+    <g id="chart12-text_10">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="403.054916" y="344.279832" transform="rotate(-0 403.054916 344.279832)">板塊趨勢強度</text>
+    </g>
+   </g>
+   <g id="chart12-matplotlib.axis_2">
+    <g id="chart12-ytick_1">
+     <g id="chart12-line2d_10">
+      <path d="M 48.910313 300.685218 
+L 757.19952 300.685218 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_11"/>
+     <g id="chart12-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="305.062874" transform="rotate(-0 40.910313 305.062874)">0</text>
+     </g>
+    </g>
+    <g id="chart12-ytick_2">
+     <g id="chart12-line2d_12">
+      <path d="M 48.910313 242.863705 
+L 757.19952 242.863705 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_13"/>
+     <g id="chart12-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="247.241362" transform="rotate(-0 40.910313 247.241362)">20</text>
+     </g>
+    </g>
+    <g id="chart12-ytick_3">
+     <g id="chart12-line2d_14">
+      <path d="M 48.910313 185.042193 
+L 757.19952 185.042193 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_15"/>
+     <g id="chart12-text_13">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="189.419849" transform="rotate(-0 40.910313 189.419849)">40</text>
+     </g>
+    </g>
+    <g id="chart12-ytick_4">
+     <g id="chart12-line2d_16">
+      <path d="M 48.910313 127.220681 
+L 757.19952 127.220681 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_17"/>
+     <g id="chart12-text_14">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="131.598337" transform="rotate(-0 40.910313 131.598337)">60</text>
+     </g>
+    </g>
+    <g id="chart12-ytick_5">
+     <g id="chart12-line2d_18">
+      <path d="M 48.910313 69.399169 
+L 757.19952 69.399169 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_19"/>
+     <g id="chart12-text_15">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="73.776825" transform="rotate(-0 40.910313 73.776825)">80</text>
+     </g>
+    </g>
+    <g id="chart12-ytick_6">
+     <g id="chart12-line2d_20">
+      <path d="M 48.910313 11.577656 
+L 757.19952 11.577656 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart12-line2d_21"/>
+     <g id="chart12-text_16">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="40.910313" y="15.955312" transform="rotate(-0 40.910313 15.955312)">100</text>
+     </g>
+    </g>
+    <g id="chart12-text_17">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="16.075625" y="161.913588" transform="rotate(-90 16.075625 161.913588)">新觸發密度 (%)</text>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_1">
+    <defs>
+     <path id="chart12-md7bd403bc6" d="M 0 8.986114 
+C 2.383145 8.986114 4.669004 8.039281 6.354142 6.354142 
+C 8.039281 4.669004 8.986114 2.383145 8.986114 0 
+C 8.986114 -2.383145 8.039281 -4.669004 6.354142 -6.354142 
+C 4.669004 -8.039281 2.383145 -8.986114 0 -8.986114 
+C -2.383145 -8.986114 -4.669004 -8.039281 -6.354142 -6.354142 
+C -8.039281 -4.669004 -8.986114 -2.383145 -8.986114 0 
+C -8.986114 2.383145 -8.039281 4.669004 -6.354142 6.354142 
+C -4.669004 8.039281 -2.383145 8.986114 0 8.986114 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-md7bd403bc6" x="643.873247" y="300.685218" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_2">
+    <defs>
+     <path id="chart12-ma5807cfe32" d="M 0 12.862222 
+C 3.411101 12.862222 6.682952 11.506977 9.094965 9.094965 
+C 11.506977 6.682952 12.862222 3.411101 12.862222 0 
+C 12.862222 -3.411101 11.506977 -6.682952 9.094965 -9.094965 
+C 6.682952 -11.506977 3.411101 -12.862222 0 -12.862222 
+C -3.411101 -12.862222 -6.682952 -11.506977 -9.094965 -9.094965 
+C -11.506977 -6.682952 -12.862222 -3.411101 -12.862222 0 
+C -12.862222 3.411101 -11.506977 6.682952 -9.094965 9.094965 
+C -6.682952 11.506977 -3.411101 12.862222 0 12.862222 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-ma5807cfe32" x="619.926326" y="259.342836" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_3">
+    <defs>
+     <path id="chart12-m7886d0869b" d="M 0 13.547589 
+C 3.592863 13.547589 7.039054 12.120129 9.579592 9.579592 
+C 12.120129 7.039054 13.547589 3.592863 13.547589 0 
+C 13.547589 -3.592863 12.120129 -7.039054 9.579592 -9.579592 
+C 7.039054 -12.120129 3.592863 -13.547589 0 -13.547589 
+C -3.592863 -13.547589 -7.039054 -12.120129 -9.579592 -9.579592 
+C -12.120129 -7.039054 -13.547589 -3.592863 -13.547589 0 
+C -13.547589 3.592863 -12.120129 7.039054 -9.579592 9.579592 
+C -7.039054 12.120129 -3.592863 13.547589 0 13.547589 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m7886d0869b" x="605.423261" y="300.685218" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_4">
+    <defs>
+     <path id="chart12-m564d4622b5" d="M 0 13.582779 
+C 3.602195 13.582779 7.057339 12.151612 9.604475 9.604475 
+C 12.151612 7.057339 13.582779 3.602195 13.582779 0 
+C 13.582779 -3.602195 12.151612 -7.057339 9.604475 -9.604475 
+C 7.057339 -12.151612 3.602195 -13.582779 0 -13.582779 
+C -3.602195 -13.582779 -7.057339 -12.151612 -9.604475 -9.604475 
+C -12.151612 -7.057339 -13.582779 -3.602195 -13.582779 0 
+C -13.582779 3.602195 -12.151612 7.057339 -9.604475 9.604475 
+C -7.057339 12.151612 -3.602195 13.582779 0 13.582779 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m564d4622b5" x="605.423261" y="271.774461" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_5">
+    <defs>
+     <path id="chart12-m2b134c3eb5" d="M 0 11.568529 
+C 3.06801 11.568529 6.010775 10.349596 8.180185 8.180185 
+C 10.349596 6.010775 11.568529 3.06801 11.568529 0 
+C 11.568529 -3.06801 10.349596 -6.010775 8.180185 -8.180185 
+C 6.010775 -10.349596 3.06801 -11.568529 0 -11.568529 
+C -3.06801 -11.568529 -6.010775 -10.349596 -8.180185 -8.180185 
+C -10.349596 -6.010775 -11.568529 -3.06801 -11.568529 0 
+C -11.568529 3.06801 -10.349596 6.010775 -8.180185 8.180185 
+C -6.010775 10.349596 -3.06801 11.568529 0 11.568529 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m2b134c3eb5" x="605.423261" y="271.774461" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_6">
+    <defs>
+     <path id="chart12-m51b5c60d72" d="M 0 11.378008 
+C 3.017483 11.378008 5.911784 10.179149 8.045466 8.045466 
+C 10.179149 5.911784 11.378008 3.017483 11.378008 0 
+C 11.378008 -3.017483 10.179149 -5.911784 8.045466 -8.045466 
+C 5.911784 -10.179149 3.017483 -11.378008 0 -11.378008 
+C -3.017483 -11.378008 -5.911784 -10.179149 -8.045466 -8.045466 
+C -10.179149 -5.911784 -11.378008 -3.017483 -11.378008 0 
+C -11.378008 3.017483 -10.179149 5.911784 -8.045466 8.045466 
+C -5.911784 10.179149 -3.017483 11.378008 0 11.378008 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m51b5c60d72" x="605.423261" y="281.315011" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_7">
+    <defs>
+     <path id="chart12-m883775472b" d="M 0 9.222921 
+C 2.445947 9.222921 4.792044 8.251136 6.52159 6.52159 
+C 8.251136 4.792044 9.222921 2.445947 9.222921 0 
+C 9.222921 -2.445947 8.251136 -4.792044 6.52159 -6.52159 
+C 4.792044 -8.251136 2.445947 -9.222921 0 -9.222921 
+C -2.445947 -9.222921 -4.792044 -8.251136 -6.52159 -6.52159 
+C -8.251136 -4.792044 -9.222921 -2.445947 -9.222921 0 
+C -9.222921 2.445947 -8.251136 4.792044 -6.52159 6.52159 
+C -4.792044 8.251136 -2.445947 9.222921 0 9.222921 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m883775472b" x="547.748283" y="300.685218" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_8">
+    <defs>
+     <path id="chart12-ma275f3febc" d="M 0 11.621437 
+C 3.082041 11.621437 6.038265 10.396929 8.217597 8.217597 
+C 10.396929 6.038265 11.621437 3.082041 11.621437 0 
+C 11.621437 -3.082041 10.396929 -6.038265 8.217597 -8.217597 
+C 6.038265 -10.396929 3.082041 -11.621437 0 -11.621437 
+C -3.082041 -11.621437 -6.038265 -10.396929 -8.217597 -8.217597 
+C -10.396929 -6.038265 -11.621437 -3.082041 -11.621437 0 
+C -11.621437 3.082041 -10.396929 6.038265 -8.217597 8.217597 
+C -6.038265 10.396929 -3.082041 11.621437 0 11.621437 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-ma275f3febc" x="470.511031" y="257.319083" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_9">
+    <defs>
+     <path id="chart12-m5fd3692228" d="M 0 12.918832 
+C 3.426114 12.918832 6.712365 11.557622 9.134994 9.134994 
+C 11.557622 6.712365 12.918832 3.426114 12.918832 0 
+C 12.918832 -3.426114 11.557622 -6.712365 9.134994 -9.134994 
+C 6.712365 -11.557622 3.426114 -12.918832 0 -12.918832 
+C -3.426114 -12.918832 -6.712365 -11.557622 -9.134994 -9.134994 
+C -11.557622 -6.712365 -12.918832 -3.426114 -12.918832 0 
+C -12.918832 3.426114 -11.557622 6.712365 -9.134994 9.134994 
+C -6.712365 11.557622 -3.426114 12.918832 0 12.918832 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m5fd3692228" x="470.511031" y="235.636016" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_10">
+    <defs>
+     <path id="chart12-mf2f7447f02" d="M 0 10.311365 
+C 2.734606 10.311365 5.357578 9.224894 7.291236 7.291236 
+C 9.224894 5.357578 10.311365 2.734606 10.311365 0 
+C 10.311365 -2.734606 9.224894 -5.357578 7.291236 -7.291236 
+C 5.357578 -9.224894 2.734606 -10.311365 0 -10.311365 
+C -2.734606 -10.311365 -5.357578 -9.224894 -7.291236 -7.291236 
+C -9.224894 -5.357578 -10.311365 -2.734606 -10.311365 0 
+C -10.311365 2.734606 -9.224894 5.357578 -7.291236 7.291236 
+C -5.357578 9.224894 -2.734606 10.311365 0 10.311365 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-mf2f7447f02" x="445.214988" y="246.332996" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_11">
+    <defs>
+     <path id="chart12-m02aff307e0" d="M 0 12.323807 
+C 3.268312 12.323807 6.403202 11.025293 8.714247 8.714247 
+C 11.025293 6.403202 12.323807 3.268312 12.323807 0 
+C 12.323807 -3.268312 11.025293 -6.403202 8.714247 -8.714247 
+C 6.403202 -11.025293 3.268312 -12.323807 0 -12.323807 
+C -3.268312 -12.323807 -6.403202 -11.025293 -8.714247 -8.714247 
+C -11.025293 -6.403202 -12.323807 -3.268312 -12.323807 0 
+C -12.323807 3.268312 -11.025293 6.403202 -8.714247 8.714247 
+C -6.403202 11.025293 -3.268312 12.323807 0 12.323807 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m02aff307e0" x="443.528585" y="254.428008" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_12">
+    <defs>
+     <path id="chart12-m76c89e85cb" d="M 0 12.284382 
+C 3.257856 12.284382 6.382717 10.990022 8.68637 8.68637 
+C 10.990022 6.382717 12.284382 3.257856 12.284382 0 
+C 12.284382 -3.257856 10.990022 -6.382717 8.68637 -8.68637 
+C 6.382717 -10.990022 3.257856 -12.284382 0 -12.284382 
+C -3.257856 -12.284382 -6.382717 -10.990022 -8.68637 -8.68637 
+C -10.990022 -6.382717 -12.284382 -3.257856 -12.284382 0 
+C -12.284382 3.257856 -10.990022 6.382717 -8.68637 8.68637 
+C -6.382717 10.990022 -3.257856 12.284382 0 12.284382 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m76c89e85cb" x="433.747449" y="300.685218" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_13">
+    <defs>
+     <path id="chart12-m586cb16ea9" d="M 0 13.302689 
+C 3.527914 13.302689 6.911809 11.901034 9.406422 9.406422 
+C 11.901034 6.911809 13.302689 3.527914 13.302689 0 
+C 13.302689 -3.527914 11.901034 -6.911809 9.406422 -9.406422 
+C 6.911809 -11.901034 3.527914 -13.302689 0 -13.302689 
+C -3.527914 -13.302689 -6.911809 -11.901034 -9.406422 -9.406422 
+C -11.901034 -6.911809 -13.302689 -3.527914 -13.302689 0 
+C -13.302689 3.527914 -11.901034 6.911809 -9.406422 9.406422 
+C -6.911809 11.901034 -3.527914 13.302689 0 13.302689 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m586cb16ea9" x="403.054916" y="261.366589" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_14">
+    <defs>
+     <path id="chart12-m38fb1fa1c9" d="M 0 11.336726 
+C 3.006535 11.336726 5.890335 10.142217 8.016276 8.016276 
+C 10.142217 5.890335 11.336726 3.006535 11.336726 0 
+C 11.336726 -3.006535 10.142217 -5.890335 8.016276 -8.016276 
+C 5.890335 -10.142217 3.006535 -11.336726 0 -11.336726 
+C -3.006535 -11.336726 -5.890335 -10.142217 -8.016276 -8.016276 
+C -10.142217 -5.890335 -11.336726 -3.006535 -11.336726 0 
+C -11.336726 3.006535 -10.142217 5.890335 -8.016276 8.016276 
+C -5.890335 10.142217 -3.006535 11.336726 0 11.336726 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m38fb1fa1c9" x="403.054916" y="259.342836" style="fill: #27745b; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_15">
+    <defs>
+     <path id="chart12-m9d15585290" d="M 0 11.290448 
+C 2.994262 11.290448 5.86629 10.100815 7.983553 7.983553 
+C 10.100815 5.86629 11.290448 2.994262 11.290448 0 
+C 11.290448 -2.994262 10.100815 -5.86629 7.983553 -7.983553 
+C 5.86629 -10.100815 2.994262 -11.290448 0 -11.290448 
+C -2.994262 -11.290448 -5.86629 -10.100815 -7.983553 -7.983553 
+C -10.100815 -5.86629 -11.290448 -2.994262 -11.290448 0 
+C -11.290448 2.994262 -10.100815 5.86629 -7.983553 7.983553 
+C -5.86629 10.100815 -2.994262 11.290448 0 11.290448 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m9d15585290" x="354.823794" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_16">
+    <defs>
+     <path id="chart12-mf1c98874df" d="M 0 12.511334 
+C 3.318045 12.511334 6.500637 11.193061 8.846849 8.846849 
+C 11.193061 6.500637 12.511334 3.318045 12.511334 0 
+C 12.511334 -3.318045 11.193061 -6.500637 8.846849 -8.846849 
+C 6.500637 -11.193061 3.318045 -12.511334 0 -12.511334 
+C -3.318045 -12.511334 -6.500637 -11.193061 -8.846849 -8.846849 
+C -11.193061 -6.500637 -12.511334 -3.318045 -12.511334 0 
+C -12.511334 3.318045 -11.193061 6.500637 -8.846849 8.846849 
+C -6.500637 11.193061 -3.318045 12.511334 0 12.511334 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-mf1c98874df" x="335.598801" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_17">
+    <defs>
+     <path id="chart12-m76fb1c94b0" d="M 0 11.832471 
+C 3.138008 11.832471 6.147914 10.585728 8.366821 8.366821 
+C 10.585728 6.147914 11.832471 3.138008 11.832471 0 
+C 11.832471 -3.138008 10.585728 -6.147914 8.366821 -8.366821 
+C 6.147914 -10.585728 3.138008 -11.832471 0 -11.832471 
+C -3.138008 -11.832471 -6.147914 -10.585728 -8.366821 -8.366821 
+C -10.585728 -6.147914 -11.832471 -3.138008 -11.832471 0 
+C -11.832471 3.138008 -10.585728 6.147914 -8.366821 8.366821 
+C -6.147914 10.585728 -3.138008 11.832471 0 11.832471 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m76fb1c94b0" x="335.598801" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_18">
+    <defs>
+     <path id="chart12-mc3ab53371b" d="M 0 11.57511 
+C 3.069755 11.57511 6.014194 10.355484 8.184839 8.184839 
+C 10.355484 6.014194 11.57511 3.069755 11.57511 0 
+C 11.57511 -3.069755 10.355484 -6.014194 8.184839 -8.184839 
+C 6.014194 -10.355484 3.069755 -11.57511 0 -11.57511 
+C -3.069755 -11.57511 -6.014194 -10.355484 -8.184839 -8.184839 
+C -10.355484 -6.014194 -11.57511 -3.069755 -11.57511 0 
+C -11.57511 3.069755 -10.355484 6.014194 -8.184839 8.184839 
+C -6.014194 10.355484 -3.069755 11.57511 0 11.57511 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-mc3ab53371b" x="325.143103" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_19">
+    <defs>
+     <path id="chart12-m2ab11d5ff4" d="M 0 7.93297 
+C 2.103848 7.93297 4.121811 7.097102 5.609457 5.609457 
+C 7.097102 4.121811 7.93297 2.103848 7.93297 0 
+C 7.93297 -2.103848 7.097102 -4.121811 5.609457 -5.609457 
+C 4.121811 -7.097102 2.103848 -7.93297 0 -7.93297 
+C -2.103848 -7.93297 -4.121811 -7.097102 -5.609457 -5.609457 
+C -7.097102 -4.121811 -7.93297 -2.103848 -7.93297 0 
+C -7.93297 2.103848 -7.097102 4.121811 -5.609457 5.609457 
+C -4.121811 7.097102 -2.103848 7.93297 0 7.93297 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m2ab11d5ff4" x="268.142686" y="242.863705" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_20">
+    <defs>
+     <path id="chart12-mbc13ff921c" d="M 0 13.889759 
+C 3.683607 13.889759 7.216839 12.426246 9.821543 9.821543 
+C 12.426246 7.216839 13.889759 3.683607 13.889759 0 
+C 13.889759 -3.683607 12.426246 -7.216839 9.821543 -9.821543 
+C 7.216839 -12.426246 3.683607 -13.889759 0 -13.889759 
+C -3.683607 -13.889759 -7.216839 -12.426246 -9.821543 -9.821543 
+C -12.426246 -7.216839 -13.889759 -3.683607 -13.889759 0 
+C -13.889759 3.683607 -12.426246 7.216839 -9.821543 9.821543 
+C -7.216839 12.426246 -3.683607 13.889759 0 13.889759 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-mbc13ff921c" x="254.651463" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_21">
+    <defs>
+     <path id="chart12-m4150474e5b" d="M 0 11.978763 
+C 3.176805 11.978763 6.223924 10.716605 8.470265 8.470265 
+C 10.716605 6.223924 11.978763 3.176805 11.978763 0 
+C 11.978763 -3.176805 10.716605 -6.223924 8.470265 -8.470265 
+C 6.223924 -10.716605 3.176805 -11.978763 0 -11.978763 
+C -3.176805 -11.978763 -6.223924 -10.716605 -8.470265 -8.470265 
+C -10.716605 -6.223924 -11.978763 -3.176805 -11.978763 0 
+C -11.978763 3.176805 -10.716605 6.223924 -8.470265 8.470265 
+C -6.223924 10.716605 -3.176805 11.978763 0 11.978763 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m4150474e5b" x="215.526917" y="284.495194" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-PathCollection_22">
+    <defs>
+     <path id="chart12-m2b0aa81841" d="M 0 11.455071 
+C 3.03792 11.455071 5.951824 10.248093 8.099958 8.099958 
+C 10.248093 5.951824 11.455071 3.03792 11.455071 0 
+C 11.455071 -3.03792 10.248093 -5.951824 8.099958 -8.099958 
+C 5.951824 -10.248093 3.03792 -11.455071 0 -11.455071 
+C -3.03792 -11.455071 -5.951824 -10.248093 -8.099958 -8.099958 
+C -10.248093 -5.951824 -11.455071 -3.03792 -11.455071 0 
+C -11.455071 3.03792 -10.248093 5.951824 -8.099958 8.099958 
+C -5.951824 10.248093 -3.03792 11.455071 0 11.455071 
+z
+" style="stroke: #ffffff; stroke-opacity: 0.65"/>
+    </defs>
+    <g clip-path="url(#chart12-pfa7f66a468)">
+     <use xlink:href="#chart12-m2b0aa81841" x="65.774341" y="300.685218" style="fill: #b55243; fill-opacity: 0.65; stroke: #ffffff; stroke-opacity: 0.65"/>
+    </g>
+   </g>
+   <g id="chart12-line2d_22">
+    <path d="M 403.054916 312.24952 
+L 403.054916 11.577656 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #607375; stroke-width: 0.7"/>
+   </g>
+   <g id="chart12-line2d_23">
+    <path d="M 48.910313 185.042193 
+L 757.19952 185.042193 
+" clip-path="url(#chart12-pfa7f66a468)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #607375; stroke-width: 0.7"/>
+   </g>
+   <g id="chart12-text_18">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #607375" x="82.63837" y="46.270564" transform="rotate(-0 82.63837 46.270564)">多數群組尚未形成密集的新轉多訊號</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart12-pfa7f66a468">
+   <rect x="48.910313" y="11.577656" width="708.289207" height="300.671864"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">X：追蹤成分股 CE 多頭比例 × 200 − 100；Y：新轉多訊號密度；泡泡大小：美元成交量。這不是資金淨流入，也不是 GICS 全市場廣度。</div></div><ul class="highlights"><li><strong>相對強：</strong>量子組合趨勢強度 71.4、機器人與工業自動化 64.3、記憶體與儲存 60.0；樣本數不同，不能將這些分數視作可直接買進的 ETF 報酬排名。</li><li><strong>仍偏弱：</strong>AI 運算與半導體 −44.0、AI 雲端與資料中心 −55.6、加密資產 −100.0。本次沒有因熱門題材硬選五檔。</li><li><strong>資安是個別轉強：</strong>企業軟體與資安群組強度 0、新觸發密度 13.6%；HACK 的 C1 表現不代表整個軟體板塊已確認上升。</li></ul></section><details><summary>檢視全部板塊數據</summary><div class="tw"><table class="shipped"><thead><tr><th>追蹤群組</th><th>強度</th><th>新觸發 %</th><th>美元成交量</th></tr></thead><tbody><tr><td>QUANTUM</td><td>71.4</td><td>0</td><td>$0.94B</td></tr><tr><td>ROBOTICS &amp; INDUSTRIAL AUTOMATION</td><td>64.3</td><td>14.3</td><td>$21.23B</td></tr><tr><td>MEMORY &amp; STORAGE</td><td>60</td><td>0</td><td>$41.36B</td></tr><tr><td>AI PLATFORMS &amp; INTERNET</td><td>60</td><td>10</td><td>$42.84B</td></tr><tr><td>DEFENSE &amp; DRONES</td><td>60</td><td>10</td><td>$6.63B</td></tr><tr><td>METALS &amp; MINING</td><td>60</td><td>6.7</td><td>$5.64B</td></tr><tr><td>NUCLEAR &amp; SMR</td><td>42.9</td><td>0</td><td>$1.10B</td></tr><tr><td>GAMING &amp; DIGITAL MEDIA</td><td>20</td><td>15</td><td>$6.93B</td></tr><tr><td>HEALTHCARE &amp; BIOTECH</td><td>20</td><td>22.5</td><td>$22.40B</td></tr><tr><td>CHINA TECH</td><td>12.5</td><td>18.8</td><td>$2.41B</td></tr><tr><td>POWER &amp; GRID</td><td>12</td><td>16</td><td>$12.88B</td></tr><tr><td>SPACE &amp; eVTOL</td><td>9.1</td><td>0</td><td>$12.43B</td></tr><tr><td>ENTERPRISE SOFTWARE &amp; CYBERSECURITY</td><td>0</td><td>13.6</td><td>$32.46B</td></tr><tr><td>FINTECH</td><td>0</td><td>14.3</td><td>$5.45B</td></tr><tr><td>AI SERVERS &amp; HARDWARE</td><td>-14.3</td><td>0</td><td>$5.24B</td></tr><tr><td>NETWORKING &amp; INTERCONNECT</td><td>-20</td><td>0</td><td>$15.29B</td></tr><tr><td>SEMI EQUIPMENT</td><td>-20</td><td>0</td><td>$8.32B</td></tr><tr><td>OPTICAL NETWORKING &amp; PHOTONICS</td><td>-23.1</td><td>0</td><td>$6.66B</td></tr><tr><td>SPORTS BETTING</td><td>-40</td><td>20</td><td>$0.49B</td></tr><tr><td>AI COMPUTE &amp; SEMIS</td><td>-44</td><td>0</td><td>$58.45B</td></tr><tr><td>AI CLOUD &amp; DATA CENTERS</td><td>-55.6</td><td>5.6</td><td>$9.46B</td></tr><tr><td>CRYPTO &amp; DIGITAL ASSETS</td><td>-100</td><td>0</td><td>$6.02B</td></tr></tbody></table></div></details><section><h2>05 · Options／CFTC：不把持倉當即時買盤</h2><hr class="rule"><div class="chart-panel"><div class="plot"><svg role="img" aria-label="Net GEX ($M)" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.186182</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart4-figure_1">
+  <g id="chart4-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart4-axes_1">
+   <g id="chart4-patch_2">
+    <path d="M 54.970625 248.32452 
+L 757.19952 248.32452 
+L 757.19952 7.2 
+L 54.970625 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart4-matplotlib.axis_1">
+    <g id="chart4-xtick_1">
+     <g id="chart4-line2d_1"/>
+     <g id="chart4-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="111.443578" y="265.079833" transform="rotate(-0 111.443578 265.079833)">SPY</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_2">
+     <g id="chart4-line2d_2"/>
+     <g id="chart4-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="209.65741" y="265.079833" transform="rotate(-0 209.65741 265.079833)">QQQ</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_3">
+     <g id="chart4-line2d_3"/>
+     <g id="chart4-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="307.871241" y="265.079833" transform="rotate(-0 307.871241 265.079833)">HACK</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_4">
+     <g id="chart4-line2d_4"/>
+     <g id="chart4-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="406.085072" y="265.079833" transform="rotate(-0 406.085072 265.079833)">DIS</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_5">
+     <g id="chart4-line2d_5"/>
+     <g id="chart4-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="504.298904" y="265.079833" transform="rotate(-0 504.298904 265.079833)">GE</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_6">
+     <g id="chart4-line2d_6"/>
+     <g id="chart4-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="602.512735" y="265.079833" transform="rotate(-0 602.512735 265.079833)">CTAS</text>
+     </g>
+    </g>
+    <g id="chart4-xtick_7">
+     <g id="chart4-line2d_7"/>
+     <g id="chart4-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="700.726567" y="265.079833" transform="rotate(-0 700.726567 265.079833)">PYPL</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart4-matplotlib.axis_2">
+    <g id="chart4-ytick_1">
+     <g id="chart4-line2d_8">
+      <path d="M 54.970625 221.130025 
+L 757.19952 221.130025 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_9"/>
+     <g id="chart4-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="225.507682" transform="rotate(-0 46.970625 225.507682)">0</text>
+     </g>
+    </g>
+    <g id="chart4-ytick_2">
+     <g id="chart4-line2d_10">
+      <path d="M 54.970625 179.303091 
+L 757.19952 179.303091 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_11"/>
+     <g id="chart4-text_9">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="183.680747" transform="rotate(-0 46.970625 183.680747)">200</text>
+     </g>
+    </g>
+    <g id="chart4-ytick_3">
+     <g id="chart4-line2d_12">
+      <path d="M 54.970625 137.476157 
+L 757.19952 137.476157 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_13"/>
+     <g id="chart4-text_10">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="141.853813" transform="rotate(-0 46.970625 141.853813)">400</text>
+     </g>
+    </g>
+    <g id="chart4-ytick_4">
+     <g id="chart4-line2d_14">
+      <path d="M 54.970625 95.649223 
+L 757.19952 95.649223 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_15"/>
+     <g id="chart4-text_11">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="100.026879" transform="rotate(-0 46.970625 100.026879)">600</text>
+     </g>
+    </g>
+    <g id="chart4-ytick_5">
+     <g id="chart4-line2d_16">
+      <path d="M 54.970625 53.822289 
+L 757.19952 53.822289 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_17"/>
+     <g id="chart4-text_12">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="58.199945" transform="rotate(-0 46.970625 58.199945)">800</text>
+     </g>
+    </g>
+    <g id="chart4-ytick_6">
+     <g id="chart4-line2d_18">
+      <path d="M 54.970625 11.995355 
+L 757.19952 11.995355 
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart4-line2d_19"/>
+     <g id="chart4-text_13">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="46.970625" y="16.373011" transform="rotate(-0 46.970625 16.373011)">1000</text>
+     </g>
+    </g>
+    <g id="chart4-text_14">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="16.030938" y="127.76226" transform="rotate(-90 16.030938 127.76226)">Net GEX ($M)</text>
+    </g>
+   </g>
+   <g id="chart4-patch_3">
+    <path d="M 86.89012 221.130025 
+L 135.997036 221.130025 
+L 135.997036 141.900185 
+L 86.89012 141.900185 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_4">
+    <path d="M 185.103952 221.130025 
+L 234.210867 221.130025 
+L 234.210867 39.833394 
+L 185.103952 39.833394 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_5">
+    <path d="M 283.317783 221.130025 
+L 332.424699 221.130025 
+L 332.424699 220.923178 
+L 283.317783 220.923178 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_6">
+    <path d="M 381.531615 221.130025 
+L 430.63853 221.130025 
+L 430.63853 211.49792 
+L 381.531615 211.49792 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_7">
+    <path d="M 479.745446 221.130025 
+L 528.852362 221.130025 
+L 528.852362 203.724178 
+L 479.745446 203.724178 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_8">
+    <path d="M 577.959278 221.130025 
+L 627.066193 221.130025 
+L 627.066193 220.375608 
+L 577.959278 220.375608 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-patch_9">
+    <path d="M 676.173109 221.130025 
+L 725.280025 221.130025 
+L 725.280025 216.456562 
+L 676.173109 216.456562 
+z
+" clip-path="url(#chart4-p94f2a43d65)" style="fill: #27745b"/>
+   </g>
+   <g id="chart4-text_15">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="111.443578" y="133.264178" transform="rotate(-0 111.443578 133.264178)">378.85</text>
+   </g>
+   <g id="chart4-text_16">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="209.65741" y="31.197387" transform="rotate(-0 209.65741 31.197387)">866.89</text>
+   </g>
+   <g id="chart4-text_17">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="307.871241" y="212.287171" transform="rotate(-0 307.871241 212.287171)">0.99</text>
+   </g>
+   <g id="chart4-text_18">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="406.085072" y="202.861913" transform="rotate(-0 406.085072 202.861913)">46.06</text>
+   </g>
+   <g id="chart4-text_19">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="504.298904" y="195.088171" transform="rotate(-0 504.298904 195.088171)">83.23</text>
+   </g>
+   <g id="chart4-text_20">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="602.512735" y="211.739601" transform="rotate(-0 602.512735 211.739601)">3.61</text>
+   </g>
+   <g id="chart4-text_21">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="700.726567" y="207.820555" transform="rotate(-0 700.726567 207.820555)">22.35</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart4-p94f2a43d65">
+   <rect x="54.970625" y="7.2" width="702.228895" height="241.12452"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">11/30 收盤期權鏈估算；單位：標的價格變動 1% 的美元 delta exposure，百萬美元。正負不是方向保證。</div></div><div class="tw"><table class="shipped"><thead><tr><th>標的</th><th>Net GEX $M</th><th>模型 flip</th><th>Put／Call OI</th><th>最大 Call／Put OI 履約價</th></tr></thead><tbody><tr><td>SPY</td><td>+378.85</td><td>733.35</td><td>1.29</td><td>775／650</td></tr><tr><td>QQQ</td><td>+866.89</td><td>659.75</td><td>1.12</td><td>700／580</td></tr><tr><td>HACK</td><td>+0.99</td><td>無可靠單一 flip</td><td>0.23</td><td>130／110</td></tr><tr><td>DIS</td><td>+46.06</td><td>無可靠單一 flip</td><td>0.32</td><td>150／120</td></tr><tr><td>GE</td><td>+83.23</td><td>293.07</td><td>0.30</td><td>360／300</td></tr><tr><td>CTAS</td><td>+3.61</td><td>無可靠單一 flip</td><td>0.50</td><td>210／220</td></tr><tr><td>PYPL</td><td>+22.35</td><td>53.95</td><td>0.55</td><td>60／50</td></tr></tbody></table></div><ul class="highlights"><li><strong>模型假設：</strong>資料用 Call gamma 正、Put gamma 負，假設交易商的 gamma 方向。未直接觀測交易商真實部位，不能據此聲稱有人在大量買 Call。</li><li><strong>時效限制：</strong>SPY／QQQ 聚合鏈仍包含 11/30 到期合約；報告只將它視為昨收背景，未用 flip 733.35／659.75 作為今天進場門檻。OI 不是逐筆成交，缺少即時 bid／ask、IV Rank 與主動買賣方向，不設精確選擇權合約策略。</li></ul><div class="chart-panel"><div class="plot"><svg role="img" aria-label="E-mini S&amp;P 500 淨口數" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 764.39952 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T22:11:13.256158</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="chart5-figure_1">
+  <g id="chart5-patch_1">
+   <path d="M 0 274.79952 
+L 764.39952 274.79952 
+L 764.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="chart5-axes_1">
+   <g id="chart5-patch_2">
+    <path d="M 49.56 248.32452 
+L 757.19952 248.32452 
+L 757.19952 18.955313 
+L 49.56 18.955313 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="chart5-matplotlib.axis_1">
+    <g id="chart5-xtick_1">
+     <g id="chart5-line2d_1"/>
+     <g id="chart5-text_1">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="146.056298" y="265.079833" transform="rotate(-0 146.056298 265.079833)">資產管理人</text>
+     </g>
+    </g>
+    <g id="chart5-xtick_2">
+     <g id="chart5-line2d_2"/>
+     <g id="chart5-text_2">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="403.37976" y="265.079833" transform="rotate(-0 403.37976 265.079833)">槓桿基金</text>
+     </g>
+    </g>
+    <g id="chart5-xtick_3">
+     <g id="chart5-line2d_3"/>
+     <g id="chart5-text_3">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="660.703222" y="265.079833" transform="rotate(-0 660.703222 265.079833)">交易商</text>
+     </g>
+    </g>
+   </g>
+   <g id="chart5-matplotlib.axis_2">
+    <g id="chart5-ytick_1">
+     <g id="chart5-line2d_4">
+      <path d="M 49.56 237.883298 
+L 757.19952 237.883298 
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart5-line2d_5"/>
+     <g id="chart5-text_4">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.56" y="242.260954" transform="rotate(-0 41.56 242.260954)">-1.0</text>
+     </g>
+    </g>
+    <g id="chart5-ytick_2">
+     <g id="chart5-line2d_6">
+      <path d="M 49.56 188.866696 
+L 757.19952 188.866696 
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart5-line2d_7"/>
+     <g id="chart5-text_5">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.56" y="193.244352" transform="rotate(-0 41.56 193.244352)">-0.5</text>
+     </g>
+    </g>
+    <g id="chart5-ytick_3">
+     <g id="chart5-line2d_8">
+      <path d="M 49.56 139.850094 
+L 757.19952 139.850094 
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart5-line2d_9"/>
+     <g id="chart5-text_6">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.56" y="144.22775" transform="rotate(-0 41.56 144.22775)">0.0</text>
+     </g>
+    </g>
+    <g id="chart5-ytick_4">
+     <g id="chart5-line2d_10">
+      <path d="M 49.56 90.833493 
+L 757.19952 90.833493 
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart5-line2d_11"/>
+     <g id="chart5-text_7">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.56" y="95.211149" transform="rotate(-0 41.56 95.211149)">0.5</text>
+     </g>
+    </g>
+    <g id="chart5-ytick_5">
+     <g id="chart5-line2d_12">
+      <path d="M 49.56 41.816891 
+L 757.19952 41.816891 
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: none; stroke: #e1e6df; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="chart5-line2d_13"/>
+     <g id="chart5-text_8">
+      <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #607375" x="41.56" y="46.194547" transform="rotate(-0 41.56 46.194547)">1.0</text>
+     </g>
+    </g>
+    <g id="chart5-text_9">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #607375" x="15.955313" y="133.639916" transform="rotate(-90 15.955313 133.639916)">E-mini S&amp;P 500 淨口數</text>
+    </g>
+    <g id="chart5-text_10">
+     <text style="font-size: 11px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #607375" x="49.56" y="15.955313" transform="rotate(-0 49.56 15.955313)">1e6</text>
+    </g>
+   </g>
+   <g id="chart5-patch_3">
+    <path d="M 81.725433 139.850094 
+L 210.387164 139.850094 
+L 210.387164 49.997762 
+L 81.725433 49.997762 
+z
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: #27745b"/>
+   </g>
+   <g id="chart5-patch_4">
+    <path d="M 339.048895 139.850094 
+L 467.710625 139.850094 
+L 467.710625 162.636638 
+L 339.048895 162.636638 
+z
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: #b55243"/>
+   </g>
+   <g id="chart5-patch_5">
+    <path d="M 596.372356 139.850094 
+L 725.034087 139.850094 
+L 725.034087 222.455812 
+L 596.372356 222.455812 
+z
+" clip-path="url(#chart5-p3cd1e4c851)" style="fill: #b55243"/>
+   </g>
+   <g id="chart5-text_11">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="146.056298" y="41.671105" transform="rotate(-0 146.056298 41.671105)">916,550</text>
+   </g>
+   <g id="chart5-text_12">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="403.37976" y="176.632045" transform="rotate(-0 403.37976 176.632045)">-232,437</text>
+   </g>
+   <g id="chart5-text_13">
+    <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #173b42" x="660.703222" y="236.451219" transform="rotate(-0 660.703222 236.451219)">-842,630</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="chart5-p3cd1e4c851">
+   <rect x="49.56" y="18.955313" width="707.63952" height="229.369208"/>
+  </clipPath>
+ </defs>
+</svg>
+</div><div class="chart-caption">CFTC TFF 期貨淨部位（多 − 空）；僅 E-mini S&P 500，不與合併口徑或 Micro 重複相加。</div></div><div class="tw"><table class="shipped"><thead><tr><th>類別</th><th>11/24 淨口數</th><th>相較 11/17 淨變化</th></tr></thead><tbody><tr><td>資產管理人</td><td>916,550</td><td>+21,501</td></tr><tr><td>槓桿基金</td><td>-232,437</td><td>+2,541</td></tr><tr><td>交易商</td><td>-842,630</td><td>-55,254</td></tr></tbody></table></div><p class="lede"><a href="https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if">CFTC 原始系列</a>由 P1Research 取得，持倉日 2026-11-24。資產管理人偏多、槓桿基金仍淨空但淨空略減；週頻背景不能替代 12/1 當日流向，也不推斷未觀測到的避險目的。</p></section><section><h2>06 · 事件時程：全部換算台灣時間</h2><hr class="rule"><div class="tw"><table class="shipped"><thead><tr><th>台灣時間</th><th>事件</th><th>執行方式</th></tr></thead><tbody><tr><td>12/1 22:30</td><td>美股常規盤開盤（09:30 ET）</td><td>先觀察，不在第一段波動下單。</td></tr><tr><td>12/1 23:00</td><td>10 月 JOLTS（10:00 ET，BLS）</td><td>23:15 後才評估 Market Gate 與個股條件。</td></tr><tr><td>12/2（美國 12/1 財報日）</td><td>P1 列 MRVL、MDB、CRDO；盤前／盤後未核實</td><td>不猜發布時刻；關注相關產業波動。</td></tr><tr><td>12/3（美國 12/2 財報日）</td><td>P1 列 NTSK、CRM、SNOW；盤前／盤後未核實</td><td>HACK 的 NTSK 曝險需再核對公司公告。</td></tr><tr><td>12/4 21:30</td><td>11 月非農就業（08:30 ET，BLS）</td><td>報告的未成交進場價已於 12/3 美股收盤失效；持倉另評估事件風險。</td></tr><tr><td>12/10 03:00／03:30</td><td>FOMC 決策／記者會（美國 12/9 14:00／14:30 ET）</td><td>本次不預設升降息；最遲美國 12/8 收盤先退出未完成的短線部位。</td></tr><tr><td>12/10 21:30</td><td>11 月 CPI（08:30 ET，BLS）</td><td>在 FOMC 後，不將它當成會前已知資料。</td></tr><tr><td>12/17（美國日期、時間未確認）</td><td>P1 預估 CTAS 財報；非官方已確認日</td><td>不持倉跨事件；以公司最新公告優先。</td></tr></tbody></table></div><p class="lede">日曆：<a href="https://www.bls.gov/schedule/2026/">BLS 官方</a>、<a href="https://www.federalreserve.gov/newsevents/2026-december.htm">Fed 官方</a>；公司事件為 P1Research 行事曆快照。<a href="https://www.cintas.com/investors/financial-reports/">Cintas 已查官方頁</a>仍以 FY2027 Q1 資料為主，故 12/17 只標為預估，不宣稱已公告。財報日期未查得不等於沒有事件。</p></section><section><h2>07 · 倉位與真正執行方式</h2><hr class="rule"><ul class="highlights"><li><strong>本次風險預算：</strong>DIS／PYPL 每筆最多淨值 0.25%；CTAS 0.20%；HACK／GE 0.15%。同時最多 2 筆，初始風險合計 ≤ 0.50%，總持倉市值 ≤ 淨值 20%，每檔市值 ≤ 10%。這是本次建議，不假設你的帳戶金額或已有部位。</li><li><strong>股數公式：</strong>取 floor〔min(帳戶淨值 × 單筆風險比例 ÷（實際買價 − 停損）, 帳戶淨值 × 10% ÷ 實際買價)〕，再檢查總市值與總風險限制。滑價、費用與跳空可能使實際損失超過計畫值；若算出 0 股就不做。</li><li><strong>成交後：</strong>立即設保護停損，不向下放寬、不攤平。3 個完整交易日仍未達 +1R 且無法維持 VWAP／上升結構，取消等待、退出；最長 10 個交易日，且最遲 12/8 美股收盤前退出，不跨這次 FOMC。</li><li><strong>每日停止條件：</strong>當天兩筆停損或實現虧損達帳戶 0.50%，停止新交易。HACK／GE 用較窄的戰術停損，常見日波動就可能掃出，因此不增加倉位補償。</li><li><strong>RVOL 的正確用法：</strong>全天 RVOL 比較整日成交量；盤中需用同一時刻、同長交易日的累積成交量比較，並排除 11/27 提早收盤造成的扭曲。沒有可靠同時段 RVOL 就維持觀望，不能用收盤後數字事前確認。</li><li><strong>實際優先順序：</strong>先檢查 DIS 的突破品質；HACK／GE 只等回測；CTAS 等賣壓確實消退；PYPL 等 60.87 整個箱頂突破。不因清單有五檔就降低條件。</li></ul></section><section><h2>08 · 資料品質與可重算來源</h2><hr class="rule"><div class="tw"><table class="shipped"><thead><tr><th>資料</th><th>本次時點／限制</th></tr></thead><tbody><tr><td>P1Research：bars</td><td>2026-09-01 至 2026-11-30；策略高低與價格報酬統一採日線。</td></tr><tr><td>P1Research：cycle／volatility</td><td>11/30 收盤模型；C1＝短中期 EMA 多頭排列，C4＝中期空頭排列；CE＝跟隨波動的移動停損，不是公司價值。</td></tr><tr><td>SPY 報價差異</td><td>quote 731.66、cycle 731.88、bars 732.92。未查明差異原因；圖表用 bars，均線標示模型原值，不宣稱已獨立重算全部指標。</td></tr><tr><td>IWM 報價差異</td><td>quote／cycle 273.40，bars 273.60。交易前須用券商確認昨高低與商品調整口徑。</td></tr><tr><td>五檔價格</td><td>本次五檔 quote 與 bars 收盤一致；HACK 另與 Amplify 官方 128.47 核對一致。</td></tr><tr><td>P1Research：options／social／COT</td><td>期權截至 11/30；X 樣本至 12/1 21:51 台灣時間；COT 持倉日 11/24。不是同步即時流。</td></tr><tr><td>資料不足</td><td>沒有本次盤中 VWAP、同時段 RVOL、已驗證即時期權 bid／ask、IV Rank、策略回測勝率；不補造。</td></tr><tr><td>交易規則</td><td>進場區間、停損緩衝、退出價、風險上限均為本次分析判斷；已觀測數據與分析規則分開標示。</td></tr></tbody></table></div><p><a href="data/2026-12-01.json">下載本次價格、指標與策略依據 JSON</a> · <a href="https://amplifyetfs.com/HACK/">Amplify</a> · <a href="https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if">CFTC</a> · <a href="https://www.bls.gov/schedule/2026/">BLS</a> · <a href="https://www.federalreserve.gov/newsevents/2026-december.htm">Federal Reserve</a> · <a href="https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-01/">Reuters</a></p><p class="lede">本次使用 P1Research report_trading_brief、report_ticker_deep_dive、bars、cycle、earnings_calendar、report_options_flow、cftc_cot。剔除歷史推薦回顧與沿用指令，重新建立五套條件式策略。交易資料有延遲與修訂可能，未經券商核實不執行。</p></section><footer>結論：先確認大盤與個股，再用小風險試單。五套條件都沒達成，今天就不交易。<br>2026-12-01 · 僅供研究與風險規劃，不保證獲利。</footer></div><a class="backtop" href="#top" aria-label="返回頁首">↑ 頁首</a></body></html>
