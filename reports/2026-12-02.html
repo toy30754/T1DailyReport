@@ -1,0 +1,2936 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>2026-12-02｜TSLA 410C 與 NVDA 160C 持倉管理：獲利保護、事件退出與到期損益</title><meta name="description" content="重新研究 TSLA 12/18 410 Call 與 NVDA 12/7 160 Call；成本單位假設、12/1 報價核對、續抱與退出條件、台灣時間事件表、Greeks、到期損益與離線試算。TSLA 保護獲利，NVDA 優先降風險。"><meta name="color-scheme" content="light"><link rel="canonical" href="https://uysa247.icu/reports/2026-12-02.html"><style>
+:root{--ink:#172e3d;--muted:#64737e;--green:#1e786b;--red:#b54b43;--gold:#bc8439;--line:#dce4e6;--paper:#f3f5f3}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.85 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","Microsoft JhengHei",sans-serif}main{max-width:1120px;margin:auto;padding:40px 38px 64px}a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}header{border-bottom:1px solid var(--line);padding:0 0 34px;margin-bottom:26px}.back{font-size:13px}.eyebrow{font-size:11px;letter-spacing:2px;margin:40px 0 18px;color:var(--muted);font-weight:700}h1{font-size:clamp(40px,6.4vw,72px);line-height:1.15;letter-spacing:-2px;margin:0 0 26px;font-weight:760}.deck{font-size:clamp(18px,2.2vw,23px);line-height:1.7;margin-bottom:20px}.meta{font-size:12px;color:var(--muted)}h2{font-size:28px;line-height:1.45;letter-spacing:-.6px;margin:7px 0 20px}h3{font-size:20px;line-height:1.5;margin:10px 0 15px}p{margin:12px 0}strong{font-weight:730}section{padding:40px 0 30px;border-bottom:1px solid var(--line);scroll-margin-top:20px}.kicker{font-size:11px;letter-spacing:1.5px;color:var(--green);font-weight:750}.notice{padding:20px 23px;background:#fff8eb;border:1px solid #ebd5ac;border-radius:12px;font-size:14px}nav{display:flex;gap:10px 20px;flex-wrap:wrap;padding:20px 0 0;font-size:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two>*{min-width:0}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:25px}.green{border-top:4px solid var(--green)}.red{border-top:4px solid var(--red)}.tag{font-size:12px;letter-spacing:.7px;color:var(--muted);font-weight:700}.card p{font-size:15px}.callout{border-left:3px solid var(--gold);padding:17px 21px;background:#fff9ef;border-radius:0 9px 9px 0;margin:24px 0}.small,figcaption{font-size:12px;color:var(--muted);line-height:1.8}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff;margin:18px 0}table{border-collapse:collapse;width:100%;font-size:13px;line-height:1.8;text-align:left}th,td{padding:14px 16px;vertical-align:top;border-bottom:1px solid #e8ecee}th{background:#eaf0ed;font-weight:700;font-size:12px;color:#3b555b}tbody tr:last-child td{border-bottom:0}td:first-child{font-weight:650}table code{font-size:11px;white-space:nowrap}figure{margin:24px 0;background:white;border:1px solid var(--line);padding:20px 20px 14px;border-radius:12px}figure svg{width:100%;height:auto;display:block}figcaption{margin-top:10px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}.metrics>div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}.metrics span,.metrics small{display:block;font-size:11px;color:var(--muted)}.metrics strong{display:block;font-size:28px;letter-spacing:-.7px;color:var(--green);line-height:1.5}.src{font-size:11px;vertical-align:super;margin-left:3px}li{margin:10px 0}.steps{padding-left:24px}.steps li{padding-left:7px;margin:20px 0}.sources{font-size:12px;overflow-wrap:anywhere;padding-left:24px}.sources li{scroll-margin-top:22px}footer{font-size:12px;color:var(--muted);margin-top:35px}.inputgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}label{font-size:12px;color:var(--muted)}input{display:block;width:100%;min-width:0;border:1px solid #b8c9c8;padding:11px 10px;border-radius:7px;margin-top:6px;background:#fafcfb;color:var(--ink);font:inherit;font-size:15px}input:focus{outline:2px solid var(--green);outline-offset:2px}.result{padding:15px;margin-top:20px;border-radius:8px;background:#eef5f2}.result p{font-size:13px;margin:5px 0}.result .loss{color:var(--red)}.result .gain{color:var(--green)}
+@media(max-width:760px){main{padding:24px 19px 45px}.two{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}h1{letter-spacing:-1.5px}h2{font-size:24px}.eyebrow{margin-top:28px}.card{padding:20px}section{padding-top:30px}th,td{padding:11px 12px}table{min-width:600px}.two table{min-width:360px}figure{padding:12px 8px}.notice{padding:17px}.inputgrid{gap:12px}.table-wrap{border-radius:8px}}
+@media print{body{background:white;font-size:11pt}main{max-width:none;padding:0}nav,.back,.calc{display:none}h1{font-size:32pt}h2{font-size:20pt}section{break-inside:auto}figure,.card,tr{break-inside:avoid}.two{display:block}.card{margin:12px 0}a{color:inherit}.table-wrap{overflow:visible}table{min-width:0!important;font-size:9pt}.metrics{grid-template-columns:repeat(4,1fr)}}
+</style></head><body><main><header><a class="back" href="/">← 返回文章列表</a><div class="eyebrow">T1 DAILY REPORT · P1RESEARCH · POSITION REVIEW</div><h1>兩筆 Call，<br>兩種退出節奏。</h1><p class="deck">TSLA 12/18 410C：保護獲利。<br>NVDA 12/7 160C：優先降低事件與時間風險。</p><div class="meta">2026 年 12 月 2 日 · 台灣盤前報告<br>製作：2026/12/02 21:40（UTC+8）｜主要價格基準：美東 12/1 收盤｜非即時報價</div></header>
+<div class="notice"><strong>本次重新分析，只採用你提供的這兩筆部位。</strong>成本暫解讀為各 1 口標準美式買權、每口 100 股：TSLA 總支出 US$1,796；NVDA 總支出 US$300。口數、幣別、成交日期及費用尚未確認；如果數字是整筆多口成本，後面的每口損益與損平價必須重算。未採用過去持倉、帳戶淨值或風險偏好。</div>
+<nav aria-label="報告目錄"><a href="#decision">先看決策</a><a href="#holdings">部位核對</a><a href="#tsla">TSLA 策略</a><a href="#nvda">NVDA 策略</a><a href="#calendar">事件時間表</a><a href="#calculator">損益試算</a><a href="#sources">來源與限制</a></nav>
+<section id="decision"><div class="kicker">01 / DECISION</div><h2>TSLA 留強、設防守；NVDA 先處理。</h2><div class="two"><article class="card green"><div class="tag">TSLA · 有條件續抱</div><h3>保護已出現的價格優勢</h3><p>日線 C1 上升趨勢、股價站上主要均線，兩筆之中相對較強。但 12/3 股東會就在眼前，不能只因為 12/18 才到期就一路抱。</p><p><strong>權利金 22.00</strong> 是暫定獲利保護觸發；<strong>26.94</strong> 是第一落袋價。只有 1 口時，基準方案到第一目標即全部平倉。</p></article><article class="card red"><div class="tag">NVDA · 優先退出</div><h3>短天期不適合等慢慢修復</h3><p>12/7 到期合約確實存在；但目前仍是價外 Call、中期 C4 下降趨勢。CE 剛轉多只是短線改善，還不足以抵消聽證會與時間耗損。</p><p><strong>我的基準建議：今晚正常交易時段優先平倉。</strong>不把回到成本 3.00 當成必須等到的賣價，不加碼攤平。</p></article></div><p class="small">以上是研究建議，沒有代為下單。所有價位是管理觸發，不是保證成交價；開盤若已跳過觸發價，依當時可成交報價處理，不等待反彈補回舊價格。</p></section>
+<section id="holdings"><div class="kicker">02 / POSITION CHECK</div><h2>先把成本、價格與到期損益分清楚。</h2><div class="table-wrap"><table><thead><tr><th>項目</th><th>TSLA 410 Call</th><th>NVDA 160 Call</th></tr></thead><tbody><tr><td>完整合約</td><td>TSLA 2026-12-18 410C</td><td>NVDA 2026-12-07 160C</td></tr><tr><td>P1 合約代碼</td><td><code>O:TSLA261218C00410000</code></td><td><code>O:NVDA261207C00160000</code></td></tr><tr><td>合約規格</td><td>美式／100 股／每口</td><td>美式／100 股／每口</td></tr><tr><td>你提供的進場價</td><td>1,796（單位待確認）</td><td>300（單位待確認）</td></tr><tr><td>本報告假設的每股權利金成本</td><td>17.96</td><td>3.00</td></tr><tr><td>12/1 標的收盤</td><td>424.46</td><td>156.67</td></tr><tr><td>P1 last_price／previous_close</td><td>26.00（不是現價）</td><td>3.58（不是現價）</td></tr><tr><td>用 P1 舊價試算每口損益</td><td>+804／+44.77%</td><td>+58／+19.33%</td></tr><tr><td>另一來源 12/1 Bid／Ask</td><td>25.20／26.25 <a class="src" href="#S2">[2]</a></td><td>3.60／3.75 <a class="src" href="#S3">[3]</a></td></tr><tr><td>另一來源 12/1 Last</td><td>26.00</td><td>3.70，與 P1 的 3.58 不同</td></tr><tr><td>以另一來源舊 Bid 試算</td><td>+724／+40.31%（非現時可成交）</td><td>+60／+20.00%（非現時可成交）</td></tr><tr><td>到期損平股價（不計費用）</td><td>427.96 = 410 + 17.96</td><td>163.00 = 160 + 3.00</td></tr><tr><td>相對 12/1 收盤，到期損平還差</td><td>+0.82%</td><td>+4.04%</td></tr><tr><td>12/2 至到期的日曆日差</td><td>16 天</td><td>5 天</td></tr><tr><td>期權本身最大原始虧損</td><td>1,796／口 + 費用</td><td>300／口 + 費用</td></tr></tbody></table></div><div class="callout"><strong>上表不是你的即時帳戶損益。</strong>P1 沒有給本次合約的即時 Bid／Ask，且 NVDA 的 Last、OI 與另一來源不一致；無法確認同一時間的可賣價格。今晚以券商顯示的正確合約、持倉成本、Bid／Ask 與實際成交為準。</div><p>在各 1 口的假設下，原始權利金共 <strong>US$2,096</strong>，TSLA 占 85.69%。用 P1 舊價相加的部位參考價值為 US$2,958；繼續持有可能流失的還包含浮盈，不只原始成本。沒有帳戶淨值，因此不宣稱這是安全的資金比例。</p><p>到期前只要平倉價高於買入成本，就可能獲利，<strong>不必等股價到達 427.96 或 163</strong>。這兩個數字只適用於到期損平。<a class="src" href="#S10">[10]</a></p></section>
+<section id="market"><div class="kicker">03 / MARKET GATE</div><h2>大盤正在反彈，趨勢修復仍未完成。</h2><div class="table-wrap"><table><thead><tr><th>標的</th><th>P1 12/1 價格</th><th>日線階段／CE</th><th>EMA20／EMA40</th><th>對既有 Call 的意義</th></tr></thead><tbody><tr><td>SPY</td><td>738.95</td><td>C4／多頭</td><td>735.80／745.55</td><td>站回 EMA20；仍未越過 EMA40</td></tr><tr><td>QQQ</td><td>670.12</td><td>C4／多頭</td><td>664.16／681.58</td><td>短線改善，仍在 EMA200 680.67 下方</td></tr><tr><td>SOXX</td><td>144.86</td><td>C4／多頭</td><td>143.08／152.50</td><td>12/1 強彈 5.04%；中期均線仍偏弱</td></tr></tbody></table></div><p>Reuters 的 12/2 07:13 ET（台灣 20:13）盤前快照指出 Nasdaq 100 期貨約 −0.71%、NVDA 約 −1.7%、SOXX 約 −2.9%。這是早於報告的新聞快照，不是現在報價；它提醒我們不能用昨天的反彈直接推定今晚續漲。<a class="src" href="#S8">[8]</a></p><div class="two"><div class="card"><h3>續抱的環境條件</h3><p>正常交易時段，QQQ 的 15 分 K 收在 <strong>664.16 上方</strong>、SPY 在 <strong>735.80 上方</strong>，兩者都站在券商顯示的當日 VWAP 上；NVDA 另觀察 SOXX 是否守住 143.08。條件成立只是允許評估續抱，不是保證上漲。</p></div><div class="card"><h3>風險升級條件</h3><p>QQQ 15 分 K 跌破 <strong>659.50</strong>（12/1 低點），或 SPY 跌破 <strong>733.44</strong>：不再擴張這兩筆多頭曝險，優先處理 NVDA。個別期權的退出觸發先到，就先執行，不能等大盤救援。</p></div></div><p class="small">P1 SPY quote 738.95／bars 739.05；QQQ quote 670.12335／bars 670.01 有小幅差異。本表採 quote，圖表採 bars；均線沿用 cycle 快照，未用不同收盤值重算。日線 bars 的 vwap 欄未採用為盤中 VWAP。</p></section>
+<section id="tsla"><div class="kicker">04 / TSLA</div><h2>410 Call：趨勢較強，先把獲利變成可保留的成果。</h2><div class="metrics"><div><span>12/1 收盤</span><strong>424.46</strong><small>+2.59%</small></div><div><span>日線趨勢</span><strong>C1</strong><small>CE 多頭</small></div><div><span>RVOL</span><strong>0.96×</strong><small>不是放量確認</small></div><div><span>ATR10</span><strong>19.75</strong><small>約股價 4.65%</small></div></div><figure><svg role="img" aria-label="TSLA 日收盤走勢與 12/1 關鍵價位；均線為當日固定快照" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.200019 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.002671</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c1-figure_1">
+  <g id="c1-patch_1">
+   <path d="M 0 274.79952 
+L 685.200019 274.79952 
+L 685.200019 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c1-axes_1">
+   <g id="c1-patch_2">
+    <path d="M 45.1 250.34952 
+L 564.682862 250.34952 
+L 564.682862 31.87125 
+L 45.1 31.87125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c1-matplotlib.axis_1">
+    <g id="c1-xtick_1">
+     <g id="c1-line2d_1"/>
+     <g id="c1-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="50.93801" y="265.308895" transform="rotate(-0 50.93801 265.308895)">10/01</text>
+     </g>
+    </g>
+    <g id="c1-xtick_2">
+     <g id="c1-line2d_2"/>
+     <g id="c1-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="144.346165" y="265.308895" transform="rotate(-0 144.346165 265.308895)">10/13</text>
+     </g>
+    </g>
+    <g id="c1-xtick_3">
+     <g id="c1-line2d_3"/>
+     <g id="c1-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="237.75432" y="265.308895" transform="rotate(-0 237.75432 265.308895)">10/23</text>
+     </g>
+    </g>
+    <g id="c1-xtick_4">
+     <g id="c1-line2d_4"/>
+     <g id="c1-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="342.838494" y="265.308895" transform="rotate(-0 342.838494 265.308895)">11/05</text>
+     </g>
+    </g>
+    <g id="c1-xtick_5">
+     <g id="c1-line2d_5"/>
+     <g id="c1-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="436.246649" y="265.308895" transform="rotate(-0 436.246649 265.308895)">11/17</text>
+     </g>
+    </g>
+    <g id="c1-xtick_6">
+     <g id="c1-line2d_6"/>
+     <g id="c1-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="541.330823" y="265.308895" transform="rotate(-0 541.330823 265.308895)">12/01</text>
+     </g>
+    </g>
+   </g>
+   <g id="c1-matplotlib.axis_2">
+    <g id="c1-ytick_1">
+     <g id="c1-line2d_7">
+      <path d="M 45.1 249.359708 
+L 564.682862 249.359708 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c1-line2d_8"/>
+     <g id="c1-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="253.339396" transform="rotate(-0 38.1 253.339396)">340</text>
+     </g>
+    </g>
+    <g id="c1-ytick_2">
+     <g id="c1-line2d_9">
+      <path d="M 45.1 200.898903 
+L 564.682862 200.898903 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c1-line2d_10"/>
+     <g id="c1-text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="204.878591" transform="rotate(-0 38.1 204.878591)">360</text>
+     </g>
+    </g>
+    <g id="c1-ytick_3">
+     <g id="c1-line2d_11">
+      <path d="M 45.1 152.438098 
+L 564.682862 152.438098 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c1-line2d_12"/>
+     <g id="c1-text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="156.417786" transform="rotate(-0 38.1 156.417786)">380</text>
+     </g>
+    </g>
+    <g id="c1-ytick_4">
+     <g id="c1-line2d_13">
+      <path d="M 45.1 103.977293 
+L 564.682862 103.977293 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c1-line2d_14"/>
+     <g id="c1-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="107.956981" transform="rotate(-0 38.1 107.956981)">400</text>
+     </g>
+    </g>
+    <g id="c1-ytick_5">
+     <g id="c1-line2d_15">
+      <path d="M 45.1 55.516488 
+L 564.682862 55.516488 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c1-line2d_16"/>
+     <g id="c1-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="59.496176" transform="rotate(-0 38.1 59.496176)">420</text>
+     </g>
+    </g>
+    <g id="c1-text_12">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.159375" y="141.110385" transform="rotate(-90 15.159375 141.110385)">股價 USD</text>
+    </g>
+   </g>
+   <g id="c1-line2d_17">
+    <path d="M 50.93801 215.17061 
+L 62.614029 175.238907 
+L 74.290048 155.515359 
+L 85.966068 150.790431 
+L 97.642087 157.744556 
+L 109.318107 164.553299 
+L 120.994126 145.895889 
+L 132.670145 157.211487 
+L 144.346165 163.996 
+L 156.022184 183.549935 
+L 167.698203 194.986685 
+L 179.374223 213.692556 
+L 191.050242 181.369199 
+L 202.726261 167.679021 
+L 214.402281 136.761028 
+L 226.0783 165.570976 
+L 237.75432 171.289351 
+L 249.430339 124.28237 
+L 261.106358 85.901413 
+L 272.782378 93.752063 
+L 284.458397 95.98126 
+L 296.134416 104.437671 
+L 307.810436 94.721279 
+L 319.486455 107.611854 
+L 331.162475 139.862519 
+L 342.838494 240.41869 
+L 354.514513 205.211915 
+L 366.190533 157.163027 
+L 377.866552 152.971167 
+L 389.542571 126.172342 
+L 401.218591 110.156046 
+L 412.89461 127.674627 
+L 424.57063 153.068089 
+L 436.246649 152.171564 
+L 447.922668 143.424388 
+L 459.598688 165.982893 
+L 471.274707 235.257614 
+L 482.950726 139.208298 
+L 494.626746 141.09827 
+L 506.302765 152.098873 
+L 517.978784 103.977293 
+L 529.654804 70.708951 
+L 541.330823 44.709729 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke: #1e786b; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="c1-line2d_18">
+    <path d="M 45.1 41.80208 
+L 564.682862 41.80208 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #bc8439; stroke-width: 0.9"/>
+   </g>
+   <g id="c1-line2d_19">
+    <path d="M 45.1 72.162775 
+L 564.682862 72.162775 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b54b43; stroke-width: 0.9"/>
+   </g>
+   <g id="c1-line2d_20">
+    <path d="M 45.1 131.963408 
+L 564.682862 131.963408 
+" clip-path="url(#c1-p253d1ee9c7)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64737e; stroke-width: 0.9"/>
+   </g>
+   <g id="c1-PathCollection_1">
+    <defs>
+     <path id="c1-ma83dcb94bc" d="M 0 2.738613 
+C 0.726289 2.738613 1.422928 2.450055 1.936492 1.936492 
+C 2.450055 1.422928 2.738613 0.726289 2.738613 0 
+C 2.738613 -0.726289 2.450055 -1.422928 1.936492 -1.936492 
+C 1.422928 -2.450055 0.726289 -2.738613 0 -2.738613 
+C -0.726289 -2.738613 -1.422928 -2.450055 -1.936492 -1.936492 
+C -2.450055 -1.422928 -2.738613 -0.726289 -2.738613 0 
+C -2.738613 0.726289 -2.450055 1.422928 -1.936492 1.936492 
+C -1.422928 2.450055 -0.726289 2.738613 0 2.738613 
+z
+" style="stroke: #172e3d"/>
+    </defs>
+    <g clip-path="url(#c1-p253d1ee9c7)">
+     <use xlink:href="#c1-ma83dcb94bc" x="541.330823" y="44.709729" style="fill: #172e3d; stroke: #172e3d"/>
+    </g>
+   </g>
+   <g id="c1-text_13">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="45.1" y="16.87125" transform="rotate(-0 45.1 16.87125)">TSLA · 10/1–12/1 收盤價（43 個交易日）</text>
+   </g>
+   <g id="c1-legend_1">
+    <g id="c1-line2d_21">
+     <path d="M 577.528691 43.311719 
+L 586.028691 43.311719 
+L 594.528691 43.311719 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #bc8439; stroke-width: 0.9"/>
+    </g>
+    <g id="c1-text_14">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="46.286719" transform="rotate(-0 601.328691 46.286719)">12/1 高點 425.66</text>
+    </g>
+    <g id="c1-line2d_22">
+     <path d="M 577.528691 56.274219 
+L 586.028691 56.274219 
+L 594.528691 56.274219 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b54b43; stroke-width: 0.9"/>
+    </g>
+    <g id="c1-text_15">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="59.249219" transform="rotate(-0 601.328691 59.249219)">12/1 低點 413.13</text>
+    </g>
+    <g id="c1-line2d_23">
+     <path d="M 577.528691 69.236719 
+L 586.028691 69.236719 
+L 594.528691 69.236719 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64737e; stroke-width: 0.9"/>
+    </g>
+    <g id="c1-text_16">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="72.211719" transform="rotate(-0 601.328691 72.211719)">EMA20 快照 388.45</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c1-p253d1ee9c7">
+   <rect x="45.1" y="31.87125" width="519.582862" height="218.47827"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>固定橫線是 12/1 的參考價位與均線快照，不是整段歷史均線。資料：P1 bars／cycle。</figcaption></figure><p>TSLA 收在 12/1 高點 425.66 附近，EMA5／20／40 為 404.87／388.45／382.62，短中長 MACD 柱體皆正。優點是方向明確；不足是 RVOL 0.96，且收盤已高於布林上緣 422.63，短線追價與回吐風險都高。</p><p>最新銷量消息顯示 11 月中國製造車銷量 85,729 輛，年減 1.1%、月增 26.4%；訊息偏混合，不能只挑對 Call 有利的一面。股東會可能帶來跳空及事件後 IV 回落；合併傳聞不當成已宣布交易。<a class="src" href="#S9">[9]</a><a class="src" href="#S5">[5]</a></p><div class="table-wrap"><table><thead><tr><th>情境／先後順序</th><th>股票條件</th><th>對 12/18 410C 的動作</th></tr></thead><tbody><tr><td>1. 先檢查退出觸發</td><td>Call 有效 Bid ≤22.00，或 TSLA 15 分 K 收破 413.13</td><td>先到先退出剩餘部位。22.00 成交時每口約 +404／+22.49%；這是計畫值，跳空與價差可使結果更差。</td></tr><tr><td>2. 強勢延伸</td><td>15 分 K 收上 425.66，回測守住、在當日 VWAP 上，並通過大盤條件</td><td>可有條件續抱；先看股票 430，再看 440。這些是觀察／管理區，不能直接換算保證的 Call 價格。</td></tr><tr><td>3. 獲利落袋</td><td>Call 可成交價達 26.94（成本 +50%）</td><td>只有 1 口：基準方案全部平倉。2 口以上且確認每口成本相同：至少賣出一半，餘額第二目標 31.43（+75%）。</td></tr><tr><td>4. 第二目標</td><td>Call 可成交價達 31.43</td><td>2 口以上方案的餘額平倉。若股票先到 440 但 Call 未到此價，也先重新評估，不硬等。</td></tr><tr><td>5. 假突破／盤整</td><td>突破 425.66 後又回落 417，且無法收復 VWAP</td><td>提前結束剩餘部位；不必等 413.13 才承認短線動能消失。</td></tr><tr><td>6. 時間退出</td><td>最晚美東 12/3 15:45＝台灣 12/4 04:45</td><td>基準方案在股東會前平倉。股東會後若還想持有，需重查股價、IV、成本及事件結果，不能直接沿用本計畫。</td></tr></tbody></table></div><p class="small">22.00 是以舊價 26.00 與假設成本 17.96 設計的獲利保護：容許約 400 美元／口的舊價回吐，不是波動模型算出的「一定不會被掃到」價位。若開盤有效 Bid 已低於 22.00，退出條件已發生，不能重新把停損下移到成本。只有 1 口不能賣半口。</p><figure><svg role="img" aria-label="TSLA 標準一口買權到期損益；不計費用" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.19952 253.19952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.221937</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c2-figure_1">
+  <g id="c2-patch_1">
+   <path d="M 0 253.19952 
+L 685.19952 253.19952 
+L 685.19952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c2-axes_1">
+   <g id="c2-patch_2">
+    <path d="M 54.120313 214.49952 
+L 677.99952 214.49952 
+L 677.99952 31.75125 
+L 54.120313 31.75125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c2-matplotlib.axis_1">
+    <g id="c2-xtick_1">
+     <g id="c2-line2d_1"/>
+     <g id="c2-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="82.478458" y="229.458895" transform="rotate(-0 82.478458 229.458895)">390</text>
+     </g>
+    </g>
+    <g id="c2-xtick_2">
+     <g id="c2-line2d_2"/>
+     <g id="c2-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="169.734292" y="229.458895" transform="rotate(-0 169.734292 229.458895)">400</text>
+     </g>
+    </g>
+    <g id="c2-xtick_3">
+     <g id="c2-line2d_3"/>
+     <g id="c2-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="256.990125" y="229.458895" transform="rotate(-0 256.990125 229.458895)">410</text>
+     </g>
+    </g>
+    <g id="c2-xtick_4">
+     <g id="c2-line2d_4"/>
+     <g id="c2-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="344.245958" y="229.458895" transform="rotate(-0 344.245958 229.458895)">420</text>
+     </g>
+    </g>
+    <g id="c2-xtick_5">
+     <g id="c2-line2d_5"/>
+     <g id="c2-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="431.501791" y="229.458895" transform="rotate(-0 431.501791 229.458895)">430</text>
+     </g>
+    </g>
+    <g id="c2-xtick_6">
+     <g id="c2-line2d_6"/>
+     <g id="c2-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="518.757624" y="229.458895" transform="rotate(-0 518.757624 229.458895)">440</text>
+     </g>
+    </g>
+    <g id="c2-xtick_7">
+     <g id="c2-line2d_7"/>
+     <g id="c2-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="606.013458" y="229.458895" transform="rotate(-0 606.013458 229.458895)">450</text>
+     </g>
+    </g>
+    <g id="c2-text_8">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="366.059916" y="243.708895" transform="rotate(-0 366.059916 243.708895)">到期時股價 USD</text>
+    </g>
+   </g>
+   <g id="c2-matplotlib.axis_2">
+    <g id="c2-ytick_1">
+     <g id="c2-line2d_8">
+      <path d="M 54.120313 213.724224 
+L 677.99952 213.724224 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c2-line2d_9"/>
+     <g id="c2-text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="47.120313" y="217.703912" transform="rotate(-0 47.120313 217.703912)">-2000</text>
+     </g>
+    </g>
+    <g id="c2-ytick_2">
+     <g id="c2-line2d_10">
+      <path d="M 54.120313 176.805382 
+L 677.99952 176.805382 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c2-line2d_11"/>
+     <g id="c2-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="47.120313" y="180.785069" transform="rotate(-0 47.120313 180.785069)">-1000</text>
+     </g>
+    </g>
+    <g id="c2-ytick_3">
+     <g id="c2-line2d_12">
+      <path d="M 54.120313 139.886539 
+L 677.99952 139.886539 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c2-line2d_13"/>
+     <g id="c2-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="47.120313" y="143.866227" transform="rotate(-0 47.120313 143.866227)">0</text>
+     </g>
+    </g>
+    <g id="c2-ytick_4">
+     <g id="c2-line2d_14">
+      <path d="M 54.120313 102.967697 
+L 677.99952 102.967697 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c2-line2d_15"/>
+     <g id="c2-text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="47.120313" y="106.947385" transform="rotate(-0 47.120313 106.947385)">1000</text>
+     </g>
+    </g>
+    <g id="c2-ytick_5">
+     <g id="c2-line2d_16">
+      <path d="M 54.120313 66.048855 
+L 677.99952 66.048855 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c2-line2d_17"/>
+     <g id="c2-text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="47.120313" y="70.028542" transform="rotate(-0 47.120313 70.028542)">2000</text>
+     </g>
+    </g>
+    <g id="c2-text_14">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.159375" y="123.125385" transform="rotate(-90 15.159375 123.125385)">每口損益 USD</text>
+    </g>
+   </g>
+   <g id="c2-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="c2-m626d0027b5" d="M 414.429998 -113.312981 
+L 414.429998 -113.621173 
+L 416.326864 -114.423756 
+L 418.22373 -115.22634 
+L 420.120596 -116.028923 
+L 422.017461 -116.831507 
+L 423.914327 -117.63409 
+L 425.811193 -118.436674 
+L 427.708059 -119.239257 
+L 429.604925 -120.041841 
+L 431.501791 -120.844424 
+L 433.398657 -121.647008 
+L 435.295523 -122.449591 
+L 437.192389 -123.252175 
+L 439.089255 -124.054759 
+L 440.986121 -124.857342 
+L 442.882987 -125.659926 
+L 444.779853 -126.462509 
+L 446.676719 -127.265093 
+L 448.573585 -128.067676 
+L 450.470451 -128.87026 
+L 452.367316 -129.672843 
+L 454.264182 -130.475427 
+L 456.161048 -131.27801 
+L 458.057914 -132.080594 
+L 459.95478 -132.883177 
+L 461.851646 -133.685761 
+L 463.748512 -134.488344 
+L 465.645378 -135.290928 
+L 467.542244 -136.093511 
+L 469.43911 -136.896095 
+L 471.335976 -137.698679 
+L 473.232842 -138.501262 
+L 475.129708 -139.303846 
+L 477.026574 -140.106429 
+L 478.92344 -140.909013 
+L 480.820306 -141.711596 
+L 482.717172 -142.51418 
+L 484.614037 -143.316763 
+L 486.510903 -144.119347 
+L 488.407769 -144.92193 
+L 490.304635 -145.724514 
+L 492.201501 -146.527097 
+L 494.098367 -147.329681 
+L 495.995233 -148.132264 
+L 497.892099 -148.934848 
+L 499.788965 -149.737432 
+L 501.685831 -150.540015 
+L 503.582697 -151.342599 
+L 505.479563 -152.145182 
+L 507.376429 -152.947766 
+L 509.273295 -153.750349 
+L 511.170161 -154.552933 
+L 513.067027 -155.355516 
+L 514.963893 -156.1581 
+L 516.860758 -156.960683 
+L 518.757624 -157.763267 
+L 520.65449 -158.56585 
+L 522.551356 -159.368434 
+L 524.448222 -160.171017 
+L 526.345088 -160.973601 
+L 528.241954 -161.776184 
+L 530.13882 -162.578768 
+L 532.035686 -163.381352 
+L 533.932552 -164.183935 
+L 535.829418 -164.986519 
+L 537.726284 -165.789102 
+L 539.62315 -166.591686 
+L 541.520016 -167.394269 
+L 543.416882 -168.196853 
+L 545.313748 -168.999436 
+L 547.210613 -169.80202 
+L 549.107479 -170.604603 
+L 551.004345 -171.407187 
+L 552.901211 -172.20977 
+L 554.798077 -173.012354 
+L 556.694943 -173.814937 
+L 558.591809 -174.617521 
+L 560.488675 -175.420104 
+L 562.385541 -176.222688 
+L 564.282407 -177.025272 
+L 566.179273 -177.827855 
+L 568.076139 -178.630439 
+L 569.973005 -179.433022 
+L 571.869871 -180.235606 
+L 573.766737 -181.038189 
+L 575.663603 -181.840773 
+L 577.560469 -182.643356 
+L 579.457334 -183.44594 
+L 581.3542 -184.248523 
+L 583.251066 -185.051107 
+L 585.147932 -185.85369 
+L 587.044798 -186.656274 
+L 588.941664 -187.458857 
+L 590.83853 -188.261441 
+L 592.735396 -189.064025 
+L 594.632262 -189.866608 
+L 596.529128 -190.669192 
+L 598.425994 -191.471775 
+L 600.32286 -192.274359 
+L 602.219726 -193.076942 
+L 604.116592 -193.879526 
+L 606.013458 -194.682109 
+L 607.910324 -195.484693 
+L 609.807189 -196.287276 
+L 611.704055 -197.08986 
+L 613.600921 -197.892443 
+L 615.497787 -198.695027 
+L 617.394653 -199.49761 
+L 619.291519 -200.300194 
+L 621.188385 -201.102777 
+L 623.085251 -201.905361 
+L 624.982117 -202.707945 
+L 626.878983 -203.510528 
+L 628.775849 -204.313112 
+L 630.672715 -205.115695 
+L 632.569581 -205.918279 
+L 634.466447 -206.720862 
+L 636.363313 -207.523446 
+L 638.260179 -208.326029 
+L 640.157045 -209.128613 
+L 642.05391 -209.931196 
+L 643.950776 -210.73378 
+L 645.847642 -211.536363 
+L 647.744508 -212.338947 
+L 649.641374 -213.14153 
+L 649.641374 -113.312981 
+L 649.641374 -113.312981 
+L 647.744508 -113.312981 
+L 645.847642 -113.312981 
+L 643.950776 -113.312981 
+L 642.05391 -113.312981 
+L 640.157045 -113.312981 
+L 638.260179 -113.312981 
+L 636.363313 -113.312981 
+L 634.466447 -113.312981 
+L 632.569581 -113.312981 
+L 630.672715 -113.312981 
+L 628.775849 -113.312981 
+L 626.878983 -113.312981 
+L 624.982117 -113.312981 
+L 623.085251 -113.312981 
+L 621.188385 -113.312981 
+L 619.291519 -113.312981 
+L 617.394653 -113.312981 
+L 615.497787 -113.312981 
+L 613.600921 -113.312981 
+L 611.704055 -113.312981 
+L 609.807189 -113.312981 
+L 607.910324 -113.312981 
+L 606.013458 -113.312981 
+L 604.116592 -113.312981 
+L 602.219726 -113.312981 
+L 600.32286 -113.312981 
+L 598.425994 -113.312981 
+L 596.529128 -113.312981 
+L 594.632262 -113.312981 
+L 592.735396 -113.312981 
+L 590.83853 -113.312981 
+L 588.941664 -113.312981 
+L 587.044798 -113.312981 
+L 585.147932 -113.312981 
+L 583.251066 -113.312981 
+L 581.3542 -113.312981 
+L 579.457334 -113.312981 
+L 577.560469 -113.312981 
+L 575.663603 -113.312981 
+L 573.766737 -113.312981 
+L 571.869871 -113.312981 
+L 569.973005 -113.312981 
+L 568.076139 -113.312981 
+L 566.179273 -113.312981 
+L 564.282407 -113.312981 
+L 562.385541 -113.312981 
+L 560.488675 -113.312981 
+L 558.591809 -113.312981 
+L 556.694943 -113.312981 
+L 554.798077 -113.312981 
+L 552.901211 -113.312981 
+L 551.004345 -113.312981 
+L 549.107479 -113.312981 
+L 547.210613 -113.312981 
+L 545.313748 -113.312981 
+L 543.416882 -113.312981 
+L 541.520016 -113.312981 
+L 539.62315 -113.312981 
+L 537.726284 -113.312981 
+L 535.829418 -113.312981 
+L 533.932552 -113.312981 
+L 532.035686 -113.312981 
+L 530.13882 -113.312981 
+L 528.241954 -113.312981 
+L 526.345088 -113.312981 
+L 524.448222 -113.312981 
+L 522.551356 -113.312981 
+L 520.65449 -113.312981 
+L 518.757624 -113.312981 
+L 516.860758 -113.312981 
+L 514.963893 -113.312981 
+L 513.067027 -113.312981 
+L 511.170161 -113.312981 
+L 509.273295 -113.312981 
+L 507.376429 -113.312981 
+L 505.479563 -113.312981 
+L 503.582697 -113.312981 
+L 501.685831 -113.312981 
+L 499.788965 -113.312981 
+L 497.892099 -113.312981 
+L 495.995233 -113.312981 
+L 494.098367 -113.312981 
+L 492.201501 -113.312981 
+L 490.304635 -113.312981 
+L 488.407769 -113.312981 
+L 486.510903 -113.312981 
+L 484.614037 -113.312981 
+L 482.717172 -113.312981 
+L 480.820306 -113.312981 
+L 478.92344 -113.312981 
+L 477.026574 -113.312981 
+L 475.129708 -113.312981 
+L 473.232842 -113.312981 
+L 471.335976 -113.312981 
+L 469.43911 -113.312981 
+L 467.542244 -113.312981 
+L 465.645378 -113.312981 
+L 463.748512 -113.312981 
+L 461.851646 -113.312981 
+L 459.95478 -113.312981 
+L 458.057914 -113.312981 
+L 456.161048 -113.312981 
+L 454.264182 -113.312981 
+L 452.367316 -113.312981 
+L 450.470451 -113.312981 
+L 448.573585 -113.312981 
+L 446.676719 -113.312981 
+L 444.779853 -113.312981 
+L 442.882987 -113.312981 
+L 440.986121 -113.312981 
+L 439.089255 -113.312981 
+L 437.192389 -113.312981 
+L 435.295523 -113.312981 
+L 433.398657 -113.312981 
+L 431.501791 -113.312981 
+L 429.604925 -113.312981 
+L 427.708059 -113.312981 
+L 425.811193 -113.312981 
+L 423.914327 -113.312981 
+L 422.017461 -113.312981 
+L 420.120596 -113.312981 
+L 418.22373 -113.312981 
+L 416.326864 -113.312981 
+L 414.429998 -113.312981 
+z
+" style="stroke: #1e786b; stroke-opacity: 0.15"/>
+    </defs>
+    <g clip-path="url(#c2-p47aca630a9)">
+     <use xlink:href="#c2-m626d0027b5" x="0" y="253.19952" style="fill: #1e786b; fill-opacity: 0.15; stroke: #1e786b; stroke-opacity: 0.15"/>
+    </g>
+   </g>
+   <g id="c2-FillBetweenPolyCollection_2">
+    <defs>
+     <path id="c2-md893a5b967" d="M 82.478458 -113.312981 
+L 82.478458 -47.00674 
+L 84.375324 -47.00674 
+L 86.27219 -47.00674 
+L 88.169056 -47.00674 
+L 90.065922 -47.00674 
+L 91.962788 -47.00674 
+L 93.859654 -47.00674 
+L 95.75652 -47.00674 
+L 97.653386 -47.00674 
+L 99.550252 -47.00674 
+L 101.447118 -47.00674 
+L 103.343984 -47.00674 
+L 105.24085 -47.00674 
+L 107.137716 -47.00674 
+L 109.034581 -47.00674 
+L 110.931447 -47.00674 
+L 112.828313 -47.00674 
+L 114.725179 -47.00674 
+L 116.622045 -47.00674 
+L 118.518911 -47.00674 
+L 120.415777 -47.00674 
+L 122.312643 -47.00674 
+L 124.209509 -47.00674 
+L 126.106375 -47.00674 
+L 128.003241 -47.00674 
+L 129.900107 -47.00674 
+L 131.796973 -47.00674 
+L 133.693839 -47.00674 
+L 135.590705 -47.00674 
+L 137.487571 -47.00674 
+L 139.384436 -47.00674 
+L 141.281302 -47.00674 
+L 143.178168 -47.00674 
+L 145.075034 -47.00674 
+L 146.9719 -47.00674 
+L 148.868766 -47.00674 
+L 150.765632 -47.00674 
+L 152.662498 -47.00674 
+L 154.559364 -47.00674 
+L 156.45623 -47.00674 
+L 158.353096 -47.00674 
+L 160.249962 -47.00674 
+L 162.146828 -47.00674 
+L 164.043694 -47.00674 
+L 165.94056 -47.00674 
+L 167.837426 -47.00674 
+L 169.734292 -47.00674 
+L 171.631157 -47.00674 
+L 173.528023 -47.00674 
+L 175.424889 -47.00674 
+L 177.321755 -47.00674 
+L 179.218621 -47.00674 
+L 181.115487 -47.00674 
+L 183.012353 -47.00674 
+L 184.909219 -47.00674 
+L 186.806085 -47.00674 
+L 188.702951 -47.00674 
+L 190.599817 -47.00674 
+L 192.496683 -47.00674 
+L 194.393549 -47.00674 
+L 196.290415 -47.00674 
+L 198.187281 -47.00674 
+L 200.084147 -47.00674 
+L 201.981012 -47.00674 
+L 203.877878 -47.00674 
+L 205.774744 -47.00674 
+L 207.67161 -47.00674 
+L 209.568476 -47.00674 
+L 211.465342 -47.00674 
+L 213.362208 -47.00674 
+L 215.259074 -47.00674 
+L 217.15594 -47.00674 
+L 219.052806 -47.00674 
+L 220.949672 -47.00674 
+L 222.846538 -47.00674 
+L 224.743404 -47.00674 
+L 226.64027 -47.00674 
+L 228.537136 -47.00674 
+L 230.434002 -47.00674 
+L 232.330868 -47.00674 
+L 234.227733 -47.00674 
+L 236.124599 -47.00674 
+L 238.021465 -47.00674 
+L 239.918331 -47.00674 
+L 241.815197 -47.00674 
+L 243.712063 -47.00674 
+L 245.608929 -47.00674 
+L 247.505795 -47.00674 
+L 249.402661 -47.00674 
+L 251.299527 -47.00674 
+L 253.196393 -47.00674 
+L 255.093259 -47.00674 
+L 256.990125 -47.00674 
+L 258.886991 -47.809323 
+L 260.783857 -48.611907 
+L 262.680723 -49.41449 
+L 264.577588 -50.217074 
+L 266.474454 -51.019657 
+L 268.37132 -51.822241 
+L 270.268186 -52.624824 
+L 272.165052 -53.427408 
+L 274.061918 -54.229991 
+L 275.958784 -55.032575 
+L 277.85565 -55.835158 
+L 279.752516 -56.637742 
+L 281.649382 -57.440325 
+L 283.546248 -58.242909 
+L 285.443114 -59.045493 
+L 287.33998 -59.848076 
+L 289.236846 -60.65066 
+L 291.133712 -61.453243 
+L 293.030578 -62.255827 
+L 294.927444 -63.05841 
+L 296.824309 -63.860994 
+L 298.721175 -64.663577 
+L 300.618041 -65.466161 
+L 302.514907 -66.268744 
+L 304.411773 -67.071328 
+L 306.308639 -67.873911 
+L 308.205505 -68.676495 
+L 310.102371 -69.479078 
+L 311.999237 -70.281662 
+L 313.896103 -71.084245 
+L 315.792969 -71.886829 
+L 317.689835 -72.689413 
+L 319.586701 -73.491996 
+L 321.483567 -74.29458 
+L 323.380433 -75.097163 
+L 325.277299 -75.899747 
+L 327.174164 -76.70233 
+L 329.07103 -77.504914 
+L 330.967896 -78.307497 
+L 332.864762 -79.110081 
+L 334.761628 -79.912664 
+L 336.658494 -80.715248 
+L 338.55536 -81.517831 
+L 340.452226 -82.320415 
+L 342.349092 -83.122998 
+L 344.245958 -83.925582 
+L 346.142824 -84.728166 
+L 348.03969 -85.530749 
+L 349.936556 -86.333333 
+L 351.833422 -87.135916 
+L 353.730288 -87.9385 
+L 355.627154 -88.741083 
+L 357.52402 -89.543667 
+L 359.420885 -90.34625 
+L 361.317751 -91.148834 
+L 363.214617 -91.951417 
+L 365.111483 -92.754001 
+L 367.008349 -93.556584 
+L 368.905215 -94.359168 
+L 370.802081 -95.161751 
+L 372.698947 -95.964335 
+L 374.595813 -96.766918 
+L 376.492679 -97.569502 
+L 378.389545 -98.372086 
+L 380.286411 -99.174669 
+L 382.183277 -99.977253 
+L 384.080143 -100.779836 
+L 385.977009 -101.58242 
+L 387.873875 -102.385003 
+L 389.77074 -103.187587 
+L 391.667606 -103.99017 
+L 393.564472 -104.792754 
+L 395.461338 -105.595337 
+L 397.358204 -106.397921 
+L 399.25507 -107.200504 
+L 401.151936 -108.003088 
+L 403.048802 -108.805671 
+L 404.945668 -109.608255 
+L 406.842534 -110.410838 
+L 408.7394 -111.213422 
+L 410.636266 -112.016006 
+L 412.533132 -112.818589 
+L 412.533132 -113.312981 
+L 412.533132 -113.312981 
+L 410.636266 -113.312981 
+L 408.7394 -113.312981 
+L 406.842534 -113.312981 
+L 404.945668 -113.312981 
+L 403.048802 -113.312981 
+L 401.151936 -113.312981 
+L 399.25507 -113.312981 
+L 397.358204 -113.312981 
+L 395.461338 -113.312981 
+L 393.564472 -113.312981 
+L 391.667606 -113.312981 
+L 389.77074 -113.312981 
+L 387.873875 -113.312981 
+L 385.977009 -113.312981 
+L 384.080143 -113.312981 
+L 382.183277 -113.312981 
+L 380.286411 -113.312981 
+L 378.389545 -113.312981 
+L 376.492679 -113.312981 
+L 374.595813 -113.312981 
+L 372.698947 -113.312981 
+L 370.802081 -113.312981 
+L 368.905215 -113.312981 
+L 367.008349 -113.312981 
+L 365.111483 -113.312981 
+L 363.214617 -113.312981 
+L 361.317751 -113.312981 
+L 359.420885 -113.312981 
+L 357.52402 -113.312981 
+L 355.627154 -113.312981 
+L 353.730288 -113.312981 
+L 351.833422 -113.312981 
+L 349.936556 -113.312981 
+L 348.03969 -113.312981 
+L 346.142824 -113.312981 
+L 344.245958 -113.312981 
+L 342.349092 -113.312981 
+L 340.452226 -113.312981 
+L 338.55536 -113.312981 
+L 336.658494 -113.312981 
+L 334.761628 -113.312981 
+L 332.864762 -113.312981 
+L 330.967896 -113.312981 
+L 329.07103 -113.312981 
+L 327.174164 -113.312981 
+L 325.277299 -113.312981 
+L 323.380433 -113.312981 
+L 321.483567 -113.312981 
+L 319.586701 -113.312981 
+L 317.689835 -113.312981 
+L 315.792969 -113.312981 
+L 313.896103 -113.312981 
+L 311.999237 -113.312981 
+L 310.102371 -113.312981 
+L 308.205505 -113.312981 
+L 306.308639 -113.312981 
+L 304.411773 -113.312981 
+L 302.514907 -113.312981 
+L 300.618041 -113.312981 
+L 298.721175 -113.312981 
+L 296.824309 -113.312981 
+L 294.927444 -113.312981 
+L 293.030578 -113.312981 
+L 291.133712 -113.312981 
+L 289.236846 -113.312981 
+L 287.33998 -113.312981 
+L 285.443114 -113.312981 
+L 283.546248 -113.312981 
+L 281.649382 -113.312981 
+L 279.752516 -113.312981 
+L 277.85565 -113.312981 
+L 275.958784 -113.312981 
+L 274.061918 -113.312981 
+L 272.165052 -113.312981 
+L 270.268186 -113.312981 
+L 268.37132 -113.312981 
+L 266.474454 -113.312981 
+L 264.577588 -113.312981 
+L 262.680723 -113.312981 
+L 260.783857 -113.312981 
+L 258.886991 -113.312981 
+L 256.990125 -113.312981 
+L 255.093259 -113.312981 
+L 253.196393 -113.312981 
+L 251.299527 -113.312981 
+L 249.402661 -113.312981 
+L 247.505795 -113.312981 
+L 245.608929 -113.312981 
+L 243.712063 -113.312981 
+L 241.815197 -113.312981 
+L 239.918331 -113.312981 
+L 238.021465 -113.312981 
+L 236.124599 -113.312981 
+L 234.227733 -113.312981 
+L 232.330868 -113.312981 
+L 230.434002 -113.312981 
+L 228.537136 -113.312981 
+L 226.64027 -113.312981 
+L 224.743404 -113.312981 
+L 222.846538 -113.312981 
+L 220.949672 -113.312981 
+L 219.052806 -113.312981 
+L 217.15594 -113.312981 
+L 215.259074 -113.312981 
+L 213.362208 -113.312981 
+L 211.465342 -113.312981 
+L 209.568476 -113.312981 
+L 207.67161 -113.312981 
+L 205.774744 -113.312981 
+L 203.877878 -113.312981 
+L 201.981012 -113.312981 
+L 200.084147 -113.312981 
+L 198.187281 -113.312981 
+L 196.290415 -113.312981 
+L 194.393549 -113.312981 
+L 192.496683 -113.312981 
+L 190.599817 -113.312981 
+L 188.702951 -113.312981 
+L 186.806085 -113.312981 
+L 184.909219 -113.312981 
+L 183.012353 -113.312981 
+L 181.115487 -113.312981 
+L 179.218621 -113.312981 
+L 177.321755 -113.312981 
+L 175.424889 -113.312981 
+L 173.528023 -113.312981 
+L 171.631157 -113.312981 
+L 169.734292 -113.312981 
+L 167.837426 -113.312981 
+L 165.94056 -113.312981 
+L 164.043694 -113.312981 
+L 162.146828 -113.312981 
+L 160.249962 -113.312981 
+L 158.353096 -113.312981 
+L 156.45623 -113.312981 
+L 154.559364 -113.312981 
+L 152.662498 -113.312981 
+L 150.765632 -113.312981 
+L 148.868766 -113.312981 
+L 146.9719 -113.312981 
+L 145.075034 -113.312981 
+L 143.178168 -113.312981 
+L 141.281302 -113.312981 
+L 139.384436 -113.312981 
+L 137.487571 -113.312981 
+L 135.590705 -113.312981 
+L 133.693839 -113.312981 
+L 131.796973 -113.312981 
+L 129.900107 -113.312981 
+L 128.003241 -113.312981 
+L 126.106375 -113.312981 
+L 124.209509 -113.312981 
+L 122.312643 -113.312981 
+L 120.415777 -113.312981 
+L 118.518911 -113.312981 
+L 116.622045 -113.312981 
+L 114.725179 -113.312981 
+L 112.828313 -113.312981 
+L 110.931447 -113.312981 
+L 109.034581 -113.312981 
+L 107.137716 -113.312981 
+L 105.24085 -113.312981 
+L 103.343984 -113.312981 
+L 101.447118 -113.312981 
+L 99.550252 -113.312981 
+L 97.653386 -113.312981 
+L 95.75652 -113.312981 
+L 93.859654 -113.312981 
+L 91.962788 -113.312981 
+L 90.065922 -113.312981 
+L 88.169056 -113.312981 
+L 86.27219 -113.312981 
+L 84.375324 -113.312981 
+L 82.478458 -113.312981 
+z
+" style="stroke: #b54b43; stroke-opacity: 0.12"/>
+    </defs>
+    <g clip-path="url(#c2-p47aca630a9)">
+     <use xlink:href="#c2-md893a5b967" x="0" y="253.19952" style="fill: #b54b43; fill-opacity: 0.12; stroke: #b54b43; stroke-opacity: 0.12"/>
+    </g>
+   </g>
+   <g id="c2-line2d_18">
+    <path d="M 82.478458 206.19278 
+L 256.990125 206.19278 
+L 649.641374 40.05799 
+L 649.641374 40.05799 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #172e3d; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="c2-line2d_19">
+    <path d="M 54.120313 139.886539 
+L 677.99952 139.886539 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke: #64737e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="c2-line2d_20">
+    <path d="M 413.701601 214.49952 
+L 413.701601 31.75125 
+" clip-path="url(#c2-p47aca630a9)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+   </g>
+   <g id="c2-text_15">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #bc8439" x="418.064393" y="58.785072" transform="rotate(-0 418.064393 58.785072)">到期損平 427.96</text>
+   </g>
+   <g id="c2-text_16">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="54.120313" y="16.75125" transform="rotate(-0 54.120313 16.75125)">TSLA · 到期損益，不是到期前報價</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c2-p47aca630a9">
+   <rect x="54.120313" y="31.75125" width="623.879208" height="182.74827"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>例：到期股價 424.46，期權內含價值 14.46，扣除成本 17.96 後反而虧 350 美元／口。因此目前參考浮盈不會因為股價不動就自動保留。</figcaption></figure></section><section id="nvda"><div class="kicker">05 / NVDA</div><h2>160 Call：短線要快，沒有修復就退出。</h2><div class="metrics"><div><span>12/1 收盤</span><strong>156.67</strong><small>仍低於履約價 160</small></div><div><span>日線趨勢</span><strong>C4</strong><small>CE 12/1 剛轉多</small></div><div><span>RVOL</span><strong>0.63×</strong><small>反彈量能不足</small></div><div><span>到期損平</span><strong>163.00</strong><small>假設成本 3.00／股</small></div></div><figure><svg role="img" aria-label="NVDA 日收盤走勢與 12/1 關鍵價位；均線為當日固定快照" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.200019 274.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.441744</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c4-figure_1">
+  <g id="c4-patch_1">
+   <path d="M 0 274.79952 
+L 685.200019 274.79952 
+L 685.200019 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c4-axes_1">
+   <g id="c4-patch_2">
+    <path d="M 45.1 250.34952 
+L 564.682862 250.34952 
+L 564.682862 31.87125 
+L 45.1 31.87125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c4-matplotlib.axis_1">
+    <g id="c4-xtick_1">
+     <g id="c4-line2d_1"/>
+     <g id="c4-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="50.93801" y="265.308895" transform="rotate(-0 50.93801 265.308895)">10/01</text>
+     </g>
+    </g>
+    <g id="c4-xtick_2">
+     <g id="c4-line2d_2"/>
+     <g id="c4-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="144.346165" y="265.308895" transform="rotate(-0 144.346165 265.308895)">10/13</text>
+     </g>
+    </g>
+    <g id="c4-xtick_3">
+     <g id="c4-line2d_3"/>
+     <g id="c4-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="237.75432" y="265.308895" transform="rotate(-0 237.75432 265.308895)">10/23</text>
+     </g>
+    </g>
+    <g id="c4-xtick_4">
+     <g id="c4-line2d_4"/>
+     <g id="c4-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="342.838494" y="265.308895" transform="rotate(-0 342.838494 265.308895)">11/05</text>
+     </g>
+    </g>
+    <g id="c4-xtick_5">
+     <g id="c4-line2d_5"/>
+     <g id="c4-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="436.246649" y="265.308895" transform="rotate(-0 436.246649 265.308895)">11/17</text>
+     </g>
+    </g>
+    <g id="c4-xtick_6">
+     <g id="c4-line2d_6"/>
+     <g id="c4-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="541.330823" y="265.308895" transform="rotate(-0 541.330823 265.308895)">12/01</text>
+     </g>
+    </g>
+   </g>
+   <g id="c4-matplotlib.axis_2">
+    <g id="c4-ytick_1">
+     <g id="c4-line2d_7">
+      <path d="M 45.1 250.077909 
+L 564.682862 250.077909 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_8"/>
+     <g id="c4-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="254.057597" transform="rotate(-0 38.1 254.057597)">120</text>
+     </g>
+    </g>
+    <g id="c4-ytick_2">
+     <g id="c4-line2d_9">
+      <path d="M 45.1 215.144023 
+L 564.682862 215.144023 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_10"/>
+     <g id="c4-text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="219.12371" transform="rotate(-0 38.1 219.12371)">140</text>
+     </g>
+    </g>
+    <g id="c4-ytick_3">
+     <g id="c4-line2d_11">
+      <path d="M 45.1 180.210137 
+L 564.682862 180.210137 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_12"/>
+     <g id="c4-text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="184.189824" transform="rotate(-0 38.1 184.189824)">160</text>
+     </g>
+    </g>
+    <g id="c4-ytick_4">
+     <g id="c4-line2d_13">
+      <path d="M 45.1 145.276251 
+L 564.682862 145.276251 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_14"/>
+     <g id="c4-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="149.255938" transform="rotate(-0 38.1 149.255938)">180</text>
+     </g>
+    </g>
+    <g id="c4-ytick_5">
+     <g id="c4-line2d_15">
+      <path d="M 45.1 110.342365 
+L 564.682862 110.342365 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_16"/>
+     <g id="c4-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="114.322052" transform="rotate(-0 38.1 114.322052)">200</text>
+     </g>
+    </g>
+    <g id="c4-ytick_6">
+     <g id="c4-line2d_17">
+      <path d="M 45.1 75.408479 
+L 564.682862 75.408479 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_18"/>
+     <g id="c4-text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="79.388166" transform="rotate(-0 38.1 79.388166)">220</text>
+     </g>
+    </g>
+    <g id="c4-ytick_7">
+     <g id="c4-line2d_19">
+      <path d="M 45.1 40.474593 
+L 564.682862 40.474593 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c4-line2d_20"/>
+     <g id="c4-text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="38.1" y="44.45428" transform="rotate(-0 38.1 44.45428)">240</text>
+     </g>
+    </g>
+    <g id="c4-text_14">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.159375" y="141.110385" transform="rotate(-90 15.159375 141.110385)">股價 USD</text>
+    </g>
+   </g>
+   <g id="c4-line2d_21">
+    <path d="M 50.93801 56.439379 
+L 62.614029 51.042093 
+L 74.290048 42.395957 
+L 85.966068 41.80208 
+L 97.642087 44.893729 
+L 109.318107 57.103123 
+L 120.994126 59.199156 
+L 132.670145 64.369371 
+L 144.346165 60.526643 
+L 156.022184 73.137776 
+L 167.698203 80.246822 
+L 179.374223 85.661574 
+L 191.050242 80.491359 
+L 202.726261 81.57431 
+L 214.402281 71.967491 
+L 226.0783 89.015227 
+L 237.75432 91.198595 
+L 249.430339 82.395256 
+L 261.106358 79.006669 
+L 272.782378 83.478207 
+L 284.458397 86.482521 
+L 296.134416 102.237703 
+L 307.810436 106.744175 
+L 319.486455 98.65698 
+L 331.162475 110.115295 
+L 342.838494 142.48154 
+L 354.514513 133.678201 
+L 366.190533 147.599354 
+L 377.866552 164.682025 
+L 389.542571 156.228024 
+L 401.218591 169.398099 
+L 412.89461 175.232058 
+L 424.57063 186.952377 
+L 436.246649 188.140129 
+L 447.922668 196.000253 
+L 459.598688 204.698791 
+L 471.274707 240.41869 
+L 482.950726 171.389331 
+L 494.626746 188.279865 
+L 506.302765 198.899766 
+L 517.978784 196.8212 
+L 529.654804 193.22301 
+L 541.330823 186.026629 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke: #172e3d; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="c4-line2d_22">
+    <path d="M 45.1 180.210137 
+L 564.682862 180.210137 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #bc8439; stroke-width: 0.9"/>
+   </g>
+   <g id="c4-line2d_23">
+    <path d="M 45.1 187.947993 
+L 564.682862 187.947993 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b54b43; stroke-width: 0.9"/>
+   </g>
+   <g id="c4-line2d_24">
+    <path d="M 45.1 170.70812 
+L 564.682862 170.70812 
+" clip-path="url(#c4-p8ea528a7ba)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64737e; stroke-width: 0.9"/>
+   </g>
+   <g id="c4-PathCollection_1">
+    <defs>
+     <path id="c4-m5faaea0086" d="M 0 2.738613 
+C 0.726289 2.738613 1.422928 2.450055 1.936492 1.936492 
+C 2.450055 1.422928 2.738613 0.726289 2.738613 0 
+C 2.738613 -0.726289 2.450055 -1.422928 1.936492 -1.936492 
+C 1.422928 -2.450055 0.726289 -2.738613 0 -2.738613 
+C -0.726289 -2.738613 -1.422928 -2.450055 -1.936492 -1.936492 
+C -2.450055 -1.422928 -2.738613 -0.726289 -2.738613 0 
+C -2.738613 0.726289 -2.450055 1.422928 -1.936492 1.936492 
+C -1.422928 2.450055 -0.726289 2.738613 0 2.738613 
+z
+" style="stroke: #172e3d"/>
+    </defs>
+    <g clip-path="url(#c4-p8ea528a7ba)">
+     <use xlink:href="#c4-m5faaea0086" x="541.330823" y="186.026629" style="fill: #172e3d; stroke: #172e3d"/>
+    </g>
+   </g>
+   <g id="c4-text_15">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="45.1" y="16.87125" transform="rotate(-0 45.1 16.87125)">NVDA · 10/1–12/1 收盤價（43 個交易日）</text>
+   </g>
+   <g id="c4-legend_1">
+    <g id="c4-line2d_25">
+     <path d="M 577.528691 43.311719 
+L 586.028691 43.311719 
+L 594.528691 43.311719 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #bc8439; stroke-width: 0.9"/>
+    </g>
+    <g id="c4-text_16">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="46.286719" transform="rotate(-0 601.328691 46.286719)">履約價 160.00</text>
+    </g>
+    <g id="c4-line2d_26">
+     <path d="M 577.528691 56.274219 
+L 586.028691 56.274219 
+L 594.528691 56.274219 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #b54b43; stroke-width: 0.9"/>
+    </g>
+    <g id="c4-text_17">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="59.249219" transform="rotate(-0 601.328691 59.249219)">12/1 低點 155.57</text>
+    </g>
+    <g id="c4-line2d_27">
+     <path d="M 577.528691 69.236719 
+L 586.028691 69.236719 
+L 594.528691 69.236719 
+" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #64737e; stroke-width: 0.9"/>
+    </g>
+    <g id="c4-text_18">
+     <text style="font-size: 8.5px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="601.328691" y="72.211719" transform="rotate(-0 601.328691 72.211719)">EMA20 快照 165.44</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c4-p8ea528a7ba">
+   <rect x="45.1" y="31.87125" width="519.582862" height="218.47827"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>圖上是未為 12/2 除息平移的歷史價位；今晚執行參考需看下方除息校正。</figcaption></figure><p>NVDA 的 EMA20／40／200 分別為 165.44／181.99／198.07；股價尚未站回這些均線。短、中 MACD 柱體轉正代表下跌動能改善，但 MACD 主線仍負，長期柱體仍負。12/1 高點 159.98 幾乎碰到 160 後回落，收 156.67；這筆是反彈交易，不是已確認的中期多頭。</p><div class="callout"><strong>12/2 除息要校正。</strong>NVDA 每股股利 0.25 美元；原股除息日為 12/2。把 12/1 低點 155.57 理論平移後約為 155.32，報告採 <strong>155.30</strong> 為今晚短線防守參考；昨天高點平移約 159.73。履約價 160 與成本損平 163 不因此調降。持有 Call 本身不會領到股利，也不把 0.25 的機械性除息全算成賣壓。<a class="src" href="#S13">[13]</a><a class="src" href="#S14">[14]</a></div><div class="table-wrap"><table><thead><tr><th>處理方案</th><th>觀察條件</th><th>動作</th></tr></thead><tbody><tr><td>基準建議：先降風險</td><td>今晚正常交易開始後，取得有效 Bid／Ask</td><td>優先平掉這筆 Call，尤其只有 1 口時。不等回本 3.00 才准自己賣，也不因成本只有 300 就放著歸零。</td></tr><tr><td>若仍選擇短線保留</td><td>股價先站回 155.30 與當日 VWAP，且 QQQ／SOXX 通過大盤條件</td><td>只能短暫觀察；15 分 K 站上 160 並回測守住，才有延伸到 163、165.19 附近的理由。165.19 是除息平移後的 EMA20 參考，不是保證目標。</td></tr><tr><td>價格／權利金退出</td><td>有效 Bid ≤2.10，或股票 15 分 K 收破 155.30</td><td>先到先出；若開盤已失守且未收回，優先退出。2.10 成交＝假設每口虧 90（−30%），並不保證虧損上限。</td></tr><tr><td>反彈落袋</td><td>Call 可成交價達 3.90（+30%）</td><td>只有 1 口：全部平倉。若 2 口以上且成本確認相同，至少賣一半，餘額可看 4.50（+50%）；不要求一定等到股票 163。</td></tr><tr><td>時間退出</td><td>美東 12/2 15:45（台灣 12/3 04:45）仍未站穩 160</td><td>清掉剩餘部位；盤整也在消耗權利金。</td></tr><tr><td>事件前最後退出</td><td>即使今晚站穩 160，最晚美東 12/3 09:55＝台灣 12/3 22:55</td><td>基準計畫仍在 10:00 ET 聽證會前平倉。隔夜可能跳空，這個時間期限不能取代前述即時退出觸發。</td></tr></tbody></table></div><p>保留至 12/7 等於同時承擔聽證會、12/4 非農、週末時間流逝及到期風險。<strong>12/9 的 FOMC 救不了 12/7 已到期的合約。</strong>此處不預測聽證會必定利多或利空；退出建議來自合約期限短、仍價外、反彈量能弱及事件跳空難控制。<a class="src" href="#S4">[4]</a><a class="src" href="#S6">[6]</a><a class="src" href="#S7">[7]</a></p><figure><svg role="img" aria-label="NVDA 標準一口買權到期損益；不計費用" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.19952 253.19952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.667917</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c5-figure_1">
+  <g id="c5-patch_1">
+   <path d="M 0 253.19952 
+L 685.19952 253.19952 
+L 685.19952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c5-axes_1">
+   <g id="c5-patch_2">
+    <path d="M 50.65 214.49952 
+L 677.99952 214.49952 
+L 677.99952 31.75125 
+L 50.65 31.75125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c5-matplotlib.axis_1">
+    <g id="c5-xtick_1">
+     <g id="c5-line2d_1"/>
+     <g id="c5-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="79.165887" y="229.458895" transform="rotate(-0 79.165887 229.458895)">145</text>
+     </g>
+    </g>
+    <g id="c5-xtick_2">
+     <g id="c5-line2d_2"/>
+     <g id="c5-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="174.218845" y="229.458895" transform="rotate(-0 174.218845 229.458895)">150</text>
+     </g>
+    </g>
+    <g id="c5-xtick_3">
+     <g id="c5-line2d_3"/>
+     <g id="c5-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="269.271802" y="229.458895" transform="rotate(-0 269.271802 229.458895)">155</text>
+     </g>
+    </g>
+    <g id="c5-xtick_4">
+     <g id="c5-line2d_4"/>
+     <g id="c5-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="364.32476" y="229.458895" transform="rotate(-0 364.32476 229.458895)">160</text>
+     </g>
+    </g>
+    <g id="c5-xtick_5">
+     <g id="c5-line2d_5"/>
+     <g id="c5-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="459.377718" y="229.458895" transform="rotate(-0 459.377718 229.458895)">165</text>
+     </g>
+    </g>
+    <g id="c5-xtick_6">
+     <g id="c5-line2d_6"/>
+     <g id="c5-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="554.430675" y="229.458895" transform="rotate(-0 554.430675 229.458895)">170</text>
+     </g>
+    </g>
+    <g id="c5-xtick_7">
+     <g id="c5-line2d_7"/>
+     <g id="c5-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="649.483633" y="229.458895" transform="rotate(-0 649.483633 229.458895)">175</text>
+     </g>
+    </g>
+    <g id="c5-text_8">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="364.32476" y="243.708895" transform="rotate(-0 364.32476 243.708895)">到期時股價 USD</text>
+    </g>
+   </g>
+   <g id="c5-matplotlib.axis_2">
+    <g id="c5-ytick_1">
+     <g id="c5-line2d_8">
+      <path d="M 50.65 195.117128 
+L 677.99952 195.117128 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_9"/>
+     <g id="c5-text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="199.096815" transform="rotate(-0 43.65 199.096815)">-200</text>
+     </g>
+    </g>
+    <g id="c5-ytick_2">
+     <g id="c5-line2d_10">
+      <path d="M 50.65 172.965822 
+L 677.99952 172.965822 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_11"/>
+     <g id="c5-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="176.94551" transform="rotate(-0 43.65 176.94551)">0</text>
+     </g>
+    </g>
+    <g id="c5-ytick_3">
+     <g id="c5-line2d_12">
+      <path d="M 50.65 150.814517 
+L 677.99952 150.814517 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_13"/>
+     <g id="c5-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="154.794204" transform="rotate(-0 43.65 154.794204)">200</text>
+     </g>
+    </g>
+    <g id="c5-ytick_4">
+     <g id="c5-line2d_14">
+      <path d="M 50.65 128.663211 
+L 677.99952 128.663211 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_15"/>
+     <g id="c5-text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="132.642899" transform="rotate(-0 43.65 132.642899)">400</text>
+     </g>
+    </g>
+    <g id="c5-ytick_5">
+     <g id="c5-line2d_16">
+      <path d="M 50.65 106.511906 
+L 677.99952 106.511906 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_17"/>
+     <g id="c5-text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="110.491593" transform="rotate(-0 43.65 110.491593)">600</text>
+     </g>
+    </g>
+    <g id="c5-ytick_6">
+     <g id="c5-line2d_18">
+      <path d="M 50.65 84.3606 
+L 677.99952 84.3606 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_19"/>
+     <g id="c5-text_14">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="88.340288" transform="rotate(-0 43.65 88.340288)">800</text>
+     </g>
+    </g>
+    <g id="c5-ytick_7">
+     <g id="c5-line2d_20">
+      <path d="M 50.65 62.209295 
+L 677.99952 62.209295 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_21"/>
+     <g id="c5-text_15">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="66.188983" transform="rotate(-0 43.65 66.188983)">1000</text>
+     </g>
+    </g>
+    <g id="c5-ytick_8">
+     <g id="c5-line2d_22">
+      <path d="M 50.65 40.05799 
+L 677.99952 40.05799 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c5-line2d_23"/>
+     <g id="c5-text_16">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="43.65" y="44.037677" transform="rotate(-0 43.65 44.037677)">1200</text>
+     </g>
+    </g>
+    <g id="c5-text_17">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.159375" y="123.125385" transform="rotate(-90 15.159375 123.125385)">每口損益 USD</text>
+    </g>
+   </g>
+   <g id="c5-FillBetweenPolyCollection_1">
+    <defs>
+     <path id="c5-mf685a8305c" d="M 422.500985 -80.233698 
+L 422.500985 -80.900459 
+L 424.408402 -82.011729 
+L 426.315819 -83.122998 
+L 428.223236 -84.234268 
+L 430.130654 -85.345537 
+L 432.038071 -86.456807 
+L 433.945488 -87.568076 
+L 435.852905 -88.679346 
+L 437.760323 -89.790615 
+L 439.66774 -90.901885 
+L 441.575157 -92.013154 
+L 443.482574 -93.124424 
+L 445.389991 -94.235693 
+L 447.297409 -95.346963 
+L 449.204826 -96.458232 
+L 451.112243 -97.569502 
+L 453.01966 -98.680772 
+L 454.927077 -99.792041 
+L 456.834495 -100.903311 
+L 458.741912 -102.01458 
+L 460.649329 -103.12585 
+L 462.556746 -104.237119 
+L 464.464163 -105.348389 
+L 466.371581 -106.459658 
+L 468.278998 -107.570928 
+L 470.186415 -108.682197 
+L 472.093832 -109.793467 
+L 474.00125 -110.904736 
+L 475.908667 -112.016006 
+L 477.816084 -113.127275 
+L 479.723501 -114.238545 
+L 481.630918 -115.349814 
+L 483.538336 -116.461084 
+L 485.445753 -117.572353 
+L 487.35317 -118.683623 
+L 489.260587 -119.794892 
+L 491.168004 -120.906162 
+L 493.075422 -122.017431 
+L 494.982839 -123.128701 
+L 496.890256 -124.23997 
+L 498.797673 -125.35124 
+L 500.70509 -126.462509 
+L 502.612508 -127.573779 
+L 504.519925 -128.685048 
+L 506.427342 -129.796318 
+L 508.334759 -130.907587 
+L 510.242176 -132.018857 
+L 512.149594 -133.130126 
+L 514.057011 -134.241396 
+L 515.964428 -135.352665 
+L 517.871845 -136.463935 
+L 519.779263 -137.575204 
+L 521.68668 -138.686474 
+L 523.594097 -139.797743 
+L 525.501514 -140.909013 
+L 527.408931 -142.020282 
+L 529.316349 -143.131552 
+L 531.223766 -144.242821 
+L 533.131183 -145.354091 
+L 535.0386 -146.46536 
+L 536.946017 -147.57663 
+L 538.853435 -148.687899 
+L 540.760852 -149.799169 
+L 542.668269 -150.910438 
+L 544.575686 -152.021708 
+L 546.483103 -153.132977 
+L 548.390521 -154.244247 
+L 550.297938 -155.355516 
+L 552.205355 -156.466786 
+L 554.112772 -157.578055 
+L 556.020189 -158.689325 
+L 557.927607 -159.800594 
+L 559.835024 -160.911864 
+L 561.742441 -162.023133 
+L 563.649858 -163.134403 
+L 565.557276 -164.245672 
+L 567.464693 -165.356942 
+L 569.37211 -166.468211 
+L 571.279527 -167.579481 
+L 573.186944 -168.69075 
+L 575.094362 -169.80202 
+L 577.001779 -170.913289 
+L 578.909196 -172.024559 
+L 580.816613 -173.135828 
+L 582.72403 -174.247098 
+L 584.631448 -175.358367 
+L 586.538865 -176.469637 
+L 588.446282 -177.580906 
+L 590.353699 -178.692176 
+L 592.261116 -179.803445 
+L 594.168534 -180.914715 
+L 596.075951 -182.025984 
+L 597.983368 -183.137254 
+L 599.890785 -184.248523 
+L 601.798203 -185.359793 
+L 603.70562 -186.471062 
+L 605.613037 -187.582332 
+L 607.520454 -188.693601 
+L 609.427871 -189.804871 
+L 611.335289 -190.91614 
+L 613.242706 -192.02741 
+L 615.150123 -193.138679 
+L 617.05754 -194.249949 
+L 618.964957 -195.361218 
+L 620.872375 -196.472488 
+L 622.779792 -197.583757 
+L 624.687209 -198.695027 
+L 626.594626 -199.806296 
+L 628.502043 -200.917566 
+L 630.409461 -202.028835 
+L 632.316878 -203.140105 
+L 634.224295 -204.251374 
+L 636.131712 -205.362644 
+L 638.039129 -206.473913 
+L 639.946547 -207.585183 
+L 641.853964 -208.696452 
+L 643.761381 -209.807722 
+L 645.668798 -210.918991 
+L 647.576216 -212.030261 
+L 649.483633 -213.14153 
+L 649.483633 -80.233698 
+L 649.483633 -80.233698 
+L 647.576216 -80.233698 
+L 645.668798 -80.233698 
+L 643.761381 -80.233698 
+L 641.853964 -80.233698 
+L 639.946547 -80.233698 
+L 638.039129 -80.233698 
+L 636.131712 -80.233698 
+L 634.224295 -80.233698 
+L 632.316878 -80.233698 
+L 630.409461 -80.233698 
+L 628.502043 -80.233698 
+L 626.594626 -80.233698 
+L 624.687209 -80.233698 
+L 622.779792 -80.233698 
+L 620.872375 -80.233698 
+L 618.964957 -80.233698 
+L 617.05754 -80.233698 
+L 615.150123 -80.233698 
+L 613.242706 -80.233698 
+L 611.335289 -80.233698 
+L 609.427871 -80.233698 
+L 607.520454 -80.233698 
+L 605.613037 -80.233698 
+L 603.70562 -80.233698 
+L 601.798203 -80.233698 
+L 599.890785 -80.233698 
+L 597.983368 -80.233698 
+L 596.075951 -80.233698 
+L 594.168534 -80.233698 
+L 592.261116 -80.233698 
+L 590.353699 -80.233698 
+L 588.446282 -80.233698 
+L 586.538865 -80.233698 
+L 584.631448 -80.233698 
+L 582.72403 -80.233698 
+L 580.816613 -80.233698 
+L 578.909196 -80.233698 
+L 577.001779 -80.233698 
+L 575.094362 -80.233698 
+L 573.186944 -80.233698 
+L 571.279527 -80.233698 
+L 569.37211 -80.233698 
+L 567.464693 -80.233698 
+L 565.557276 -80.233698 
+L 563.649858 -80.233698 
+L 561.742441 -80.233698 
+L 559.835024 -80.233698 
+L 557.927607 -80.233698 
+L 556.020189 -80.233698 
+L 554.112772 -80.233698 
+L 552.205355 -80.233698 
+L 550.297938 -80.233698 
+L 548.390521 -80.233698 
+L 546.483103 -80.233698 
+L 544.575686 -80.233698 
+L 542.668269 -80.233698 
+L 540.760852 -80.233698 
+L 538.853435 -80.233698 
+L 536.946017 -80.233698 
+L 535.0386 -80.233698 
+L 533.131183 -80.233698 
+L 531.223766 -80.233698 
+L 529.316349 -80.233698 
+L 527.408931 -80.233698 
+L 525.501514 -80.233698 
+L 523.594097 -80.233698 
+L 521.68668 -80.233698 
+L 519.779263 -80.233698 
+L 517.871845 -80.233698 
+L 515.964428 -80.233698 
+L 514.057011 -80.233698 
+L 512.149594 -80.233698 
+L 510.242176 -80.233698 
+L 508.334759 -80.233698 
+L 506.427342 -80.233698 
+L 504.519925 -80.233698 
+L 502.612508 -80.233698 
+L 500.70509 -80.233698 
+L 498.797673 -80.233698 
+L 496.890256 -80.233698 
+L 494.982839 -80.233698 
+L 493.075422 -80.233698 
+L 491.168004 -80.233698 
+L 489.260587 -80.233698 
+L 487.35317 -80.233698 
+L 485.445753 -80.233698 
+L 483.538336 -80.233698 
+L 481.630918 -80.233698 
+L 479.723501 -80.233698 
+L 477.816084 -80.233698 
+L 475.908667 -80.233698 
+L 474.00125 -80.233698 
+L 472.093832 -80.233698 
+L 470.186415 -80.233698 
+L 468.278998 -80.233698 
+L 466.371581 -80.233698 
+L 464.464163 -80.233698 
+L 462.556746 -80.233698 
+L 460.649329 -80.233698 
+L 458.741912 -80.233698 
+L 456.834495 -80.233698 
+L 454.927077 -80.233698 
+L 453.01966 -80.233698 
+L 451.112243 -80.233698 
+L 449.204826 -80.233698 
+L 447.297409 -80.233698 
+L 445.389991 -80.233698 
+L 443.482574 -80.233698 
+L 441.575157 -80.233698 
+L 439.66774 -80.233698 
+L 437.760323 -80.233698 
+L 435.852905 -80.233698 
+L 433.945488 -80.233698 
+L 432.038071 -80.233698 
+L 430.130654 -80.233698 
+L 428.223236 -80.233698 
+L 426.315819 -80.233698 
+L 424.408402 -80.233698 
+L 422.500985 -80.233698 
+z
+" style="stroke: #1e786b; stroke-opacity: 0.15"/>
+    </defs>
+    <g clip-path="url(#c5-p534d47834d)">
+     <use xlink:href="#c5-mf685a8305c" x="0" y="253.19952" style="fill: #1e786b; fill-opacity: 0.15; stroke: #1e786b; stroke-opacity: 0.15"/>
+    </g>
+   </g>
+   <g id="c5-FillBetweenPolyCollection_2">
+    <defs>
+     <path id="c5-mfa4790746f" d="M 79.165887 -80.233698 
+L 79.165887 -47.00674 
+L 81.073304 -47.00674 
+L 82.980722 -47.00674 
+L 84.888139 -47.00674 
+L 86.795556 -47.00674 
+L 88.702973 -47.00674 
+L 90.610391 -47.00674 
+L 92.517808 -47.00674 
+L 94.425225 -47.00674 
+L 96.332642 -47.00674 
+L 98.240059 -47.00674 
+L 100.147477 -47.00674 
+L 102.054894 -47.00674 
+L 103.962311 -47.00674 
+L 105.869728 -47.00674 
+L 107.777145 -47.00674 
+L 109.684563 -47.00674 
+L 111.59198 -47.00674 
+L 113.499397 -47.00674 
+L 115.406814 -47.00674 
+L 117.314231 -47.00674 
+L 119.221649 -47.00674 
+L 121.129066 -47.00674 
+L 123.036483 -47.00674 
+L 124.9439 -47.00674 
+L 126.851317 -47.00674 
+L 128.758735 -47.00674 
+L 130.666152 -47.00674 
+L 132.573569 -47.00674 
+L 134.480986 -47.00674 
+L 136.388404 -47.00674 
+L 138.295821 -47.00674 
+L 140.203238 -47.00674 
+L 142.110655 -47.00674 
+L 144.018072 -47.00674 
+L 145.92549 -47.00674 
+L 147.832907 -47.00674 
+L 149.740324 -47.00674 
+L 151.647741 -47.00674 
+L 153.555158 -47.00674 
+L 155.462576 -47.00674 
+L 157.369993 -47.00674 
+L 159.27741 -47.00674 
+L 161.184827 -47.00674 
+L 163.092244 -47.00674 
+L 164.999662 -47.00674 
+L 166.907079 -47.00674 
+L 168.814496 -47.00674 
+L 170.721913 -47.00674 
+L 172.629331 -47.00674 
+L 174.536748 -47.00674 
+L 176.444165 -47.00674 
+L 178.351582 -47.00674 
+L 180.258999 -47.00674 
+L 182.166417 -47.00674 
+L 184.073834 -47.00674 
+L 185.981251 -47.00674 
+L 187.888668 -47.00674 
+L 189.796085 -47.00674 
+L 191.703503 -47.00674 
+L 193.61092 -47.00674 
+L 195.518337 -47.00674 
+L 197.425754 -47.00674 
+L 199.333171 -47.00674 
+L 201.240589 -47.00674 
+L 203.148006 -47.00674 
+L 205.055423 -47.00674 
+L 206.96284 -47.00674 
+L 208.870257 -47.00674 
+L 210.777675 -47.00674 
+L 212.685092 -47.00674 
+L 214.592509 -47.00674 
+L 216.499926 -47.00674 
+L 218.407344 -47.00674 
+L 220.314761 -47.00674 
+L 222.222178 -47.00674 
+L 224.129595 -47.00674 
+L 226.037012 -47.00674 
+L 227.94443 -47.00674 
+L 229.851847 -47.00674 
+L 231.759264 -47.00674 
+L 233.666681 -47.00674 
+L 235.574098 -47.00674 
+L 237.481516 -47.00674 
+L 239.388933 -47.00674 
+L 241.29635 -47.00674 
+L 243.203767 -47.00674 
+L 245.111184 -47.00674 
+L 247.018602 -47.00674 
+L 248.926019 -47.00674 
+L 250.833436 -47.00674 
+L 252.740853 -47.00674 
+L 254.64827 -47.00674 
+L 256.555688 -47.00674 
+L 258.463105 -47.00674 
+L 260.370522 -47.00674 
+L 262.277939 -47.00674 
+L 264.185357 -47.00674 
+L 266.092774 -47.00674 
+L 268.000191 -47.00674 
+L 269.907608 -47.00674 
+L 271.815025 -47.00674 
+L 273.722443 -47.00674 
+L 275.62986 -47.00674 
+L 277.537277 -47.00674 
+L 279.444694 -47.00674 
+L 281.352111 -47.00674 
+L 283.259529 -47.00674 
+L 285.166946 -47.00674 
+L 287.074363 -47.00674 
+L 288.98178 -47.00674 
+L 290.889197 -47.00674 
+L 292.796615 -47.00674 
+L 294.704032 -47.00674 
+L 296.611449 -47.00674 
+L 298.518866 -47.00674 
+L 300.426284 -47.00674 
+L 302.333701 -47.00674 
+L 304.241118 -47.00674 
+L 306.148535 -47.00674 
+L 308.055952 -47.00674 
+L 309.96337 -47.00674 
+L 311.870787 -47.00674 
+L 313.778204 -47.00674 
+L 315.685621 -47.00674 
+L 317.593038 -47.00674 
+L 319.500456 -47.00674 
+L 321.407873 -47.00674 
+L 323.31529 -47.00674 
+L 325.222707 -47.00674 
+L 327.130124 -47.00674 
+L 329.037542 -47.00674 
+L 330.944959 -47.00674 
+L 332.852376 -47.00674 
+L 334.759793 -47.00674 
+L 336.66721 -47.00674 
+L 338.574628 -47.00674 
+L 340.482045 -47.00674 
+L 342.389462 -47.00674 
+L 344.296879 -47.00674 
+L 346.204297 -47.00674 
+L 348.111714 -47.00674 
+L 350.019131 -47.00674 
+L 351.926548 -47.00674 
+L 353.833965 -47.00674 
+L 355.741383 -47.00674 
+L 357.6488 -47.00674 
+L 359.556217 -47.00674 
+L 361.463634 -47.00674 
+L 363.371051 -47.00674 
+L 365.278469 -47.562374 
+L 367.185886 -48.673644 
+L 369.093303 -49.784913 
+L 371.00072 -50.896183 
+L 372.908137 -52.007452 
+L 374.815555 -53.118722 
+L 376.722972 -54.229991 
+L 378.630389 -55.341261 
+L 380.537806 -56.45253 
+L 382.445223 -57.5638 
+L 384.352641 -58.675069 
+L 386.260058 -59.786339 
+L 388.167475 -60.897608 
+L 390.074892 -62.008878 
+L 391.98231 -63.120147 
+L 393.889727 -64.231417 
+L 395.797144 -65.342686 
+L 397.704561 -66.453956 
+L 399.611978 -67.565225 
+L 401.519396 -68.676495 
+L 403.426813 -69.787764 
+L 405.33423 -70.899034 
+L 407.241647 -72.010303 
+L 409.149064 -73.121573 
+L 411.056482 -74.232842 
+L 412.963899 -75.344112 
+L 414.871316 -76.455381 
+L 416.778733 -77.566651 
+L 418.68615 -78.67792 
+L 420.593568 -79.78919 
+L 420.593568 -80.233698 
+L 420.593568 -80.233698 
+L 418.68615 -80.233698 
+L 416.778733 -80.233698 
+L 414.871316 -80.233698 
+L 412.963899 -80.233698 
+L 411.056482 -80.233698 
+L 409.149064 -80.233698 
+L 407.241647 -80.233698 
+L 405.33423 -80.233698 
+L 403.426813 -80.233698 
+L 401.519396 -80.233698 
+L 399.611978 -80.233698 
+L 397.704561 -80.233698 
+L 395.797144 -80.233698 
+L 393.889727 -80.233698 
+L 391.98231 -80.233698 
+L 390.074892 -80.233698 
+L 388.167475 -80.233698 
+L 386.260058 -80.233698 
+L 384.352641 -80.233698 
+L 382.445223 -80.233698 
+L 380.537806 -80.233698 
+L 378.630389 -80.233698 
+L 376.722972 -80.233698 
+L 374.815555 -80.233698 
+L 372.908137 -80.233698 
+L 371.00072 -80.233698 
+L 369.093303 -80.233698 
+L 367.185886 -80.233698 
+L 365.278469 -80.233698 
+L 363.371051 -80.233698 
+L 361.463634 -80.233698 
+L 359.556217 -80.233698 
+L 357.6488 -80.233698 
+L 355.741383 -80.233698 
+L 353.833965 -80.233698 
+L 351.926548 -80.233698 
+L 350.019131 -80.233698 
+L 348.111714 -80.233698 
+L 346.204297 -80.233698 
+L 344.296879 -80.233698 
+L 342.389462 -80.233698 
+L 340.482045 -80.233698 
+L 338.574628 -80.233698 
+L 336.66721 -80.233698 
+L 334.759793 -80.233698 
+L 332.852376 -80.233698 
+L 330.944959 -80.233698 
+L 329.037542 -80.233698 
+L 327.130124 -80.233698 
+L 325.222707 -80.233698 
+L 323.31529 -80.233698 
+L 321.407873 -80.233698 
+L 319.500456 -80.233698 
+L 317.593038 -80.233698 
+L 315.685621 -80.233698 
+L 313.778204 -80.233698 
+L 311.870787 -80.233698 
+L 309.96337 -80.233698 
+L 308.055952 -80.233698 
+L 306.148535 -80.233698 
+L 304.241118 -80.233698 
+L 302.333701 -80.233698 
+L 300.426284 -80.233698 
+L 298.518866 -80.233698 
+L 296.611449 -80.233698 
+L 294.704032 -80.233698 
+L 292.796615 -80.233698 
+L 290.889197 -80.233698 
+L 288.98178 -80.233698 
+L 287.074363 -80.233698 
+L 285.166946 -80.233698 
+L 283.259529 -80.233698 
+L 281.352111 -80.233698 
+L 279.444694 -80.233698 
+L 277.537277 -80.233698 
+L 275.62986 -80.233698 
+L 273.722443 -80.233698 
+L 271.815025 -80.233698 
+L 269.907608 -80.233698 
+L 268.000191 -80.233698 
+L 266.092774 -80.233698 
+L 264.185357 -80.233698 
+L 262.277939 -80.233698 
+L 260.370522 -80.233698 
+L 258.463105 -80.233698 
+L 256.555688 -80.233698 
+L 254.64827 -80.233698 
+L 252.740853 -80.233698 
+L 250.833436 -80.233698 
+L 248.926019 -80.233698 
+L 247.018602 -80.233698 
+L 245.111184 -80.233698 
+L 243.203767 -80.233698 
+L 241.29635 -80.233698 
+L 239.388933 -80.233698 
+L 237.481516 -80.233698 
+L 235.574098 -80.233698 
+L 233.666681 -80.233698 
+L 231.759264 -80.233698 
+L 229.851847 -80.233698 
+L 227.94443 -80.233698 
+L 226.037012 -80.233698 
+L 224.129595 -80.233698 
+L 222.222178 -80.233698 
+L 220.314761 -80.233698 
+L 218.407344 -80.233698 
+L 216.499926 -80.233698 
+L 214.592509 -80.233698 
+L 212.685092 -80.233698 
+L 210.777675 -80.233698 
+L 208.870257 -80.233698 
+L 206.96284 -80.233698 
+L 205.055423 -80.233698 
+L 203.148006 -80.233698 
+L 201.240589 -80.233698 
+L 199.333171 -80.233698 
+L 197.425754 -80.233698 
+L 195.518337 -80.233698 
+L 193.61092 -80.233698 
+L 191.703503 -80.233698 
+L 189.796085 -80.233698 
+L 187.888668 -80.233698 
+L 185.981251 -80.233698 
+L 184.073834 -80.233698 
+L 182.166417 -80.233698 
+L 180.258999 -80.233698 
+L 178.351582 -80.233698 
+L 176.444165 -80.233698 
+L 174.536748 -80.233698 
+L 172.629331 -80.233698 
+L 170.721913 -80.233698 
+L 168.814496 -80.233698 
+L 166.907079 -80.233698 
+L 164.999662 -80.233698 
+L 163.092244 -80.233698 
+L 161.184827 -80.233698 
+L 159.27741 -80.233698 
+L 157.369993 -80.233698 
+L 155.462576 -80.233698 
+L 153.555158 -80.233698 
+L 151.647741 -80.233698 
+L 149.740324 -80.233698 
+L 147.832907 -80.233698 
+L 145.92549 -80.233698 
+L 144.018072 -80.233698 
+L 142.110655 -80.233698 
+L 140.203238 -80.233698 
+L 138.295821 -80.233698 
+L 136.388404 -80.233698 
+L 134.480986 -80.233698 
+L 132.573569 -80.233698 
+L 130.666152 -80.233698 
+L 128.758735 -80.233698 
+L 126.851317 -80.233698 
+L 124.9439 -80.233698 
+L 123.036483 -80.233698 
+L 121.129066 -80.233698 
+L 119.221649 -80.233698 
+L 117.314231 -80.233698 
+L 115.406814 -80.233698 
+L 113.499397 -80.233698 
+L 111.59198 -80.233698 
+L 109.684563 -80.233698 
+L 107.777145 -80.233698 
+L 105.869728 -80.233698 
+L 103.962311 -80.233698 
+L 102.054894 -80.233698 
+L 100.147477 -80.233698 
+L 98.240059 -80.233698 
+L 96.332642 -80.233698 
+L 94.425225 -80.233698 
+L 92.517808 -80.233698 
+L 90.610391 -80.233698 
+L 88.702973 -80.233698 
+L 86.795556 -80.233698 
+L 84.888139 -80.233698 
+L 82.980722 -80.233698 
+L 81.073304 -80.233698 
+L 79.165887 -80.233698 
+z
+" style="stroke: #b54b43; stroke-opacity: 0.12"/>
+    </defs>
+    <g clip-path="url(#c5-p534d47834d)">
+     <use xlink:href="#c5-mfa4790746f" x="0" y="253.19952" style="fill: #b54b43; fill-opacity: 0.12; stroke: #b54b43; stroke-opacity: 0.12"/>
+    </g>
+   </g>
+   <g id="c5-line2d_24">
+    <path d="M 79.165887 206.19278 
+L 363.371051 206.19278 
+L 365.278469 205.637146 
+L 649.483633 40.05799 
+L 649.483633 40.05799 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #172e3d; stroke-width: 2.4; stroke-linecap: square"/>
+   </g>
+   <g id="c5-line2d_25">
+    <path d="M 50.65 172.965822 
+L 677.99952 172.965822 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke: #64737e; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="c5-line2d_26">
+    <path d="M 421.356535 214.49952 
+L 421.356535 31.75125 
+" clip-path="url(#c5-p534d47834d)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+   </g>
+   <g id="c5-text_18">
+    <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #bc8439" x="430.86183" y="67.054893" transform="rotate(-0 430.86183 67.054893)">到期損平 163.00</text>
+   </g>
+   <g id="c5-text_19">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="50.65" y="16.75125" transform="rotate(-0 50.65 16.75125)">NVDA · 到期損益，不是到期前報價</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c5-p534d47834d">
+   <rect x="50.65" y="31.75125" width="627.34952" height="182.74827"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>例：到期股價 160，Call 到期價值仍為 0，虧 300 美元／口；162 時仍虧 100；163 才到期損平。</figcaption></figure></section><section id="greeks"><div class="kicker">06 / TIME & VOLATILITY</div><h2>方向看對，時間與 IV 仍可能讓 Call 虧損。</h2><div class="table-wrap"><table><thead><tr><th>P1 合約快照</th><th>TSLA 12/18 410C</th><th>NVDA 12/7 160C</th></tr></thead><tbody><tr><td>IV</td><td>48.75%</td><td>67.56%</td></tr><tr><td>Delta／Gamma</td><td>0.6187／0.008842</td><td>0.3318／0.028811</td></tr><tr><td>Theta（每股／日）</td><td>−0.5340</td><td>−0.4304</td></tr><tr><td>Vega（每股／IV 1 個百分點）</td><td>0.3466</td><td>0.06666</td></tr><tr><td>標的上漲 1 美元：一階影響／口</td><td>約 +61.87 美元</td><td>約 +33.18 美元</td></tr><tr><td>時間過一天：其他不變／口</td><td>約 −53.40 美元</td><td>約 −43.04 美元</td></tr><tr><td>IV 下跌 10 個百分點：一階影響／口</td><td>約 −346.59 美元</td><td>約 −66.66 美元</td></tr><tr><td>12/1 內含價值／P1 參考時間價值</td><td>14.46／11.54</td><td>0／3.58</td></tr></tbody></table></div><figure><svg role="img" aria-label="單日時間耗損占權利金快照比例：TSLA 2.05%，NVDA 12.02%；非固定每日損失" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.19952 224.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.860334</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c7-figure_1">
+  <g id="c7-patch_1">
+   <path d="M 0 224.39952 
+L 685.19952 224.39952 
+L 685.19952 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c7-axes_1">
+   <g id="c7-patch_2">
+    <path d="M 91.290625 185.59952 
+L 677.99952 185.59952 
+L 677.99952 7.2 
+L 91.290625 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c7-matplotlib.axis_1">
+    <g id="c7-xtick_1">
+     <g id="c7-line2d_1"/>
+     <g id="c7-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="91.290625" y="200.558895" transform="rotate(-0 91.290625 200.558895)">0</text>
+     </g>
+    </g>
+    <g id="c7-xtick_2">
+     <g id="c7-line2d_2"/>
+     <g id="c7-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="169.518478" y="200.558895" transform="rotate(-0 169.518478 200.558895)">2</text>
+     </g>
+    </g>
+    <g id="c7-xtick_3">
+     <g id="c7-line2d_3"/>
+     <g id="c7-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="247.74633" y="200.558895" transform="rotate(-0 247.74633 200.558895)">4</text>
+     </g>
+    </g>
+    <g id="c7-xtick_4">
+     <g id="c7-line2d_4"/>
+     <g id="c7-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="325.974183" y="200.558895" transform="rotate(-0 325.974183 200.558895)">6</text>
+     </g>
+    </g>
+    <g id="c7-xtick_5">
+     <g id="c7-line2d_5"/>
+     <g id="c7-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="404.202036" y="200.558895" transform="rotate(-0 404.202036 200.558895)">8</text>
+     </g>
+    </g>
+    <g id="c7-xtick_6">
+     <g id="c7-line2d_6"/>
+     <g id="c7-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="482.429888" y="200.558895" transform="rotate(-0 482.429888 200.558895)">10</text>
+     </g>
+    </g>
+    <g id="c7-xtick_7">
+     <g id="c7-line2d_7"/>
+     <g id="c7-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="560.657741" y="200.558895" transform="rotate(-0 560.657741 200.558895)">12</text>
+     </g>
+    </g>
+    <g id="c7-xtick_8">
+     <g id="c7-line2d_8"/>
+     <g id="c7-text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="638.885594" y="200.558895" transform="rotate(-0 638.885594 200.558895)">14</text>
+     </g>
+    </g>
+    <g id="c7-text_9">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="384.645073" y="214.908895" transform="rotate(-0 384.645073 214.908895)">單日 Theta / P1 權利金快照（僅局部敏感度）</text>
+    </g>
+   </g>
+   <g id="c7-matplotlib.axis_2">
+    <g id="c7-ytick_1">
+     <g id="c7-line2d_9">
+      <path d="M 91.290625 40.475146 
+L 677.99952 40.475146 
+" clip-path="url(#c7-p82aed68786)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c7-line2d_10"/>
+     <g id="c7-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="84.290625" y="44.454833" transform="rotate(-0 84.290625 44.454833)">TSLA 12/18 410C</text>
+     </g>
+    </g>
+    <g id="c7-ytick_2">
+     <g id="c7-line2d_11">
+      <path d="M 91.290625 152.324374 
+L 677.99952 152.324374 
+" clip-path="url(#c7-p82aed68786)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c7-line2d_12"/>
+     <g id="c7-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="84.290625" y="156.304062" transform="rotate(-0 84.290625 156.304062)">NVDA 12/7 160C</text>
+     </g>
+    </g>
+   </g>
+   <g id="c7-patch_3">
+    <path d="M 91.290625 15.309069 
+L 171.628733 15.309069 
+L 171.628733 65.641222 
+L 91.290625 65.641222 
+z
+" clip-path="url(#c7-p82aed68786)" style="fill: #1e786b"/>
+   </g>
+   <g id="c7-patch_4">
+    <path d="M 91.290625 127.158298 
+L 561.560908 127.158298 
+L 561.560908 177.490451 
+L 91.290625 177.490451 
+z
+" clip-path="url(#c7-p82aed68786)" style="fill: #b54b43"/>
+   </g>
+   <g id="c7-text_12">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="181.407215" y="43.876396" transform="rotate(-0 181.407215 43.876396)">2.05%</text>
+   </g>
+   <g id="c7-text_13">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="571.33939" y="155.725624" transform="rotate(-0 571.33939 155.725624)">12.02%</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c7-p82aed68786">
+   <rect x="91.290625" y="7.2" width="586.708895" height="178.39952"/>
+  </clipPath>
+ </defs>
+</svg>
+<figcaption>這是 P1 提供的 Greeks 對同來源權利金的局部比例，不是每天固定扣款。不同來源模型與更新時點不同，不能拿來倒推精確成交價。</figcaption></figure><p>例如股價不變、IV 下滑 10 個百分點、再過一天，一階估算的價值壓力約為 TSLA <strong>−400 美元／口</strong>、NVDA <strong>−110 美元／口</strong>。這是壓力情境，不是報價預測：Greeks 會變、時間耗損不線性，週末也不是免費的等待時間，不能把今天 Theta 直接乘剩餘天數。<a class="src" href="#S11">[11]</a><a class="src" href="#S12">[12]</a></p><p class="small">P1 Greeks 沒有逐筆更新時間；TSLA 的 Delta／IV 與 Optionistics 12/1 的 0.6632／47.39% 不一致。表格只展示 P1 模型敏感度，不混用另一來源數字計價，也不把 Delta 說成交易勝率。</p></section>
+<section id="options"><div class="kicker">07 / POSITIONING</div><h2>GEX 用來理解價位，不能替你保證止跌。</h2><div class="table-wrap"><table><thead><tr><th>到期日限定快照</th><th>TSLA 12/18</th><th>NVDA 12/7</th></tr></thead><tbody><tr><td>Net GEX</td><td>+118.98M 美元／股價變動 1%</td><td>+9.11M 美元／股價變動 1%</td></tr><tr><td>模型 Gamma flip</td><td>371.72</td><td>146.00</td></tr><tr><td>Put／Call OI 比</td><td>0.60</td><td>0.50</td></tr><tr><td>最大 Call OI 履約價</td><td>500</td><td>180</td></tr><tr><td>最大 Put OI 履約價</td><td>350</td><td>141</td></tr><tr><td>你持有合約：OI／當日成交量</td><td>6,633／2,102</td><td>6,819／11,929</td></tr></tbody></table></div><figure><svg role="img" aria-label="TSLA 履約價 GEX 模型分布，不代表實際莊家部位或資金流入" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.19952 238.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.334532</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c3-figure_1">
+  <g id="c3-patch_1">
+   <path d="M 0 238.79952 
+L 685.19952 238.79952 
+L 685.19952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c3-axes_1">
+   <g id="c3-patch_2">
+    <path d="M 39.65 200.09952 
+L 677.99952 200.09952 
+L 677.99952 31.75125 
+L 39.65 31.75125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c3-matplotlib.axis_1">
+    <g id="c3-xtick_1">
+     <g id="c3-line2d_1"/>
+     <g id="c3-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="80.590225" y="215.058895" transform="rotate(-0 80.590225 215.058895)">390</text>
+     </g>
+    </g>
+    <g id="c3-xtick_2">
+     <g id="c3-line2d_2"/>
+     <g id="c3-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="160.085806" y="215.058895" transform="rotate(-0 160.085806 215.058895)">400</text>
+     </g>
+    </g>
+    <g id="c3-xtick_3">
+     <g id="c3-line2d_3"/>
+     <g id="c3-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="239.581388" y="215.058895" transform="rotate(-0 239.581388 215.058895)">410</text>
+     </g>
+    </g>
+    <g id="c3-xtick_4">
+     <g id="c3-line2d_4"/>
+     <g id="c3-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="319.076969" y="215.058895" transform="rotate(-0 319.076969 215.058895)">420</text>
+     </g>
+    </g>
+    <g id="c3-xtick_5">
+     <g id="c3-line2d_5"/>
+     <g id="c3-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="398.572551" y="215.058895" transform="rotate(-0 398.572551 215.058895)">430</text>
+     </g>
+    </g>
+    <g id="c3-xtick_6">
+     <g id="c3-line2d_6"/>
+     <g id="c3-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="478.068132" y="215.058895" transform="rotate(-0 478.068132 215.058895)">440</text>
+     </g>
+    </g>
+    <g id="c3-xtick_7">
+     <g id="c3-line2d_7"/>
+     <g id="c3-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="557.563714" y="215.058895" transform="rotate(-0 557.563714 215.058895)">450</text>
+     </g>
+    </g>
+    <g id="c3-xtick_8">
+     <g id="c3-line2d_8"/>
+     <g id="c3-text_8">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="637.059295" y="215.058895" transform="rotate(-0 637.059295 215.058895)">460</text>
+     </g>
+    </g>
+    <g id="c3-text_9">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="358.82476" y="229.308895" transform="rotate(-0 358.82476 229.308895)">履約價</text>
+    </g>
+   </g>
+   <g id="c3-matplotlib.axis_2">
+    <g id="c3-ytick_1">
+     <g id="c3-line2d_9">
+      <path d="M 39.65 177.165638 
+L 677.99952 177.165638 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c3-line2d_10"/>
+     <g id="c3-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="32.65" y="181.145326" transform="rotate(-0 32.65 181.145326)">0</text>
+     </g>
+    </g>
+    <g id="c3-ytick_2">
+     <g id="c3-line2d_11">
+      <path d="M 39.65 142.424035 
+L 677.99952 142.424035 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c3-line2d_12"/>
+     <g id="c3-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="32.65" y="146.403722" transform="rotate(-0 32.65 146.403722)">5</text>
+     </g>
+    </g>
+    <g id="c3-ytick_3">
+     <g id="c3-line2d_13">
+      <path d="M 39.65 107.682432 
+L 677.99952 107.682432 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c3-line2d_14"/>
+     <g id="c3-text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="32.65" y="111.662119" transform="rotate(-0 32.65 111.662119)">10</text>
+     </g>
+    </g>
+    <g id="c3-ytick_4">
+     <g id="c3-line2d_15">
+      <path d="M 39.65 72.940828 
+L 677.99952 72.940828 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c3-line2d_16"/>
+     <g id="c3-text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="32.65" y="76.920516" transform="rotate(-0 32.65 76.920516)">15</text>
+     </g>
+    </g>
+    <g id="c3-ytick_5">
+     <g id="c3-line2d_17">
+      <path d="M 39.65 38.199225 
+L 677.99952 38.199225 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c3-line2d_18"/>
+     <g id="c3-text_14">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="32.65" y="42.178912" transform="rotate(-0 32.65 42.178912)">20</text>
+     </g>
+    </g>
+    <g id="c3-text_15">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.259375" y="115.925385" transform="rotate(-90 15.259375 115.925385)">GEX（百萬美元 / 股價變動 1%）</text>
+    </g>
+   </g>
+   <g id="c3-patch_3">
+    <path d="M 68.665887 177.165638 
+L 92.514562 177.165638 
+L 92.514562 192.447326 
+L 68.665887 192.447326 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #b54b43"/>
+   </g>
+   <g id="c3-patch_4">
+    <path d="M 108.413678 177.165638 
+L 132.262353 177.165638 
+L 132.262353 166.22838 
+L 108.413678 166.22838 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_5">
+    <path d="M 148.161469 177.165638 
+L 172.010143 177.165638 
+L 172.010143 145.614324 
+L 148.161469 145.614324 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_6">
+    <path d="M 187.90926 177.165638 
+L 211.757934 177.165638 
+L 211.757934 158.006567 
+L 187.90926 158.006567 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_7">
+    <path d="M 227.65705 177.165638 
+L 251.505725 177.165638 
+L 251.505725 146.602788 
+L 227.65705 146.602788 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_8">
+    <path d="M 267.404841 177.165638 
+L 291.253516 177.165638 
+L 291.253516 140.383876 
+L 267.404841 140.383876 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_9">
+    <path d="M 307.152632 177.165638 
+L 331.001306 177.165638 
+L 331.001306 113.145442 
+L 307.152632 113.145442 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_10">
+    <path d="M 346.900423 177.165638 
+L 370.749097 177.165638 
+L 370.749097 139.624951 
+L 346.900423 139.624951 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_11">
+    <path d="M 386.648214 177.165638 
+L 410.496888 177.165638 
+L 410.496888 155.189984 
+L 386.648214 155.189984 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_12">
+    <path d="M 426.396004 177.165638 
+L 450.244679 177.165638 
+L 450.244679 99.108158 
+L 426.396004 99.108158 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_13">
+    <path d="M 466.143795 177.165638 
+L 489.99247 177.165638 
+L 489.99247 55.260888 
+L 466.143795 55.260888 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_14">
+    <path d="M 505.891586 177.165638 
+L 529.74026 177.165638 
+L 529.74026 112.656941 
+L 505.891586 112.656941 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_15">
+    <path d="M 545.639377 177.165638 
+L 569.488051 177.165638 
+L 569.488051 39.403444 
+L 545.639377 39.403444 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_16">
+    <path d="M 585.387167 177.165638 
+L 609.235842 177.165638 
+L 609.235842 141.100471 
+L 585.387167 141.100471 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-patch_17">
+    <path d="M 625.134958 177.165638 
+L 648.983633 177.165638 
+L 648.983633 131.403663 
+L 625.134958 131.403663 
+z
+" clip-path="url(#c3-p33c861a889)" style="fill: #1e786b"/>
+   </g>
+   <g id="c3-line2d_19">
+    <path d="M 354.531999 200.09952 
+L 354.531999 31.75125 
+" clip-path="url(#c3-p33c861a889)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+   </g>
+   <g id="c3-text_16">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="39.65" y="16.75125" transform="rotate(-0 39.65 16.75125)">TSLA · 僅持有合約到期日的 GEX</text>
+   </g>
+   <g id="c3-legend_1">
+    <g id="c3-line2d_20">
+     <path d="M 606.169676 43.864688 
+L 615.169676 43.864688 
+L 624.169676 43.864688 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+    </g>
+    <g id="c3-text_17">
+     <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="631.369676" y="47.014688" transform="rotate(-0 631.369676 47.014688)">12/1 收盤</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c3-p33c861a889">
+   <rect x="39.65" y="31.75125" width="638.34952" height="168.34827"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><figure><svg role="img" aria-label="NVDA 履約價 GEX 模型分布，不代表實際莊家部位或資金流入" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="auto" viewBox="0 0 685.19952 238.79952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-02T21:40:00.785035</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="c6-figure_1">
+  <g id="c6-patch_1">
+   <path d="M 0 238.79952 
+L 685.19952 238.79952 
+L 685.19952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="c6-axes_1">
+   <g id="c6-patch_2">
+    <path d="M 37.570313 200.09952 
+L 677.99952 200.09952 
+L 677.99952 31.75125 
+L 37.570313 31.75125 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="c6-matplotlib.axis_1">
+    <g id="c6-xtick_1">
+     <g id="c6-line2d_1"/>
+     <g id="c6-text_1">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="80.542835" y="215.058895" transform="rotate(-0 80.542835 215.058895)">145</text>
+     </g>
+    </g>
+    <g id="c6-xtick_2">
+     <g id="c6-line2d_2"/>
+     <g id="c6-text_2">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="172.956862" y="215.058895" transform="rotate(-0 172.956862 215.058895)">150</text>
+     </g>
+    </g>
+    <g id="c6-xtick_3">
+     <g id="c6-line2d_3"/>
+     <g id="c6-text_3">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="265.370889" y="215.058895" transform="rotate(-0 265.370889 215.058895)">155</text>
+     </g>
+    </g>
+    <g id="c6-xtick_4">
+     <g id="c6-line2d_4"/>
+     <g id="c6-text_4">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="357.784916" y="215.058895" transform="rotate(-0 357.784916 215.058895)">160</text>
+     </g>
+    </g>
+    <g id="c6-xtick_5">
+     <g id="c6-line2d_5"/>
+     <g id="c6-text_5">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="450.198943" y="215.058895" transform="rotate(-0 450.198943 215.058895)">165</text>
+     </g>
+    </g>
+    <g id="c6-xtick_6">
+     <g id="c6-line2d_6"/>
+     <g id="c6-text_6">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="542.61297" y="215.058895" transform="rotate(-0 542.61297 215.058895)">170</text>
+     </g>
+    </g>
+    <g id="c6-xtick_7">
+     <g id="c6-line2d_7"/>
+     <g id="c6-text_7">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="635.026997" y="215.058895" transform="rotate(-0 635.026997 215.058895)">175</text>
+     </g>
+    </g>
+    <g id="c6-text_8">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="357.784916" y="229.308895" transform="rotate(-0 357.784916 229.308895)">履約價</text>
+    </g>
+   </g>
+   <g id="c6-matplotlib.axis_2">
+    <g id="c6-ytick_1">
+     <g id="c6-line2d_8">
+      <path d="M 37.570313 198.207975 
+L 677.99952 198.207975 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_9"/>
+     <g id="c6-text_9">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="202.187662" transform="rotate(-0 30.570313 202.187662)">-1</text>
+     </g>
+    </g>
+    <g id="c6-ytick_2">
+     <g id="c6-line2d_10">
+      <path d="M 37.570313 166.890165 
+L 677.99952 166.890165 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_11"/>
+     <g id="c6-text_10">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="170.869853" transform="rotate(-0 30.570313 170.869853)">0</text>
+     </g>
+    </g>
+    <g id="c6-ytick_3">
+     <g id="c6-line2d_12">
+      <path d="M 37.570313 135.572356 
+L 677.99952 135.572356 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_13"/>
+     <g id="c6-text_11">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="139.552044" transform="rotate(-0 30.570313 139.552044)">1</text>
+     </g>
+    </g>
+    <g id="c6-ytick_4">
+     <g id="c6-line2d_14">
+      <path d="M 37.570313 104.254547 
+L 677.99952 104.254547 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_15"/>
+     <g id="c6-text_12">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="108.234234" transform="rotate(-0 30.570313 108.234234)">2</text>
+     </g>
+    </g>
+    <g id="c6-ytick_5">
+     <g id="c6-line2d_16">
+      <path d="M 37.570313 72.936738 
+L 677.99952 72.936738 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_17"/>
+     <g id="c6-text_13">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="76.916425" transform="rotate(-0 30.570313 76.916425)">3</text>
+     </g>
+    </g>
+    <g id="c6-ytick_6">
+     <g id="c6-line2d_18">
+      <path d="M 37.570313 41.618928 
+L 677.99952 41.618928 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke: #e0e6e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="c6-line2d_19"/>
+     <g id="c6-text_14">
+      <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: end; fill: #64737e" x="30.570313" y="45.598616" transform="rotate(-0 30.570313 45.598616)">4</text>
+     </g>
+    </g>
+    <g id="c6-text_15">
+     <text style="font-size: 10px; font-family: 'Noto Sans CJK JP'; text-anchor: middle; fill: #64737e" x="15.259375" y="115.925385" transform="rotate(-90 15.259375 115.925385)">GEX（百萬美元 / 股價變動 1%）</text>
+    </g>
+   </g>
+   <g id="c6-patch_3">
+    <path d="M 66.680731 166.890165 
+L 94.404939 166.890165 
+L 94.404939 192.447326 
+L 66.680731 192.447326 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #b54b43"/>
+   </g>
+   <g id="c6-patch_4">
+    <path d="M 85.163536 166.890165 
+L 112.887745 166.890165 
+L 112.887745 176.928396 
+L 85.163536 176.928396 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #b54b43"/>
+   </g>
+   <g id="c6-patch_5">
+    <path d="M 103.646342 166.890165 
+L 131.37055 166.890165 
+L 131.37055 167.753376 
+L 103.646342 167.753376 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #b54b43"/>
+   </g>
+   <g id="c6-patch_6">
+    <path d="M 122.129147 166.890165 
+L 149.853355 166.890165 
+L 149.853355 172.36147 
+L 122.129147 172.36147 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #b54b43"/>
+   </g>
+   <g id="c6-patch_7">
+    <path d="M 140.611953 166.890165 
+L 168.336161 166.890165 
+L 168.336161 172.445422 
+L 140.611953 172.445422 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #b54b43"/>
+   </g>
+   <g id="c6-patch_8">
+    <path d="M 159.094758 166.890165 
+L 186.818966 166.890165 
+L 186.818966 159.924777 
+L 159.094758 159.924777 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_9">
+    <path d="M 205.301772 166.890165 
+L 233.02598 166.890165 
+L 233.02598 159.208405 
+L 205.301772 159.208405 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_10">
+    <path d="M 251.508785 166.890165 
+L 279.232993 166.890165 
+L 279.232993 112.809402 
+L 251.508785 112.809402 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_11">
+    <path d="M 297.715799 166.890165 
+L 325.440007 166.890165 
+L 325.440007 137.09409 
+L 297.715799 137.09409 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_12">
+    <path d="M 343.922812 166.890165 
+L 371.64702 166.890165 
+L 371.64702 39.403444 
+L 343.922812 39.403444 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_13">
+    <path d="M 390.129826 166.890165 
+L 417.854034 166.890165 
+L 417.854034 151.657085 
+L 390.129826 151.657085 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_14">
+    <path d="M 436.336839 166.890165 
+L 464.061047 166.890165 
+L 464.061047 127.260745 
+L 436.336839 127.260745 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_15">
+    <path d="M 482.543853 166.890165 
+L 510.268061 166.890165 
+L 510.268061 159.190183 
+L 482.543853 159.190183 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_16">
+    <path d="M 528.750866 166.890165 
+L 556.475074 166.890165 
+L 556.475074 100.84961 
+L 528.750866 100.84961 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_17">
+    <path d="M 574.95788 166.890165 
+L 602.682088 166.890165 
+L 602.682088 156.738151 
+L 574.95788 156.738151 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-patch_18">
+    <path d="M 621.164893 166.890165 
+L 648.889101 166.890165 
+L 648.889101 142.748958 
+L 621.164893 142.748958 
+z
+" clip-path="url(#c6-p095cbb4dea)" style="fill: #1e786b"/>
+   </g>
+   <g id="c6-line2d_20">
+    <path d="M 296.237174 200.09952 
+L 296.237174 31.75125 
+" clip-path="url(#c6-p095cbb4dea)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+   </g>
+   <g id="c6-text_16">
+    <text style="font-size: 12px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="37.570313" y="16.75125" transform="rotate(-0 37.570313 16.75125)">NVDA · 僅持有合約到期日的 GEX</text>
+   </g>
+   <g id="c6-legend_1">
+    <g id="c6-line2d_21">
+     <path d="M 606.169676 43.864688 
+L 615.169676 43.864688 
+L 624.169676 43.864688 
+" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #bc8439"/>
+    </g>
+    <g id="c6-text_17">
+     <text style="font-size: 9px; font-family: 'Noto Sans CJK JP'; text-anchor: start; fill: #172e3d" x="631.369676" y="47.014688" transform="rotate(-0 631.369676 47.014688)">12/1 收盤</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="c6-p095cbb4dea">
+   <rect x="37.570313" y="31.75125" width="640.429208" height="168.34827"/>
+  </clipPath>
+ </defs>
+</svg>
+</figure><p>本次只取各自持有合約的到期日，排除其他到期日混雜。正 GEX 依賴「Call 正、Put 負」及 dealer 持倉假設，不是觀察到的實際莊家庫存。440／450 或 160 附近的集中，可能影響避險行為，也可能在事件中被穿越；不能宣稱必漲、必壓制或必吸向該價位。</p><p>NVDA 成交量大於 OI 也不能證明機構買 Call：沒有逐筆買賣方向、開平倉分類或主動成交資料。OI 更新亦與另一來源不同。<strong>不把 500／180 最大 OI 說成目標價，也不拿 371.72／146 當這兩筆短天期 Call 的停損。</strong></p></section>
+<section id="calendar"><div class="kicker">08 / EVENT CLOCK</div><h2>先決定是否跨事件，再決定抱多久。</h2><p>以下全為 2026 年；台灣時間 UTC+8。美東 EST 加 13 小時，美中 CST 加 14 小時。</p><div class="table-wrap"><table><thead><tr><th>台灣時間</th><th>美國時間</th><th>事件／期限</th><th>對兩筆部位的影響</th></tr></thead><tbody><tr><td>12/2 22:30</td><td>12/2 09:30 ET</td><td>正常交易時段開盤</td><td>先核對正確合約與有效 Bid／Ask；若已觸發退出，不等 15 分鐘評估新訊號。</td></tr><tr><td>12/3 04:45</td><td>12/2 15:45 ET</td><td>NVDA 當日時間退出</td><td>未站穩 160，清掉剩餘部位；這是本報告建議期限。</td></tr><tr><td>12/3 22:55</td><td>12/3 09:55 ET</td><td>NVDA 事件前退出期限</td><td>即使前一天轉強，基準方案也在此之前平倉。</td></tr><tr><td>12/3 23:00</td><td>12/3 10:00 ET</td><td>黃仁勳參議院銀行委員會聽證會 <a class="src" href="#S4">[4]</a></td><td>盤中政策與出口管制標題風險；不預設方向。</td></tr><tr><td>12/4 04:45</td><td>12/3 15:45 ET</td><td>TSLA 事件前退出期限</td><td>股東會前 15 分鐘處理，不等到正常期權交易結束。</td></tr><tr><td>12/4 05:00</td><td>12/3 15:00 CT</td><td>Tesla 年度股東會 <a class="src" href="#S5">[5]</a></td><td>相當於 16:00 ET；一般期權正常時段已結束，無法假設可隨時停損。</td></tr><tr><td>12/4 21:30</td><td>12/4 08:30 ET</td><td>美國非農就業報告 <a class="src" href="#S6">[6]</a></td><td>若違反前述期限仍持有，會承擔額外的隔夜／開盤跳空。</td></tr><tr><td>12/8 05:00</td><td>12/7 16:00 ET</td><td>NVDA 合約到期日正常收盤</td><td>不是建議持有期限；行權與券商處理截止依券商規定。</td></tr><tr><td>12/10 03:00／03:30</td><td>12/9 14:00／14:30 ET</td><td>FOMC 決議／記者會 <a class="src" href="#S7">[7]</a></td><td>NVDA 此合約已到期；TSLA 若重建部位才需另訂計畫。</td></tr><tr><td>12/10 21:30</td><td>12/10 08:30 ET</td><td>CPI <a class="src" href="#S6">[6]</a></td><td>TSLA 到期前另一重大波動事件。</td></tr><tr><td>12/19 05:00</td><td>12/18 16:00 ET</td><td>TSLA 合約到期日正常收盤</td><td>不以這天作為預設退出日期。</td></tr></tbody></table></div><p class="small">P1 財報日曆僅提供 TSLA 2027/1/27、NVDA 2027/2/24 的估計日期，均晚於本次合約到期；未視為公司正式公告。本次最近的主風險是股東會／聽證會與經濟數據。</p></section>
+<section id="payoff"><div class="kicker">09 / EXPIRATION MATH</div><h2>假設一直持有到期，最後會剩多少？</h2><div class="two"><div><h3>TSLA · 每口成本 1,796 美元</h3><div class="table-wrap"><table><thead><tr><th>到期股價</th><th>到期價值／口</th><th>淨損益／口</th></tr></thead><tbody><tr><td>400.00</td><td>0</td><td>-1,796</td></tr><tr><td>410.00</td><td>0</td><td>-1,796</td></tr><tr><td>420.00</td><td>1,000</td><td>-796</td></tr><tr><td>424.46</td><td>1,446</td><td>-350</td></tr><tr><td>427.96</td><td>1,796</td><td>-0</td></tr><tr><td>430.00</td><td>2,000</td><td>+204</td></tr><tr><td>440.00</td><td>3,000</td><td>+1,204</td></tr><tr><td>450.00</td><td>4,000</td><td>+2,204</td></tr></tbody></table></div></div><div><h3>NVDA · 每口成本 300 美元</h3><div class="table-wrap"><table><thead><tr><th>到期股價</th><th>到期價值／口</th><th>淨損益／口</th></tr></thead><tbody><tr><td>150.00</td><td>0</td><td>-300</td></tr><tr><td>156.67</td><td>0</td><td>-300</td></tr><tr><td>160.00</td><td>0</td><td>-300</td></tr><tr><td>162.00</td><td>200</td><td>-100</td></tr><tr><td>163.00</td><td>300</td><td>+0</td></tr><tr><td>165.00</td><td>500</td><td>+200</td></tr><tr><td>170.00</td><td>1,000</td><td>+700</td></tr></tbody></table></div></div></div><p>公式：每口到期損益 = 100 × max（到期股價 − 履約價，0）− 每口權利金成本。上表不計費用，不含任何到期前時間價值。<a class="src" href="#S10">[10]</a></p><div class="callout"><strong>避免意外接成股票。</strong>美式實值 Call 到期可能由券商行權；標準 1 口 TSLA 410C 對應買入 100 股、履約金額 US$41,000，NVDA 160C 則為 US$16,000。若不想持股，應在到期前用「賣出平倉」處理，確認券商截止時間。行權成股票後，風險型態已不同於單純損失權利金。<a class="src" href="#S10">[10]</a></div></section>
+<section id="calculator"><div class="kicker">10 / YOUR NUMBERS</div><h2>用券商實際數字重新試算。</h2><p>這是離線計算器，不連線抓報價、不傳送輸入、不下單。口數與整筆總成本可以調整；預設成本只是本報告假設。報告其他表格及交易價位不會隨計算器改變。所有結果未扣費用。</p><div class="two"><div class="card calc" data-symbol="TSLA" data-strike="410"><h3>TSLA 410C</h3><div class="inputgrid"><label for="TSLA-qty">持有口數<input id="TSLA-qty" name="qty" type="number" min="1" step="1" value="1"></label><label for="TSLA-cost">整筆總成本 USD<input id="TSLA-cost" name="cost" type="number" min="0.01" step="0.01" value="1796"></label><label for="TSLA-exit">假設平倉價／股 USD<input id="TSLA-exit" name="exit" type="number" min="0" step="0.01" placeholder="填入券商可成交報價"></label><label for="TSLA-stock">假設到期股價 USD<input id="TSLA-stock" name="stock" type="number" min="0" step="0.01" placeholder="填入到期情境股價"></label></div><div class="result" role="status" aria-live="polite"><p data-output="cost">每股成本：待計算</p><p data-output="breakeven">到期損平：待計算</p><p data-output="close">填入平倉價後計算損益。</p><p data-output="expiry">填入到期股價後計算損益。</p></div></div><div class="card calc" data-symbol="NVDA" data-strike="160"><h3>NVDA 160C</h3><div class="inputgrid"><label for="NVDA-qty">持有口數<input id="NVDA-qty" name="qty" type="number" min="1" step="1" value="1"></label><label for="NVDA-cost">整筆總成本 USD<input id="NVDA-cost" name="cost" type="number" min="0.01" step="0.01" value="300"></label><label for="NVDA-exit">假設平倉價／股 USD<input id="NVDA-exit" name="exit" type="number" min="0" step="0.01" placeholder="填入券商可成交報價"></label><label for="NVDA-stock">假設到期股價 USD<input id="NVDA-stock" name="stock" type="number" min="0" step="0.01" placeholder="填入到期情境股價"></label></div><div class="result" role="status" aria-live="polite"><p data-output="cost">每股成本：待計算</p><p data-output="breakeven">到期損平：待計算</p><p data-output="close">填入平倉價後計算損益。</p><p data-output="expiry">填入到期股價後計算損益。</p></div></div></div><noscript><p>瀏覽器未啟用 JavaScript。請用：平倉損益＝口數×100×平倉價−整筆總成本；到期損平＝履約價＋總成本÷（口數×100）。</p></noscript></section>
+<section id="execution"><div class="kicker">11 / EXECUTION</div><h2>今晚只做三件事。</h2><ol class="steps"><li><strong>核對部位：</strong>確認年份、履約價、到期日、買權、口數、每口成本與合約乘數。不要把 P1 回傳的 B1SLA 系列誤當成持有的 TSLA 美式標準合約。</li><li><strong>先處理 NVDA，再管理 TSLA：</strong>以券商有效 Bid／Ask 評估賣出平倉；不要看 Last 就認定可以成交。開盤價差若過大，使用可成交限價並即時調整；停損限價可能不成交，市價則可能滑價，沒有能保證損失上限的委託方式。</li><li><strong>遵守已選期限：</strong>不攤平、不用增加口數追回損失、不直接換遠月來掩蓋原交易結果。沒有即時短腿 Bid／Ask，因此本報告不假設可以用某個固定收入轉成價差。若日後要轉倉或加賣 Call，應獨立核算新交易的價格、上限、剩餘風險與行權風險。</li></ol><p>若實際口數或成本不同，先用上方計算器重算，不要直接照抄 22.00、26.94、2.10、3.90。這些權利金價位是依假設成本提出的管理規則；股票結構價位則來自日線或明示的除息平移。</p></section>
+<section id="sources"><div class="kicker">12 / SOURCES & LIMITS</div><h2>資料時間與可核對範圍。</h2><ul><li>P1 quote 時戳為美東 12/1 16:00（台灣 12/2 05:00）；livePrice 為空。cycle／bars 截至 12/1。options_chain 雖標示 early_trading，as_of_close 仍為 12/1，不當成 12/2 盤中成交。</li><li>NVDA P1 Last 3.58、OI 6,819；Optionistics 12/1 Last 3.70、OI 4,882。TSLA P1 OI 6,633，另一來源 7,662。未把來源混在一起創造單一精準即時快照。</li><li>股價收盤小幅差異、成交量差異與 RVOL 的來源／時段不同均保留；沒有以全天 RVOL 冒充盤中同時段量比。沒有可驗證的即時 IV Rank、逐筆資金流或真實 dealer 庫存。</li><li>NVDA 除息只對舊股票技術位做明示的 0.25 平移；這是執行參考，不重新計算整套趨勢，也不變更標準履約價。</li><li>來源事實、成本假設及本報告交易判斷分開標示。沒有虛構勝率，沒有將到期損平、GEX 或新聞當成獲利保證。</li></ul><p><a href="data/2026-12-02.json">下載本次 P1 資料快照與假設（JSON）</a></p><ol class="sources"><li id="S1">P1Research 12/2 查詢快照：本報告附帶 JSON</li><li id="S2"><a href="https://www.optionistics.com/quotes/option-prices?optsym=TSLA++261218C00410000" target="_blank" rel="noopener noreferrer">Optionistics：TSLA 2026-12-18 410C，12/1 歷史報價</a></li><li id="S3"><a href="https://www.optionistics.com/quotes/stock-option-chains/NVDA?date=2026-12-01&amp;expirations=0&amp;expiry=2026-12-07&amp;greeks=0&amp;nonstd=-1&amp;putcall=all&amp;range=ntm" target="_blank" rel="noopener noreferrer">Optionistics：NVDA 2026-12-07 選擇權鏈，12/1</a></li><li id="S4"><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank" rel="noopener noreferrer">美國參議院銀行委員會：12/3 聽證會</a></li><li id="S5"><a href="https://www.votetesla.com/wp-content/uploads/2026/10/Tesla-Letter-to-Shareholders-10-29-26.pdf" target="_blank" rel="noopener noreferrer">Tesla 官方股東信：12/3 15:00 CT 股東會</a></li><li id="S6"><a href="https://www.bls.gov/schedule/2026/" target="_blank" rel="noopener noreferrer">BLS：2026 年官方發布行事曆</a></li><li id="S7"><a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener noreferrer">Federal Reserve：2026 年 12 月行事曆</a></li><li id="S8"><a href="https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/" target="_blank" rel="noopener noreferrer">Reuters：12/2 美股盤前／科技股回落</a></li><li id="S9"><a href="https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/" target="_blank" rel="noopener noreferrer">Reuters：Tesla 11 月中國製造車銷量</a></li><li id="S10"><a href="https://www.optionseducation.org/strategies/all-strategies/long-call" target="_blank" rel="noopener noreferrer">OIC：Long Call</a></li><li id="S11"><a href="https://www.optionseducation.org/advancedconcepts/theta" target="_blank" rel="noopener noreferrer">OIC：Theta 與週末時間耗損</a></li><li id="S12"><a href="https://www.optionseducation.org/advancedconcepts/vega" target="_blank" rel="noopener noreferrer">OIC：Vega 的單位與意義</a></li><li id="S13"><a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027" target="_blank" rel="noopener noreferrer">NVIDIA 官方：每股 0.25 美元股利／12/2 記錄日</a></li><li id="S14"><a href="https://cdr.cibc.com/documents/corporate-actions/2367/en/nvda-dividend-prelim.pdf" target="_blank" rel="noopener noreferrer">CIBC 公司行動公告：NVDA 原股 12/2 除息</a></li></ol></section><footer>2026-12-02 · T1 Daily Report<br>研究只處理本次提供的兩筆 Call。價格、費用、口數與成交結果以券商實際資料為準。<br><a href="/">← 返回文章列表</a></footer></main><script>
+function optionResult(quantity,totalCost,strike,exitPrice,expiryStock){
+ if(!Number.isInteger(quantity)||quantity<1||!Number.isFinite(totalCost)||totalCost<=0)return null;
+ const perShare=totalCost/(quantity*100);
+ return {perShare,breakeven:strike+perShare,close:exitPrice===null?null:quantity*100*exitPrice-totalCost,expiry:expiryStock===null?null:quantity*100*Math.max(expiryStock-strike,0)-totalCost};
+}
+function refresh(card){
+ const val=n=>{const e=card.querySelector('[name="'+n+'"]');if(e.value.trim()==='')return null;const x=Number(e.value);return Number.isFinite(x)&&x>=0?x:null};
+ const r=optionResult(val('qty'),val('cost'),Number(card.dataset.strike),val('exit'),val('stock'));
+ const out=n=>card.querySelector('[data-output="'+n+'"]');
+ if(!r){for(const n of ['cost','breakeven','close','expiry'])out(n).textContent='請輸入正整數口數與大於 0 的總成本。';return;}
+ const money=x=>'US$'+x.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+ out('cost').textContent='每股成本：'+money(r.perShare);out('breakeven').textContent='到期損平股價：'+money(r.breakeven);
+ for(const [n,label,blank] of [['close','依輸入平倉價的損益：','填入平倉價後計算損益。'],['expiry','假設到期損益：','填入到期股價後計算損益。']]){out(n).textContent=r[n]===null?blank:label+money(r[n]);out(n).className=r[n]===null?'':r[n]<0?'loss':'gain';}
+}
+document.querySelectorAll('.calc').forEach(card=>{card.addEventListener('input',()=>refresh(card));refresh(card);});
+</script></body></html>

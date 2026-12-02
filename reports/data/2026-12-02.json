@@ -1,0 +1,4050 @@
+{
+  "reportDateTaipei": "2026-12-02",
+  "userInput": {
+    "TSLA": {
+      "strike": 410,
+      "expiry": "2026-12-18",
+      "enteredCost": 1796
+    },
+    "NVDA": {
+      "strike": 160,
+      "expiry": "2026-12-07",
+      "enteredCost": 300
+    }
+  },
+  "assumptions": {
+    "quantityPerPosition": 1,
+    "costCurrency": "USD",
+    "costMeaning": "total premium per one standard 100-share contract; user has not confirmed",
+    "feesExcluded": true
+  },
+  "p1": {
+    "quote": {
+      "count": 7,
+      "found": 5,
+      "results": {
+        "TSLA": {
+          "symbol": "TSLA",
+          "price": 424.46,
+          "livePrice": null,
+          "prevClose": 424.46,
+          "size": 0,
+          "dayChange": 10.73,
+          "dayChangePct": 2.59348,
+          "volume": 34789631,
+          "tsUnix": 1796158800
+        },
+        "NVDA": {
+          "symbol": "NVDA",
+          "price": 156.67,
+          "livePrice": null,
+          "prevClose": 156.67,
+          "size": 0,
+          "dayChange": 4.12,
+          "dayChangePct": 2.70075,
+          "volume": 229901157,
+          "tsUnix": 1796158800
+        },
+        "SPY": {
+          "symbol": "SPY",
+          "price": 738.95,
+          "livePrice": null,
+          "prevClose": 738.95,
+          "size": 0,
+          "dayChange": 6.03,
+          "dayChangePct": 0.82274,
+          "volume": 40643462,
+          "tsUnix": 1796158800
+        },
+        "QQQ": {
+          "symbol": "QQQ",
+          "price": 670.12335,
+          "livePrice": null,
+          "prevClose": 670.12335,
+          "size": 0,
+          "dayChange": 11.97335,
+          "dayChangePct": 1.81924,
+          "volume": 48371362,
+          "tsUnix": 1796158801
+        },
+        "SOXX": {
+          "symbol": "SOXX",
+          "price": 144.86,
+          "livePrice": null,
+          "prevClose": 144.86,
+          "size": 0,
+          "dayChange": 6.95,
+          "dayChangePct": 5.03952,
+          "volume": 40634770,
+          "tsUnix": 1796158800
+        },
+        "VIX": null,
+        "DXY": null
+      }
+    },
+    "cycle": {
+      "updatedAt": "2026-12-02T13:26:36.358Z",
+      "count": 5,
+      "data": [
+        {
+          "symbol": "TSLA",
+          "asOfDate": "2026-12-01",
+          "bars": 618,
+          "close": 424.46,
+          "cycle": "Cycle1",
+          "cycleName": "Uptrend",
+          "cycleColor": "#00c853",
+          "cycleScore": 0.5634,
+          "streakDays": 3,
+          "transition": {
+            "from": "Cycle2",
+            "to": "Cycle1",
+            "date": "2026-11-27",
+            "label": "C2 -> C1",
+            "icon": "🟡"
+          },
+          "transitionHistory": [
+            {
+              "from": "Cycle2",
+              "to": "Cycle1",
+              "date": "2026-11-27",
+              "label": "C2 -> C1",
+              "icon": "🟡"
+            },
+            {
+              "from": "Cycle3",
+              "to": "Cycle2",
+              "date": "2026-11-24",
+              "label": "C3 -> C2",
+              "icon": "🟡"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-11-20",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle1",
+              "to": "Cycle2",
+              "date": "2026-11-19",
+              "label": "C1 -> C2",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle1",
+              "date": "2026-11-12",
+              "label": "C2 -> C1",
+              "icon": "🟡"
+            }
+          ],
+          "ema": {
+            "ema5": 404.87,
+            "ema20": 388.45,
+            "ema40": 382.62
+          },
+          "ema200": {
+            "value": 379.53,
+            "slope": "rising",
+            "regime": "long_term_bullish",
+            "cross": null,
+            "supportHold": false,
+            "reclaim": false,
+            "longTermBuyCandidate": false
+          },
+          "macd": {
+            "short": {
+              "params": "5,20,9",
+              "macd": 16.4209,
+              "signal": 4.6524,
+              "hist": 11.7686,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "medium": {
+              "params": "5,40,9",
+              "macd": 22.2497,
+              "signal": 8.3598,
+              "hist": 13.8899,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "long": {
+              "params": "20,40,9",
+              "macd": 5.8287,
+              "signal": 3.7074,
+              "hist": 2.1213,
+              "goldenCross": false,
+              "deadCross": false
+            }
+          },
+          "atr5": 20.05,
+          "atr10": 19.75,
+          "atr20": 18.01,
+          "ce": {
+            "trend": "bullish",
+            "icon": "🟢",
+            "label": "bearish -> bullish",
+            "flipDate": "2026-11-23",
+            "streak": 6
+          },
+          "signal": {
+            "entryDate": "2026-11-23",
+            "entryPrice": 385.46,
+            "barsHeld": 5,
+            "pnl": 10.12,
+            "greenCandleSL": 347.6,
+            "ceStopLine": 386.17,
+            "hasSeenCycle1SinceEntry": true,
+            "cycle1Peak": 425.66,
+            "pulledBackFromPeak": true,
+            "prevCeLong": 375.9,
+            "ceTouchedOnClose": false,
+            "shortDeadCross": false,
+            "stillHolding": true,
+            "exitReason": null
+          },
+          "positionBias": "long",
+          "error": null
+        },
+        {
+          "symbol": "NVDA",
+          "asOfDate": "2026-12-01",
+          "bars": 618,
+          "close": 156.67,
+          "cycle": "Cycle4",
+          "cycleName": "Downtrend",
+          "cycleColor": "#f44336",
+          "cycleScore": -1,
+          "streakDays": 27,
+          "transition": {
+            "from": "Cycle3",
+            "to": "Cycle4",
+            "date": "2026-10-23",
+            "label": "C3 -> C4",
+            "icon": "🔴"
+          },
+          "transitionHistory": [
+            {
+              "from": "Cycle3",
+              "to": "Cycle4",
+              "date": "2026-10-23",
+              "label": "C3 -> C4",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-10-15",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle1",
+              "to": "Cycle2",
+              "date": "2026-10-14",
+              "label": "C1 -> C2",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle1",
+              "date": "2026-09-21",
+              "label": "C2 -> C1",
+              "icon": "🟡"
+            },
+            {
+              "from": "Cycle3",
+              "to": "Cycle2",
+              "date": "2026-09-17",
+              "label": "C3 -> C2",
+              "icon": "🟡"
+            }
+          ],
+          "ema": {
+            "ema5": 153.35,
+            "ema20": 165.44,
+            "ema40": 181.99
+          },
+          "ema200": {
+            "value": 198.07,
+            "slope": "falling",
+            "regime": "long_term_bearish",
+            "cross": null,
+            "supportHold": false,
+            "reclaim": false,
+            "longTermBuyCandidate": false
+          },
+          "macd": {
+            "short": {
+              "params": "5,20,9",
+              "macd": -12.0929,
+              "signal": -17.7678,
+              "hist": 5.6749,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "medium": {
+              "params": "5,40,9",
+              "macd": -28.636,
+              "signal": -33.4428,
+              "hist": 4.8067,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "long": {
+              "params": "20,40,9",
+              "macd": -16.5431,
+              "signal": -15.675,
+              "hist": -0.8681,
+              "goldenCross": false,
+              "deadCross": false
+            }
+          },
+          "atr5": 12.54,
+          "atr10": 12.77,
+          "atr20": 11.13,
+          "ce": {
+            "trend": "bullish",
+            "icon": "🟢",
+            "label": "bearish -> bullish",
+            "flipDate": "2026-12-01",
+            "streak": 1
+          },
+          "signal": {
+            "entryDate": "2026-12-01",
+            "entryPrice": 156.67,
+            "barsHeld": 0,
+            "pnl": 0,
+            "greenCandleSL": 141.17,
+            "ceStopLine": 151.99,
+            "hasSeenCycle1SinceEntry": false,
+            "cycle1Peak": null,
+            "pulledBackFromPeak": false,
+            "prevCeLong": 150.81,
+            "ceTouchedOnClose": false,
+            "shortDeadCross": false,
+            "stillHolding": true,
+            "exitReason": null
+          },
+          "positionBias": "neutral",
+          "error": null
+        },
+        {
+          "symbol": "SPY",
+          "asOfDate": "2026-12-01",
+          "bars": 618,
+          "close": 738.95,
+          "cycle": "Cycle4",
+          "cycleName": "Downtrend",
+          "cycleColor": "#f44336",
+          "cycleScore": -0.5212,
+          "streakDays": 21,
+          "transition": {
+            "from": "Cycle3",
+            "to": "Cycle4",
+            "date": "2026-11-02",
+            "label": "C3 -> C4",
+            "icon": "🔴"
+          },
+          "transitionHistory": [
+            {
+              "from": "Cycle3",
+              "to": "Cycle4",
+              "date": "2026-11-02",
+              "label": "C3 -> C4",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-10-30",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle3",
+              "to": "Cycle2",
+              "date": "2026-10-28",
+              "label": "C3 -> C2",
+              "icon": "🟡"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-10-23",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle1",
+              "to": "Cycle2",
+              "date": "2026-10-16",
+              "label": "C1 -> C2",
+              "icon": "🔴"
+            }
+          ],
+          "ema": {
+            "ema5": 729.9,
+            "ema20": 735.8,
+            "ema40": 745.55
+          },
+          "ema200": {
+            "value": 733.54,
+            "slope": "rising",
+            "regime": "long_term_bullish",
+            "cross": "ema200_bull_cross",
+            "supportHold": false,
+            "reclaim": true,
+            "longTermBuyCandidate": false
+          },
+          "macd": {
+            "short": {
+              "params": "5,20,9",
+              "macd": -5.9025,
+              "signal": -12.8554,
+              "hist": 6.9529,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "medium": {
+              "params": "5,40,9",
+              "macd": -15.6448,
+              "signal": -21.8847,
+              "hist": 6.2399,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "long": {
+              "params": "20,40,9",
+              "macd": -9.7423,
+              "signal": -9.0293,
+              "hist": -0.713,
+              "goldenCross": false,
+              "deadCross": false
+            }
+          },
+          "atr5": 14.71,
+          "atr10": 15.01,
+          "atr20": 13.13,
+          "ce": {
+            "trend": "bullish",
+            "icon": "🟢",
+            "label": "bearish -> bullish",
+            "flipDate": "2026-11-27",
+            "streak": 3
+          },
+          "signal": {
+            "entryDate": "2026-11-27",
+            "entryPrice": 728.32,
+            "barsHeld": 2,
+            "pnl": 1.46,
+            "greenCandleSL": 695.45,
+            "ceStopLine": 733.02,
+            "hasSeenCycle1SinceEntry": false,
+            "cycle1Peak": null,
+            "pulledBackFromPeak": false,
+            "prevCeLong": 731.31,
+            "ceTouchedOnClose": false,
+            "shortDeadCross": false,
+            "stillHolding": true,
+            "exitReason": null
+          },
+          "positionBias": "neutral",
+          "error": null
+        },
+        {
+          "symbol": "QQQ",
+          "asOfDate": "2026-12-01",
+          "bars": 618,
+          "close": 670.12,
+          "cycle": "Cycle4",
+          "cycleName": "Downtrend",
+          "cycleColor": "#f44336",
+          "cycleScore": -0.6205,
+          "streakDays": 26,
+          "transition": {
+            "from": "Cycle3",
+            "to": "Cycle4",
+            "date": "2026-10-26",
+            "label": "C3 -> C4",
+            "icon": "🔴"
+          },
+          "transitionHistory": [
+            {
+              "from": "Cycle3",
+              "to": "Cycle4",
+              "date": "2026-10-26",
+              "label": "C3 -> C4",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-10-16",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle1",
+              "to": "Cycle2",
+              "date": "2026-10-15",
+              "label": "C1 -> C2",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle3",
+              "to": "Cycle1",
+              "date": "2026-09-18",
+              "label": "C3 -> C1",
+              "icon": "🟡"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-09-15",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            }
+          ],
+          "ema": {
+            "ema5": 655.64,
+            "ema20": 664.16,
+            "ema40": 681.58
+          },
+          "ema200": {
+            "value": 680.67,
+            "slope": "falling",
+            "regime": "long_term_bearish",
+            "cross": null,
+            "supportHold": false,
+            "reclaim": false,
+            "longTermBuyCandidate": false
+          },
+          "macd": {
+            "short": {
+              "params": "5,20,9",
+              "macd": -8.5131,
+              "signal": -18.887,
+              "hist": 10.3739,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "medium": {
+              "params": "5,40,9",
+              "macd": -25.9386,
+              "signal": -36.0954,
+              "hist": 10.1568,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "long": {
+              "params": "20,40,9",
+              "macd": -17.4255,
+              "signal": -17.2084,
+              "hist": -0.2171,
+              "goldenCross": false,
+              "deadCross": false
+            }
+          },
+          "atr5": 20.65,
+          "atr10": 20.9,
+          "atr20": 18.53,
+          "ce": {
+            "trend": "bullish",
+            "icon": "🟢",
+            "label": "bearish -> bullish",
+            "flipDate": "2026-11-30",
+            "streak": 2
+          },
+          "signal": {
+            "entryDate": "2026-11-30",
+            "entryPrice": 658.15,
+            "barsHeld": 1,
+            "pnl": 1.82,
+            "greenCandleSL": 607.74,
+            "ceStopLine": 653.77,
+            "hasSeenCycle1SinceEntry": false,
+            "cycle1Peak": null,
+            "pulledBackFromPeak": false,
+            "prevCeLong": 651.98,
+            "ceTouchedOnClose": false,
+            "shortDeadCross": false,
+            "stillHolding": true,
+            "exitReason": null
+          },
+          "positionBias": "neutral",
+          "error": null
+        },
+        {
+          "symbol": "SOXX",
+          "asOfDate": "2026-12-01",
+          "bars": 618,
+          "close": 144.86,
+          "cycle": "Cycle4",
+          "cycleName": "Downtrend",
+          "cycleColor": "#f44336",
+          "cycleScore": -0.7511,
+          "streakDays": 31,
+          "transition": {
+            "from": "Cycle3",
+            "to": "Cycle4",
+            "date": "2026-10-19",
+            "label": "C3 -> C4",
+            "icon": "🔴"
+          },
+          "transitionHistory": [
+            {
+              "from": "Cycle3",
+              "to": "Cycle4",
+              "date": "2026-10-19",
+              "label": "C3 -> C4",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle2",
+              "to": "Cycle3",
+              "date": "2026-10-14",
+              "label": "C2 -> C3",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle1",
+              "to": "Cycle2",
+              "date": "2026-10-13",
+              "label": "C1 -> C2",
+              "icon": "🔴"
+            },
+            {
+              "from": "Cycle6",
+              "to": "Cycle1",
+              "date": "2026-09-23",
+              "label": "C6 -> C1",
+              "icon": "🟢"
+            },
+            {
+              "from": "Cycle5",
+              "to": "Cycle6",
+              "date": "2026-09-21",
+              "label": "C5 -> C6",
+              "icon": "🟢"
+            }
+          ],
+          "ema": {
+            "ema5": 137.99,
+            "ema20": 143.08,
+            "ema40": 152.5
+          },
+          "ema200": {
+            "value": 155.67,
+            "slope": "falling",
+            "regime": "long_term_bearish",
+            "cross": null,
+            "supportHold": false,
+            "reclaim": false,
+            "longTermBuyCandidate": false
+          },
+          "macd": {
+            "short": {
+              "params": "5,20,9",
+              "macd": -5.0891,
+              "signal": -9.1899,
+              "hist": 4.1007,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "medium": {
+              "params": "5,40,9",
+              "macd": -14.5166,
+              "signal": -18.5936,
+              "hist": 4.077,
+              "goldenCross": false,
+              "deadCross": false
+            },
+            "long": {
+              "params": "20,40,9",
+              "macd": -9.4275,
+              "signal": -9.4038,
+              "hist": -0.0237,
+              "goldenCross": false,
+              "deadCross": false
+            }
+          },
+          "atr5": 9.52,
+          "atr10": 9.66,
+          "atr20": 8.91,
+          "ce": {
+            "trend": "bullish",
+            "icon": "🟢",
+            "label": "bearish -> bullish",
+            "flipDate": "2026-12-01",
+            "streak": 1
+          },
+          "signal": {
+            "entryDate": "2026-12-01",
+            "entryPrice": 144.86,
+            "barsHeld": 0,
+            "pnl": 0,
+            "greenCandleSL": 118.18,
+            "ceStopLine": 139.25,
+            "hasSeenCycle1SinceEntry": false,
+            "cycle1Peak": null,
+            "pulledBackFromPeak": false,
+            "prevCeLong": 138.84,
+            "ceTouchedOnClose": false,
+            "shortDeadCross": false,
+            "stillHolding": true,
+            "exitReason": null
+          },
+          "positionBias": "neutral",
+          "error": null
+        }
+      ]
+    },
+    "volatility": {
+      "count": 3,
+      "results": [
+        {
+          "symbol": "TSLA",
+          "close": 424.46,
+          "volume": 34460114,
+          "hvWindow": 20,
+          "hvShort": 76.68,
+          "hv60": 51.51,
+          "hvRatio": 1.49,
+          "rvol": 0.96,
+          "atr5": 20.05,
+          "atr10": 19.75,
+          "atr20": 18.02,
+          "atrPct": 4.65,
+          "bb": {
+            "upper": 422.63,
+            "middle": 383.71,
+            "lower": 344.79,
+            "width": 20.29
+          }
+        },
+        {
+          "symbol": "NVDA",
+          "close": 156.67,
+          "volume": 227976172,
+          "hvWindow": 20,
+          "hvShort": 128.46,
+          "hv60": 76.99,
+          "hvRatio": 1.67,
+          "rvol": 0.63,
+          "atr5": 12.54,
+          "atr10": 12.77,
+          "atr20": 11.12,
+          "atrPct": 8.15,
+          "bb": {
+            "upper": 202.98,
+            "middle": 164.45,
+            "lower": 125.91,
+            "width": 46.87
+          }
+        },
+        {
+          "symbol": "QQQ",
+          "close": 670.12,
+          "volume": 47781145,
+          "hvWindow": 20,
+          "hvShort": 48.35,
+          "hv60": 31.88,
+          "hvRatio": 1.52,
+          "rvol": 0.77,
+          "atr5": 20.66,
+          "atr10": 20.9,
+          "atr20": 18.54,
+          "atrPct": 3.12,
+          "bb": {
+            "upper": 704.47,
+            "middle": 661.35,
+            "lower": 618.23,
+            "width": 13.04
+          }
+        }
+      ]
+    },
+    "tsla_chain": {
+      "count": 1,
+      "results": [
+        {
+          "underlying": "TSLA",
+          "spot": 424.46,
+          "market_status": "early_trading",
+          "as_of_close": "2026-12-01",
+          "snapshot_missing": 0,
+          "contracts": [
+            {
+              "ticker": "O:B1SLA261218C00400000",
+              "type": "call",
+              "strike": 400,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00405000",
+              "type": "call",
+              "strike": 405,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00410000",
+              "type": "call",
+              "strike": 410,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00415000",
+              "type": "call",
+              "strike": 415,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00420000",
+              "type": "call",
+              "strike": 420,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00425000",
+              "type": "call",
+              "strike": 425,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00430000",
+              "type": "call",
+              "strike": 430,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00435000",
+              "type": "call",
+              "strike": 435,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:B1SLA261218C00440000",
+              "type": "call",
+              "strike": 440,
+              "expiry": "2026-12-18",
+              "exercise_style": "european",
+              "shares_per_contract": 100,
+              "iv": 0,
+              "open_interest": 0,
+              "volume": null,
+              "greeks": null
+            },
+            {
+              "ticker": "O:TSLA261218C00400000",
+              "type": "call",
+              "strike": 400,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.485703737061346,
+              "open_interest": 11686,
+              "volume": 1742,
+              "greeks": {
+                "delta": 0.7059205043980441,
+                "gamma": 0.008039579365324416,
+                "theta": -0.48789160518691516,
+                "vega": 0.2982818694900054
+              },
+              "last_price": 32.7,
+              "previous_close": 32.7,
+              "day_open": 28.8,
+              "day_high": 33.6,
+              "day_low": 25.67,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00405000",
+              "type": "call",
+              "strike": 405,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.5002265604277518,
+              "open_interest": 3011,
+              "volume": 569,
+              "greeks": {
+                "delta": 0.661234256069408,
+                "gamma": 0.008369559366686423,
+                "theta": -0.5339242023126631,
+                "vega": 0.3438521997357985
+              },
+              "last_price": 29.4,
+              "previous_close": 29.4,
+              "day_open": 25.6,
+              "day_high": 30.15,
+              "day_low": 22.95,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00410000",
+              "type": "call",
+              "strike": 410,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.4875209935489309,
+              "open_interest": 6633,
+              "volume": 2102,
+              "greeks": {
+                "delta": 0.6186789687730112,
+                "gamma": 0.008841546288463079,
+                "theta": -0.5340273938475589,
+                "vega": 0.34659377347666187
+              },
+              "last_price": 26,
+              "previous_close": 26,
+              "day_open": 21.9,
+              "day_high": 26.7,
+              "day_low": 19.75,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00415000",
+              "type": "call",
+              "strike": 415,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.4728725400909253,
+              "open_interest": 3494,
+              "volume": 1758,
+              "greeks": {
+                "delta": 0.5740373006691156,
+                "gamma": 0.00938801494323838,
+                "theta": -0.5317855317400495,
+                "vega": 0.34939981124895353
+              },
+              "last_price": 22.65,
+              "previous_close": 22.65,
+              "day_open": 19.65,
+              "day_high": 23.46,
+              "day_low": 17,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00420000",
+              "type": "call",
+              "strike": 420,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.46554810760268384,
+              "open_interest": 8703,
+              "volume": 5203,
+              "greeks": {
+                "delta": 0.5268027934501108,
+                "gamma": 0.009827067053720415,
+                "theta": -0.5373314473829476,
+                "vega": 0.35228080088730374
+              },
+              "last_price": 19.71,
+              "previous_close": 19.71,
+              "day_open": 17,
+              "day_high": 20.5,
+              "day_low": 14.45,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00425000",
+              "type": "call",
+              "strike": 425,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.47184976333232825,
+              "open_interest": 4791,
+              "volume": 3230,
+              "greeks": {
+                "delta": 0.48037714465043285,
+                "gamma": 0.00956209060796724,
+                "theta": -0.5351571803665738,
+                "vega": 0.3551099139490128
+              },
+              "last_price": 17.04,
+              "previous_close": 17.04,
+              "day_open": 14.1,
+              "day_high": 17.63,
+              "day_low": 12.48,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00430000",
+              "type": "call",
+              "strike": 430,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.4584977813932586,
+              "open_interest": 9919,
+              "volume": 3813,
+              "greeks": {
+                "delta": 0.43067813454091036,
+                "gamma": 0.009693728611218748,
+                "theta": -0.5111089719840064,
+                "vega": 0.3580616706423863
+              },
+              "last_price": 14.55,
+              "previous_close": 14.55,
+              "day_open": 12.35,
+              "day_high": 15.2,
+              "day_low": 10.45,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00435000",
+              "type": "call",
+              "strike": 435,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.45713510011296987,
+              "open_interest": 8207,
+              "volume": 1958,
+              "greeks": {
+                "delta": 0.3822376106338877,
+                "gamma": 0.009578254000098584,
+                "theta": -0.5003414018307123,
+                "vega": 0.36096409937067797
+              },
+              "last_price": 12.35,
+              "previous_close": 12.35,
+              "day_open": 10,
+              "day_high": 13.11,
+              "day_low": 9.45,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00440000",
+              "type": "call",
+              "strike": 440,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.4588492306953012,
+              "open_interest": 14899,
+              "volume": 2964,
+              "greeks": {
+                "delta": 0.3410620089789958,
+                "gamma": 0.009054755197135724,
+                "theta": -0.4755810806146709,
+                "vega": 0.31832189240560266
+              },
+              "last_price": 10.5,
+              "previous_close": 10.5,
+              "day_open": 8.65,
+              "day_high": 10.95,
+              "day_low": 7.3,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00445000",
+              "type": "call",
+              "strike": 445,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.45206948566920374,
+              "open_interest": 6370,
+              "volume": 967,
+              "greeks": {
+                "delta": 0.29621964559451625,
+                "gamma": 0.008635656526829738,
+                "theta": -0.4394633931263076,
+                "vega": 0.3209352705732061
+              },
+              "last_price": 8.75,
+              "previous_close": 8.75,
+              "day_open": 7.35,
+              "day_high": 9.28,
+              "day_low": 6.3,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:TSLA261218C00450000",
+              "type": "call",
+              "strike": 450,
+              "expiry": "2026-12-18",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.4469429868395388,
+              "open_interest": 17205,
+              "volume": 5337,
+              "greeks": {
+                "delta": 0.25098479615494806,
+                "gamma": 0.008167690084095064,
+                "theta": -0.4053265348389547,
+                "vega": 0.3235628973149418
+              },
+              "last_price": 7.3,
+              "previous_close": 7.3,
+              "day_open": 6,
+              "day_high": 7.8,
+              "day_low": 4.9,
+              "day_change": 0,
+              "day_change_pct": 0
+            }
+          ]
+        }
+      ]
+    },
+    "nvda_chain": {
+      "count": 1,
+      "results": [
+        {
+          "underlying": "NVDA",
+          "spot": 156.67,
+          "market_status": "early_trading",
+          "as_of_close": "2026-12-01",
+          "snapshot_missing": 0,
+          "contracts": [
+            {
+              "ticker": "O:NVDA261207C00150000",
+              "type": "call",
+              "strike": 150,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.7230751286267497,
+              "open_interest": 2341,
+              "volume": 886,
+              "greeks": {
+                "delta": 0.6286535170328666,
+                "gamma": 0.02809318032579289,
+                "theta": -0.4840698055015766,
+                "vega": 0.07340021189578785
+              },
+              "last_price": 9,
+              "previous_close": 9,
+              "day_open": 10.5,
+              "day_high": 11.85,
+              "day_low": 8.7,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00152500",
+              "type": "call",
+              "strike": 152.5,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.6713447944374634,
+              "open_interest": 744,
+              "volume": 922,
+              "greeks": {
+                "delta": 0.5572965514172323,
+                "gamma": 0.031599905827153,
+                "theta": -0.4687562375620962,
+                "vega": 0.07409563639599229
+              },
+              "last_price": 7,
+              "previous_close": 7,
+              "day_open": 8.3,
+              "day_high": 10.04,
+              "day_low": 7,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00155000",
+              "type": "call",
+              "strike": 155,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.686232488795773,
+              "open_interest": 3102,
+              "volume": 2652,
+              "greeks": {
+                "delta": 0.4803655222830435,
+                "gamma": 0.031196667334312943,
+                "theta": -0.48226676355053144,
+                "vega": 0.07479054584409049
+              },
+              "last_price": 5.64,
+              "previous_close": 5.64,
+              "day_open": 7,
+              "day_high": 8.4,
+              "day_low": 5.64,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00157500",
+              "type": "call",
+              "strike": 157.5,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.6873667651202062,
+              "open_interest": 1646,
+              "volume": 2942,
+              "greeks": {
+                "delta": 0.4046623255207986,
+                "gamma": 0.030323887648879114,
+                "theta": -0.46947780049795274,
+                "vega": 0.07548158263232732
+              },
+              "last_price": 4.56,
+              "previous_close": 4.56,
+              "day_open": 6.1,
+              "day_high": 6.9,
+              "day_low": 4.45,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00160000",
+              "type": "call",
+              "strike": 160,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.6756322947971629,
+              "open_interest": 6819,
+              "volume": 11929,
+              "greeks": {
+                "delta": 0.3318266333163859,
+                "gamma": 0.028810592766131394,
+                "theta": -0.43042664636282324,
+                "vega": 0.06665531035232887
+              },
+              "last_price": 3.58,
+              "previous_close": 3.58,
+              "day_open": 4.6,
+              "day_high": 5.65,
+              "day_low": 3.45,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00162500",
+              "type": "call",
+              "strike": 162.5,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.6853592136640965,
+              "open_interest": 844,
+              "volume": 1592,
+              "greeks": {
+                "delta": 0.26878025771092323,
+                "gamma": 0.0258696852401447,
+                "theta": -0.3971854026982088,
+                "vega": 0.06724533957054447
+              },
+              "last_price": 2.73,
+              "previous_close": 2.73,
+              "day_open": 3.85,
+              "day_high": 4.46,
+              "day_low": 2.61,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00165000",
+              "type": "call",
+              "strike": 165,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.6972171158115937,
+              "open_interest": 2790,
+              "volume": 5806,
+              "greeks": {
+                "delta": 0.21723211241695484,
+                "gamma": 0.02262843290343681,
+                "theta": -0.3591919751966372,
+                "vega": 0.05186529913401456
+              },
+              "last_price": 2.1,
+              "previous_close": 2.1,
+              "day_open": 2.87,
+              "day_high": 3.5,
+              "day_low": 2,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00167500",
+              "type": "call",
+              "strike": 167.5,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.703519921233342,
+              "open_interest": 573,
+              "volume": 2011,
+              "greeks": {
+                "delta": 0.1711494959336239,
+                "gamma": 0.01931277312300033,
+                "theta": -0.3118882260480102,
+                "vega": 0.0523070714371662
+              },
+              "last_price": 1.56,
+              "previous_close": 1.56,
+              "day_open": 2.22,
+              "day_high": 2.7,
+              "day_low": 1.53,
+              "day_change": 0,
+              "day_change_pct": 0
+            },
+            {
+              "ticker": "O:NVDA261207C00170000",
+              "type": "call",
+              "strike": 170,
+              "expiry": "2026-12-07",
+              "exercise_style": "american",
+              "shares_per_contract": 100,
+              "iv": 0.7125144755891354,
+              "open_interest": 5411,
+              "volume": 7661,
+              "greeks": {
+                "delta": 0.1326976289674122,
+                "gamma": 0.01620918305211196,
+                "theta": -0.2683034728699569,
+                "vega": 0.03516088145114654
+              },
+              "last_price": 1.17,
+              "previous_close": 1.17,
+              "day_open": 1.71,
+              "day_high": 2.06,
+              "day_low": 1.13,
+              "day_change": 0,
+              "day_change_pct": 0
+            }
+          ]
+        }
+      ]
+    },
+    "news": {
+      "count": 2,
+      "results": [
+        {
+          "symbol": "TSLA",
+          "count": 6,
+          "articles": [
+            {
+              "published": "2026-12-02 07:34:39",
+              "title": "Tesla's November China-made EV sales fall 1.1% year on year",
+              "publisher": "Reuters",
+              "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+            },
+            {
+              "published": "2026-12-02 07:15:00",
+              "title": "Musk Says Joining Tesla and SpaceX Is “A Good Idea”—The Hidden Clue Is What Comes First",
+              "publisher": "24/7 Wall Street",
+              "url": "https://247wallst.com/investing/2026/12/02/musk-says-joining-tesla-and-spacex-is-a-good-idea-the-hidden-clue-is-what-comes-first/"
+            },
+            {
+              "published": "2026-12-02 07:06:02",
+              "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
+              "publisher": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/"
+            },
+            {
+              "published": "2026-12-02 06:45:02",
+              "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+              "publisher": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/02/tesla-s-usd29-990-cybercab-raises-a-big-question-who-will-own-the-robotaxi-fleet/"
+            },
+            {
+              "published": "2026-12-02 05:05:01",
+              "title": "Kimbal Musk says there will be 'few winners' in AI. He thinks a Tesla-SpaceX merger could help.",
+              "publisher": "Business Insider",
+              "url": "https://www.businessinsider.com/elon-musk-brother-kimbal-tesla-spacex-merger-2026-12"
+            },
+            {
+              "published": "2026-12-02 01:47:02",
+              "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
+              "publisher": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/02/tesla-and-spacex-are-reportedly-in-merger-talks-here-s-which-stock-i-d-rather-own-ahead-of-a-deal/"
+            }
+          ]
+        },
+        {
+          "symbol": "NVDA",
+          "count": 6,
+          "articles": [
+            {
+              "published": "2026-12-02 08:11:31",
+              "title": "Jensen Huang admitted Nvidia AI chips were diverted to China: Lawmakers",
+              "publisher": "CNBC International TV",
+              "url": "https://www.youtube.com/watch?v=DszJ5wbbwzY"
+            },
+            {
+              "published": "2026-12-02 08:04:27",
+              "title": "Nvidia's Next AI Frontier Is In Orbit, With Wildfire Detection As A Test Case",
+              "publisher": "Benzinga",
+              "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63784765/nvidia-ai-wildfire-detection"
+            },
+            {
+              "published": "2026-12-02 07:59:02",
+              "title": "Should You Buy Nvidia Stock Before Jensen Huang's Dec. 3 Senate Hearing? Here's What I'm Doing.",
+              "publisher": "The Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/02/should-you-buy-nvidia-stock-before-jensen-huang-s-dec-3-senate-hearing-here-s-what-i-m-doing/"
+            },
+            {
+              "published": "2026-12-02 07:51:46",
+              "title": "Jensen Huang was shockingly ‘naive' about Chinese spy threat, House chair says: ‘A dangerous situation'",
+              "publisher": "New York Post",
+              "url": "https://nypost.com/2026/12/02/business/nvidias-jensen-huang-naive-about-chinese-spy-threat-house-chair-says-a-dangerous-situation/"
+            },
+            {
+              "published": "2026-12-02 07:36:42",
+              "title": "Cerebras Is Partnering With NVIDIA Instead of Trying to Replace It—Here's Why",
+              "publisher": "MarketBeat",
+              "url": "https://www.marketbeat.com/articles/cerebras-is-partnering-with-nvidia-instead-of-trying-to-replace-itheres-why/"
+            },
+            {
+              "published": "2026-12-02 07:35:00",
+              "title": "Infinity Makes NVIDIA Nemotron 3.5 Super VL up to 3.9X Faster on NVIDIA DGX Station for Windows",
+              "publisher": "Business Wire",
+              "url": "https://www.businesswire.com/news/home/20261202419938/en/Infinity-Makes-NVIDIA-Nemotron-3.5-Super-VL-up-to-3.9X-Faster-on-NVIDIA-DGX-Station-for-Windows/"
+            }
+          ]
+        }
+      ]
+    },
+    "earnings": {
+      "count": 2,
+      "results": [
+        {
+          "symbol": "TSLA",
+          "from": "2027-01-27",
+          "to": "2027-01-27",
+          "count": 1,
+          "earnings": [
+            {
+              "date": "2027-01-27",
+              "symbol": "TSLA",
+              "epsEstimated": 0.4663,
+              "revenueEstimated": 28619080000
+            }
+          ]
+        },
+        {
+          "symbol": "NVDA",
+          "from": "2027-02-24",
+          "to": "2027-02-24",
+          "count": 1,
+          "earnings": [
+            {
+              "date": "2027-02-24",
+              "symbol": "NVDA",
+              "epsEstimated": 2.87,
+              "revenueEstimated": 130799500000
+            }
+          ]
+        }
+      ]
+    },
+    "bars": {
+      "count": 5,
+      "results": [
+        {
+          "symbol": "TSLA",
+          "timespan": "day",
+          "interval": null,
+          "from": "2026-10-01",
+          "to": "2026-12-01",
+          "count": 43,
+          "bars": [
+            {
+              "tsUnix": 1790812800,
+              "open": 356.81,
+              "high": 359.79,
+              "low": 353.8,
+              "close": 354.11,
+              "volume": 31080800,
+              "vwap": 356.1275
+            },
+            {
+              "tsUnix": 1790899200,
+              "open": 360.08,
+              "high": 374.6,
+              "low": 359.41,
+              "close": 370.59,
+              "volume": 55330140,
+              "vwap": 366.17
+            },
+            {
+              "tsUnix": 1791158400,
+              "open": 369,
+              "high": 381.59,
+              "low": 364.91,
+              "close": 378.73,
+              "volume": 42232700,
+              "vwap": 373.5575
+            },
+            {
+              "tsUnix": 1791244800,
+              "open": 381.98,
+              "high": 383.33,
+              "low": 378.52,
+              "close": 380.68,
+              "volume": 27735438,
+              "vwap": 381.1275
+            },
+            {
+              "tsUnix": 1791331200,
+              "open": 378.45,
+              "high": 382.35,
+              "low": 374.43,
+              "close": 377.81,
+              "volume": 25594600,
+              "vwap": 378.26
+            },
+            {
+              "tsUnix": 1791417600,
+              "open": 374.12,
+              "high": 375.96,
+              "low": 368.03,
+              "close": 375,
+              "volume": 28394945,
+              "vwap": 373.2775
+            },
+            {
+              "tsUnix": 1791504000,
+              "open": 382.38,
+              "high": 388.56,
+              "low": 379.71,
+              "close": 382.7,
+              "volume": 38952426,
+              "vwap": 383.3375
+            },
+            {
+              "tsUnix": 1791763200,
+              "open": 382.61,
+              "high": 382.7,
+              "low": 377.58,
+              "close": 378.03,
+              "volume": 20244300,
+              "vwap": 380.23
+            },
+            {
+              "tsUnix": 1791849600,
+              "open": 372.33,
+              "high": 377.05,
+              "low": 371.3,
+              "close": 375.23,
+              "volume": 18393043,
+              "vwap": 373.9775
+            },
+            {
+              "tsUnix": 1791936000,
+              "open": 371.16,
+              "high": 371.39,
+              "low": 363.82,
+              "close": 367.16,
+              "volume": 31001421,
+              "vwap": 368.3825
+            },
+            {
+              "tsUnix": 1792022400,
+              "open": 360.57,
+              "high": 363.75,
+              "low": 355.23,
+              "close": 362.44,
+              "volume": 26728314,
+              "vwap": 360.4975
+            },
+            {
+              "tsUnix": 1792108800,
+              "open": 369.15,
+              "high": 370.5,
+              "low": 349.33,
+              "close": 354.72,
+              "volume": 62067344,
+              "vwap": 360.925
+            },
+            {
+              "tsUnix": 1792368000,
+              "open": 357.5,
+              "high": 369.58,
+              "low": 354.47,
+              "close": 368.06,
+              "volume": 38817910,
+              "vwap": 362.4025
+            },
+            {
+              "tsUnix": 1792454400,
+              "open": 370.28,
+              "high": 377.59,
+              "low": 363.64,
+              "close": 373.71,
+              "volume": 32123322,
+              "vwap": 371.305
+            },
+            {
+              "tsUnix": 1792540800,
+              "open": 381.43,
+              "high": 388.84,
+              "low": 380.51,
+              "close": 386.47,
+              "volume": 48875814,
+              "vwap": 384.3125
+            },
+            {
+              "tsUnix": 1792627200,
+              "open": 374.29,
+              "high": 388.86,
+              "low": 373.71,
+              "close": 374.58,
+              "volume": 51610900,
+              "vwap": 377.86
+            },
+            {
+              "tsUnix": 1792713600,
+              "open": 373.2,
+              "high": 377.32,
+              "low": 365.27,
+              "close": 372.22,
+              "volume": 34763000,
+              "vwap": 372.0025
+            },
+            {
+              "tsUnix": 1792972800,
+              "open": 383.83,
+              "high": 397.27,
+              "low": 383.73,
+              "close": 391.62,
+              "volume": 53090212,
+              "vwap": 389.1125
+            },
+            {
+              "tsUnix": 1793059200,
+              "open": 397.76,
+              "high": 408.45,
+              "low": 395.25,
+              "close": 407.46,
+              "volume": 45333228,
+              "vwap": 402.23
+            },
+            {
+              "tsUnix": 1793145600,
+              "open": 410.16,
+              "high": 410.85,
+              "low": 397.18,
+              "close": 404.22,
+              "volume": 35598800,
+              "vwap": 405.6025
+            },
+            {
+              "tsUnix": 1793232000,
+              "open": 405.63,
+              "high": 406.98,
+              "low": 400.5,
+              "close": 403.3,
+              "volume": 22858300,
+              "vwap": 404.1025
+            },
+            {
+              "tsUnix": 1793318400,
+              "open": 393.22,
+              "high": 404.22,
+              "low": 387.52,
+              "close": 399.81,
+              "volume": 41737200,
+              "vwap": 396.1925
+            },
+            {
+              "tsUnix": 1793577600,
+              "open": 404.66,
+              "high": 414.23,
+              "low": 397.61,
+              "close": 403.82,
+              "volume": 43141100,
+              "vwap": 405.08
+            },
+            {
+              "tsUnix": 1793664000,
+              "open": 406.25,
+              "high": 406.5,
+              "low": 396.53,
+              "close": 398.5,
+              "volume": 26647733,
+              "vwap": 401.945
+            },
+            {
+              "tsUnix": 1793750400,
+              "open": 379.8,
+              "high": 392.04,
+              "low": 375.5,
+              "close": 385.19,
+              "volume": 47805831,
+              "vwap": 383.1325
+            },
+            {
+              "tsUnix": 1793836800,
+              "open": 374.12,
+              "high": 374.3,
+              "low": 338.15,
+              "close": 343.69,
+              "volume": 79675507,
+              "vwap": 357.565
+            },
+            {
+              "tsUnix": 1793923200,
+              "open": 348.92,
+              "high": 363.84,
+              "low": 347.6,
+              "close": 358.22,
+              "volume": 36730427,
+              "vwap": 354.645
+            },
+            {
+              "tsUnix": 1794182400,
+              "open": 360.25,
+              "high": 382.2,
+              "low": 360.02,
+              "close": 378.05,
+              "volume": 36341419,
+              "vwap": 370.13
+            },
+            {
+              "tsUnix": 1794268800,
+              "open": 370.85,
+              "high": 380,
+              "low": 370.4,
+              "close": 379.78,
+              "volume": 23999841,
+              "vwap": 375.2575
+            },
+            {
+              "tsUnix": 1794355200,
+              "open": 386.58,
+              "high": 395.43,
+              "low": 386.35,
+              "close": 390.84,
+              "volume": 27872702,
+              "vwap": 389.8
+            },
+            {
+              "tsUnix": 1794441600,
+              "open": 386.36,
+              "high": 401.22,
+              "low": 385.2,
+              "close": 397.45,
+              "volume": 29186300,
+              "vwap": 392.5575
+            },
+            {
+              "tsUnix": 1794528000,
+              "open": 401.68,
+              "high": 404.4,
+              "low": 385.83,
+              "close": 390.22,
+              "volume": 32393000,
+              "vwap": 395.5325
+            },
+            {
+              "tsUnix": 1794787200,
+              "open": 387,
+              "high": 389.8,
+              "low": 375.63,
+              "close": 379.74,
+              "volume": 30242400,
+              "vwap": 383.0425
+            },
+            {
+              "tsUnix": 1794873600,
+              "open": 382.19,
+              "high": 382.84,
+              "low": 374.13,
+              "close": 380.11,
+              "volume": 22286700,
+              "vwap": 379.8175
+            },
+            {
+              "tsUnix": 1794960000,
+              "open": 385.24,
+              "high": 389.27,
+              "low": 378.36,
+              "close": 383.72,
+              "volume": 26892937,
+              "vwap": 384.1475
+            },
+            {
+              "tsUnix": 1795046400,
+              "open": 389.91,
+              "high": 393.6,
+              "low": 370.81,
+              "close": 374.41,
+              "volume": 26532900,
+              "vwap": 382.1825
+            },
+            {
+              "tsUnix": 1795132800,
+              "open": 370.43,
+              "high": 373.88,
+              "low": 344.33,
+              "close": 345.82,
+              "volume": 46244300,
+              "vwap": 358.615
+            },
+            {
+              "tsUnix": 1795392000,
+              "open": 374.74,
+              "high": 393.83,
+              "low": 371.95,
+              "close": 385.46,
+              "volume": 47105900,
+              "vwap": 381.495
+            },
+            {
+              "tsUnix": 1795478400,
+              "open": 383.77,
+              "high": 390.09,
+              "low": 375.5,
+              "close": 384.68,
+              "volume": 28792918,
+              "vwap": 383.51
+            },
+            {
+              "tsUnix": 1795564800,
+              "open": 370.52,
+              "high": 383.73,
+              "low": 357.64,
+              "close": 380.14,
+              "volume": 34915848,
+              "vwap": 373.01
+            },
+            {
+              "tsUnix": 1795737600,
+              "open": 391.34,
+              "high": 401.18,
+              "low": 384.66,
+              "close": 400,
+              "volume": 26634600,
+              "vwap": 394.29
+            },
+            {
+              "tsUnix": 1795996800,
+              "open": 415.02,
+              "high": 417,
+              "low": 404.11,
+              "close": 413.73,
+              "volume": 46547310,
+              "vwap": 412.46
+            },
+            {
+              "tsUnix": 1796083200,
+              "open": 417.75,
+              "high": 425.66,
+              "low": 413.13,
+              "close": 424.46,
+              "volume": 34990000,
+              "vwap": 420.25
+            }
+          ]
+        },
+        {
+          "symbol": "NVDA",
+          "timespan": "day",
+          "interval": null,
+          "from": "2026-10-01",
+          "to": "2026-12-01",
+          "count": 43,
+          "bars": [
+            {
+              "tsUnix": 1790812800,
+              "open": 229.98,
+              "high": 232.29,
+              "low": 228.16,
+              "close": 230.86,
+              "volume": 98591411,
+              "vwap": 230.3225
+            },
+            {
+              "tsUnix": 1790899200,
+              "open": 236.06,
+              "high": 237.88,
+              "low": 233.6,
+              "close": 233.95,
+              "volume": 135167818,
+              "vwap": 235.3725
+            },
+            {
+              "tsUnix": 1791158400,
+              "open": 236.09,
+              "high": 240.1,
+              "low": 235.15,
+              "close": 238.9,
+              "volume": 127171519,
+              "vwap": 237.56
+            },
+            {
+              "tsUnix": 1791244800,
+              "open": 242.1,
+              "high": 243.37,
+              "low": 238.93,
+              "close": 239.24,
+              "volume": 101701900,
+              "vwap": 240.91
+            },
+            {
+              "tsUnix": 1791331200,
+              "open": 237.69,
+              "high": 239.08,
+              "low": 236.38,
+              "close": 237.47,
+              "volume": 81772404,
+              "vwap": 237.655
+            },
+            {
+              "tsUnix": 1791417600,
+              "open": 234.92,
+              "high": 237.07,
+              "low": 229.85,
+              "close": 230.48,
+              "volume": 118697435,
+              "vwap": 233.08
+            },
+            {
+              "tsUnix": 1791504000,
+              "open": 233.84,
+              "high": 233.92,
+              "low": 229.11,
+              "close": 229.28,
+              "volume": 84645600,
+              "vwap": 231.5375
+            },
+            {
+              "tsUnix": 1791763200,
+              "open": 228.73,
+              "high": 228.86,
+              "low": 224.9,
+              "close": 226.32,
+              "volume": 70690300,
+              "vwap": 227.2025
+            },
+            {
+              "tsUnix": 1791849600,
+              "open": 224.34,
+              "high": 228.64,
+              "low": 223.06,
+              "close": 228.52,
+              "volume": 84036941,
+              "vwap": 226.14
+            },
+            {
+              "tsUnix": 1791936000,
+              "open": 225.53,
+              "high": 226,
+              "low": 219.64,
+              "close": 221.3,
+              "volume": 118730100,
+              "vwap": 223.1175
+            },
+            {
+              "tsUnix": 1792022400,
+              "open": 215.3,
+              "high": 218.47,
+              "low": 212.85,
+              "close": 217.23,
+              "volume": 127087900,
+              "vwap": 215.9625
+            },
+            {
+              "tsUnix": 1792108800,
+              "open": 216.56,
+              "high": 218.68,
+              "low": 213.32,
+              "close": 214.13,
+              "volume": 121252523,
+              "vwap": 215.6725
+            },
+            {
+              "tsUnix": 1792368000,
+              "open": 218.1,
+              "high": 219.62,
+              "low": 214.7,
+              "close": 217.09,
+              "volume": 98684721,
+              "vwap": 217.3775
+            },
+            {
+              "tsUnix": 1792454400,
+              "open": 215.98,
+              "high": 218.46,
+              "low": 212.77,
+              "close": 216.47,
+              "volume": 79609100,
+              "vwap": 215.92
+            },
+            {
+              "tsUnix": 1792540800,
+              "open": 220.96,
+              "high": 222.19,
+              "low": 217.66,
+              "close": 221.97,
+              "volume": 87085733,
+              "vwap": 220.695
+            },
+            {
+              "tsUnix": 1792627200,
+              "open": 217.13,
+              "high": 218.88,
+              "low": 211.26,
+              "close": 212.21,
+              "volume": 125407615,
+              "vwap": 214.87
+            },
+            {
+              "tsUnix": 1792713600,
+              "open": 210.99,
+              "high": 213.85,
+              "low": 210.18,
+              "close": 210.96,
+              "volume": 80189800,
+              "vwap": 211.495
+            },
+            {
+              "tsUnix": 1792972800,
+              "open": 213.11,
+              "high": 217.75,
+              "low": 212.61,
+              "close": 216,
+              "volume": 90829300,
+              "vwap": 214.8675
+            },
+            {
+              "tsUnix": 1793059200,
+              "open": 218.31,
+              "high": 219.19,
+              "low": 215.53,
+              "close": 217.94,
+              "volume": 84799700,
+              "vwap": 217.7425
+            },
+            {
+              "tsUnix": 1793145600,
+              "open": 219.92,
+              "high": 219.99,
+              "low": 214.47,
+              "close": 215.38,
+              "volume": 93030200,
+              "vwap": 217.44
+            },
+            {
+              "tsUnix": 1793232000,
+              "open": 214.36,
+              "high": 215.33,
+              "low": 212.08,
+              "close": 213.66,
+              "volume": 77568100,
+              "vwap": 213.8575
+            },
+            {
+              "tsUnix": 1793318400,
+              "open": 208.94,
+              "high": 209.06,
+              "low": 200.92,
+              "close": 204.64,
+              "volume": 168386424,
+              "vwap": 205.89
+            },
+            {
+              "tsUnix": 1793577600,
+              "open": 207.53,
+              "high": 209.98,
+              "low": 201.66,
+              "close": 202.06,
+              "volume": 119272200,
+              "vwap": 205.3075
+            },
+            {
+              "tsUnix": 1793664000,
+              "open": 207.96,
+              "high": 209.14,
+              "low": 205.93,
+              "close": 206.69,
+              "volume": 91943400,
+              "vwap": 207.43
+            },
+            {
+              "tsUnix": 1793750400,
+              "open": 203.5,
+              "high": 206.79,
+              "low": 199.68,
+              "close": 200.13,
+              "volume": 149033316,
+              "vwap": 202.525
+            },
+            {
+              "tsUnix": 1793836800,
+              "open": 196.07,
+              "high": 196.25,
+              "low": 181.46,
+              "close": 181.6,
+              "volume": 306127800,
+              "vwap": 188.845
+            },
+            {
+              "tsUnix": 1793923200,
+              "open": 191.1,
+              "high": 194.9,
+              "low": 185.22,
+              "close": 186.64,
+              "volume": 180212300,
+              "vwap": 189.465
+            },
+            {
+              "tsUnix": 1794182400,
+              "open": 173.07,
+              "high": 179.92,
+              "low": 170.24,
+              "close": 178.67,
+              "volume": 462719328,
+              "vwap": 175.475
+            },
+            {
+              "tsUnix": 1794268800,
+              "open": 173.97,
+              "high": 174.69,
+              "low": 165.89,
+              "close": 168.89,
+              "volume": 429273205,
+              "vwap": 170.86
+            },
+            {
+              "tsUnix": 1794355200,
+              "open": 172.8,
+              "high": 177.54,
+              "low": 170.77,
+              "close": 173.73,
+              "volume": 339214801,
+              "vwap": 173.71
+            },
+            {
+              "tsUnix": 1794441600,
+              "open": 151.01,
+              "high": 167.14,
+              "low": 148.8,
+              "close": 166.19,
+              "volume": 747707648,
+              "vwap": 158.285
+            },
+            {
+              "tsUnix": 1794528000,
+              "open": 169.91,
+              "high": 170,
+              "low": 158.39,
+              "close": 162.85,
+              "volume": 365796600,
+              "vwap": 165.2875
+            },
+            {
+              "tsUnix": 1794787200,
+              "open": 159.01,
+              "high": 163.2,
+              "low": 155.01,
+              "close": 156.14,
+              "volume": 333822100,
+              "vwap": 158.34
+            },
+            {
+              "tsUnix": 1794873600,
+              "open": 156.9,
+              "high": 158.19,
+              "low": 150.33,
+              "close": 155.46,
+              "volume": 406985100,
+              "vwap": 155.22
+            },
+            {
+              "tsUnix": 1794960000,
+              "open": 159.19,
+              "high": 159.7,
+              "low": 150.4,
+              "close": 150.96,
+              "volume": 349791400,
+              "vwap": 155.0625
+            },
+            {
+              "tsUnix": 1795046400,
+              "open": 152.92,
+              "high": 158.13,
+              "low": 145.71,
+              "close": 145.98,
+              "volume": 322940100,
+              "vwap": 150.685
+            },
+            {
+              "tsUnix": 1795132800,
+              "open": 143.52,
+              "high": 143.73,
+              "low": 124.5,
+              "close": 125.53,
+              "volume": 633418432,
+              "vwap": 134.32
+            },
+            {
+              "tsUnix": 1795392000,
+              "open": 167.04,
+              "high": 171.5,
+              "low": 156.93,
+              "close": 165.05,
+              "volume": 782593300,
+              "vwap": 165.13
+            },
+            {
+              "tsUnix": 1795478400,
+              "open": 159.1,
+              "high": 159.92,
+              "low": 150.5,
+              "close": 155.38,
+              "volume": 386223640,
+              "vwap": 156.225
+            },
+            {
+              "tsUnix": 1795564800,
+              "open": 144.06,
+              "high": 150.37,
+              "low": 141.17,
+              "close": 149.3,
+              "volume": 366571900,
+              "vwap": 146.225
+            },
+            {
+              "tsUnix": 1795737600,
+              "open": 151.9,
+              "high": 151.98,
+              "low": 145.39,
+              "close": 150.49,
+              "volume": 185759641,
+              "vwap": 149.94
+            },
+            {
+              "tsUnix": 1795996800,
+              "open": 147.32,
+              "high": 153.47,
+              "low": 146.88,
+              "close": 152.55,
+              "volume": 282858205,
+              "vwap": 150.055
+            },
+            {
+              "tsUnix": 1796083200,
+              "open": 157.04,
+              "high": 159.98,
+              "low": 155.57,
+              "close": 156.67,
+              "volume": 233019827,
+              "vwap": 157.315
+            }
+          ]
+        },
+        {
+          "symbol": "SPY",
+          "timespan": "day",
+          "interval": null,
+          "from": "2026-10-01",
+          "to": "2026-12-01",
+          "count": 43,
+          "bars": [
+            {
+              "tsUnix": 1790812800,
+              "open": 764.36,
+              "high": 765.65,
+              "low": 758.79,
+              "close": 763.99,
+              "volume": 47708100,
+              "vwap": 763.1975
+            },
+            {
+              "tsUnix": 1790899200,
+              "open": 770.58,
+              "high": 772.65,
+              "low": 767.15,
+              "close": 769.64,
+              "volume": 46335300,
+              "vwap": 770.005
+            },
+            {
+              "tsUnix": 1791158400,
+              "open": 769.69,
+              "high": 776.61,
+              "low": 769.63,
+              "close": 774.83,
+              "volume": 44840200,
+              "vwap": 772.69
+            },
+            {
+              "tsUnix": 1791244800,
+              "open": 778.15,
+              "high": 781.62,
+              "low": 777.96,
+              "close": 779.09,
+              "volume": 36054300,
+              "vwap": 779.205
+            },
+            {
+              "tsUnix": 1791331200,
+              "open": 775.77,
+              "high": 779.1,
+              "low": 773.61,
+              "close": 777.22,
+              "volume": 30989200,
+              "vwap": 776.425
+            },
+            {
+              "tsUnix": 1791417600,
+              "open": 774.86,
+              "high": 777.09,
+              "low": 770.44,
+              "close": 773.93,
+              "volume": 40431100,
+              "vwap": 774.08
+            },
+            {
+              "tsUnix": 1791504000,
+              "open": 776.24,
+              "high": 779.42,
+              "low": 775.14,
+              "close": 778.57,
+              "volume": 22624500,
+              "vwap": 777.3425
+            },
+            {
+              "tsUnix": 1791763200,
+              "open": 778.78,
+              "high": 779.4,
+              "low": 777.05,
+              "close": 778.1,
+              "volume": 18685018,
+              "vwap": 778.3325
+            },
+            {
+              "tsUnix": 1791849600,
+              "open": 777.34,
+              "high": 778.75,
+              "low": 775.95,
+              "close": 778.01,
+              "volume": 25848000,
+              "vwap": 777.5125
+            },
+            {
+              "tsUnix": 1791936000,
+              "open": 774.92,
+              "high": 776.35,
+              "low": 766.71,
+              "close": 769.6,
+              "volume": 55715400,
+              "vwap": 771.895
+            },
+            {
+              "tsUnix": 1792022400,
+              "open": 766.25,
+              "high": 772.87,
+              "low": 764.43,
+              "close": 771.79,
+              "volume": 43261639,
+              "vwap": 768.835
+            },
+            {
+              "tsUnix": 1792108800,
+              "open": 773.24,
+              "high": 773.25,
+              "low": 760.64,
+              "close": 763.25,
+              "volume": 64384600,
+              "vwap": 767.595
+            },
+            {
+              "tsUnix": 1792368000,
+              "open": 767.23,
+              "high": 770.46,
+              "low": 765.82,
+              "close": 766.48,
+              "volume": 38680100,
+              "vwap": 767.4975
+            },
+            {
+              "tsUnix": 1792454400,
+              "open": 765.86,
+              "high": 772.29,
+              "low": 764.25,
+              "close": 769.05,
+              "volume": 35048400,
+              "vwap": 767.8625
+            },
+            {
+              "tsUnix": 1792540800,
+              "open": 771.17,
+              "high": 774.44,
+              "low": 768.4,
+              "close": 773.09,
+              "volume": 31943809,
+              "vwap": 771.775
+            },
+            {
+              "tsUnix": 1792627200,
+              "open": 766.37,
+              "high": 767.71,
+              "low": 761.17,
+              "close": 763.96,
+              "volume": 54117128,
+              "vwap": 764.8025
+            },
+            {
+              "tsUnix": 1792713600,
+              "open": 759.9,
+              "high": 763.47,
+              "low": 758.68,
+              "close": 759.97,
+              "volume": 33423223,
+              "vwap": 760.505
+            },
+            {
+              "tsUnix": 1792972800,
+              "open": 762.25,
+              "high": 767.73,
+              "low": 761.63,
+              "close": 765.37,
+              "volume": 31737800,
+              "vwap": 764.245
+            },
+            {
+              "tsUnix": 1793059200,
+              "open": 767.34,
+              "high": 771.14,
+              "low": 765.21,
+              "close": 769.66,
+              "volume": 28631700,
+              "vwap": 768.3375
+            },
+            {
+              "tsUnix": 1793145600,
+              "open": 771.43,
+              "high": 773.36,
+              "low": 769.24,
+              "close": 772.31,
+              "volume": 30133804,
+              "vwap": 771.585
+            },
+            {
+              "tsUnix": 1793232000,
+              "open": 768.79,
+              "high": 770.76,
+              "low": 766.62,
+              "close": 769.36,
+              "volume": 40299600,
+              "vwap": 768.8825
+            },
+            {
+              "tsUnix": 1793318400,
+              "open": 761.38,
+              "high": 761.46,
+              "low": 750.36,
+              "close": 755.72,
+              "volume": 77696500,
+              "vwap": 757.23
+            },
+            {
+              "tsUnix": 1793577600,
+              "open": 759.45,
+              "high": 763.86,
+              "low": 751.6,
+              "close": 752.1,
+              "volume": 50804340,
+              "vwap": 756.7525
+            },
+            {
+              "tsUnix": 1793664000,
+              "open": 752.73,
+              "high": 757.07,
+              "low": 752.39,
+              "close": 754.35,
+              "volume": 32891600,
+              "vwap": 754.135
+            },
+            {
+              "tsUnix": 1793750400,
+              "open": 762.99,
+              "high": 775.64,
+              "low": 762.64,
+              "close": 766.81,
+              "volume": 62126400,
+              "vwap": 767.02
+            },
+            {
+              "tsUnix": 1793836800,
+              "open": 765.47,
+              "high": 765.97,
+              "low": 732.71,
+              "close": 733,
+              "volume": 125892800,
+              "vwap": 749.2875
+            },
+            {
+              "tsUnix": 1793923200,
+              "open": 734.82,
+              "high": 742.21,
+              "low": 734.58,
+              "close": 735.29,
+              "volume": 58978818,
+              "vwap": 736.725
+            },
+            {
+              "tsUnix": 1794182400,
+              "open": 741.95,
+              "high": 755.42,
+              "low": 741.03,
+              "close": 752.69,
+              "volume": 50281221,
+              "vwap": 747.7725
+            },
+            {
+              "tsUnix": 1794268800,
+              "open": 747.94,
+              "high": 752.14,
+              "low": 744.86,
+              "close": 749.92,
+              "volume": 40698600,
+              "vwap": 748.715
+            },
+            {
+              "tsUnix": 1794355200,
+              "open": 756.8,
+              "high": 762.51,
+              "low": 754.9,
+              "close": 759.81,
+              "volume": 39151000,
+              "vwap": 758.505
+            },
+            {
+              "tsUnix": 1794441600,
+              "open": 753.98,
+              "high": 763.04,
+              "low": 753.67,
+              "close": 757.12,
+              "volume": 37460600,
+              "vwap": 756.9525
+            },
+            {
+              "tsUnix": 1794528000,
+              "open": 760.07,
+              "high": 760.12,
+              "low": 747.88,
+              "close": 754.37,
+              "volume": 38720038,
+              "vwap": 755.61
+            },
+            {
+              "tsUnix": 1794787200,
+              "open": 749.66,
+              "high": 749.82,
+              "low": 738.07,
+              "close": 739.95,
+              "volume": 69207300,
+              "vwap": 744.375
+            },
+            {
+              "tsUnix": 1794873600,
+              "open": 738.39,
+              "high": 739.76,
+              "low": 727,
+              "close": 732.44,
+              "volume": 71636300,
+              "vwap": 734.3975
+            },
+            {
+              "tsUnix": 1794960000,
+              "open": 733.37,
+              "high": 735.06,
+              "low": 726.8,
+              "close": 730.2,
+              "volume": 51804809,
+              "vwap": 731.3575
+            },
+            {
+              "tsUnix": 1795046400,
+              "open": 737.46,
+              "high": 739.9,
+              "low": 715.65,
+              "close": 715.87,
+              "volume": 76702600,
+              "vwap": 727.22
+            },
+            {
+              "tsUnix": 1795132800,
+              "open": 713.56,
+              "high": 718.29,
+              "low": 686.75,
+              "close": 689.81,
+              "volume": 151413318,
+              "vwap": 702.1025
+            },
+            {
+              "tsUnix": 1795392000,
+              "open": 724.33,
+              "high": 727.98,
+              "low": 713.53,
+              "close": 722.29,
+              "volume": 88283800,
+              "vwap": 722.0325
+            },
+            {
+              "tsUnix": 1795478400,
+              "open": 715.15,
+              "high": 720.93,
+              "low": 712.14,
+              "close": 718.78,
+              "volume": 64343213,
+              "vwap": 716.75
+            },
+            {
+              "tsUnix": 1795564800,
+              "open": 703.2,
+              "high": 718.43,
+              "low": 695.45,
+              "close": 716.7,
+              "volume": 73112800,
+              "vwap": 708.445
+            },
+            {
+              "tsUnix": 1795737600,
+              "open": 725.86,
+              "high": 729.15,
+              "low": 719.61,
+              "close": 728.32,
+              "volume": 40442229,
+              "vwap": 725.735
+            },
+            {
+              "tsUnix": 1795996800,
+              "open": 731.83,
+              "high": 735.74,
+              "low": 728.83,
+              "close": 732.92,
+              "volume": 59930700,
+              "vwap": 732.33
+            },
+            {
+              "tsUnix": 1796083200,
+              "open": 735.52,
+              "high": 740.24,
+              "low": 733.44,
+              "close": 739.05,
+              "volume": 42127626,
+              "vwap": 737.0625
+            }
+          ]
+        },
+        {
+          "symbol": "QQQ",
+          "timespan": "day",
+          "interval": null,
+          "from": "2026-10-01",
+          "to": "2026-12-01",
+          "count": 43,
+          "bars": [
+            {
+              "tsUnix": 1790812800,
+              "open": 742.51,
+              "high": 744.67,
+              "low": 736.25,
+              "close": 742.03,
+              "volume": 35728920,
+              "vwap": 741.365
+            },
+            {
+              "tsUnix": 1790899200,
+              "open": 751.31,
+              "high": 754.54,
+              "low": 747.53,
+              "close": 749.58,
+              "volume": 34498919,
+              "vwap": 750.74
+            },
+            {
+              "tsUnix": 1791158400,
+              "open": 749.35,
+              "high": 756.92,
+              "low": 749.08,
+              "close": 756.2,
+              "volume": 25603212,
+              "vwap": 752.8875
+            },
+            {
+              "tsUnix": 1791244800,
+              "open": 760.52,
+              "high": 762.86,
+              "low": 759.1,
+              "close": 759.66,
+              "volume": 26513600,
+              "vwap": 760.535
+            },
+            {
+              "tsUnix": 1791331200,
+              "open": 753.79,
+              "high": 758.3,
+              "low": 751.75,
+              "close": 757.73,
+              "volume": 25467900,
+              "vwap": 755.3925
+            },
+            {
+              "tsUnix": 1791417600,
+              "open": 753.97,
+              "high": 757.18,
+              "low": 743.23,
+              "close": 747.58,
+              "volume": 49694800,
+              "vwap": 750.49
+            },
+            {
+              "tsUnix": 1791504000,
+              "open": 752.55,
+              "high": 752.87,
+              "low": 748.37,
+              "close": 751.27,
+              "volume": 21162000,
+              "vwap": 751.265
+            },
+            {
+              "tsUnix": 1791763200,
+              "open": 749.69,
+              "high": 749.79,
+              "low": 744.85,
+              "close": 746.04,
+              "volume": 25147726,
+              "vwap": 747.5925
+            },
+            {
+              "tsUnix": 1791849600,
+              "open": 739.52,
+              "high": 744.2,
+              "low": 738.83,
+              "close": 743.57,
+              "volume": 28738628,
+              "vwap": 741.53
+            },
+            {
+              "tsUnix": 1791936000,
+              "open": 737.98,
+              "high": 740.53,
+              "low": 726.39,
+              "close": 728.95,
+              "volume": 52383600,
+              "vwap": 733.4625
+            },
+            {
+              "tsUnix": 1792022400,
+              "open": 718.55,
+              "high": 729.43,
+              "low": 715.44,
+              "close": 728,
+              "volume": 49828707,
+              "vwap": 722.855
+            },
+            {
+              "tsUnix": 1792108800,
+              "open": 725.52,
+              "high": 725.96,
+              "low": 707.23,
+              "close": 709.8,
+              "volume": 66926700,
+              "vwap": 717.1275
+            },
+            {
+              "tsUnix": 1792368000,
+              "open": 719.61,
+              "high": 724.55,
+              "low": 716.57,
+              "close": 718.36,
+              "volume": 37196721,
+              "vwap": 719.7725
+            },
+            {
+              "tsUnix": 1792454400,
+              "open": 715.25,
+              "high": 722.75,
+              "low": 710.39,
+              "close": 717.63,
+              "volume": 30518518,
+              "vwap": 716.505
+            },
+            {
+              "tsUnix": 1792540800,
+              "open": 722.22,
+              "high": 727.95,
+              "low": 719.71,
+              "close": 725.2,
+              "volume": 32476200,
+              "vwap": 723.77
+            },
+            {
+              "tsUnix": 1792627200,
+              "open": 713.61,
+              "high": 715.43,
+              "low": 701.9,
+              "close": 704.47,
+              "volume": 64553400,
+              "vwap": 708.8525
+            },
+            {
+              "tsUnix": 1792713600,
+              "open": 702.2,
+              "high": 709.3,
+              "low": 701.16,
+              "close": 704.4,
+              "volume": 30224700,
+              "vwap": 704.265
+            },
+            {
+              "tsUnix": 1792972800,
+              "open": 707.06,
+              "high": 715.25,
+              "low": 705.58,
+              "close": 712.2,
+              "volume": 33110800,
+              "vwap": 710.0225
+            },
+            {
+              "tsUnix": 1793059200,
+              "open": 715.12,
+              "high": 722.87,
+              "low": 713.59,
+              "close": 721.25,
+              "volume": 30942826,
+              "vwap": 718.2075
+            },
+            {
+              "tsUnix": 1793145600,
+              "open": 724.12,
+              "high": 726.14,
+              "low": 720.3,
+              "close": 725.61,
+              "volume": 30507448,
+              "vwap": 724.0425
+            },
+            {
+              "tsUnix": 1793232000,
+              "open": 716.54,
+              "high": 718.07,
+              "low": 711.62,
+              "close": 715.34,
+              "volume": 38251600,
+              "vwap": 715.3925
+            },
+            {
+              "tsUnix": 1793318400,
+              "open": 697.21,
+              "high": 698.63,
+              "low": 683.45,
+              "close": 690.49,
+              "volume": 85242100,
+              "vwap": 692.445
+            },
+            {
+              "tsUnix": 1793577600,
+              "open": 695.32,
+              "high": 699.43,
+              "low": 680.33,
+              "close": 681.09,
+              "volume": 54743721,
+              "vwap": 689.0425
+            },
+            {
+              "tsUnix": 1793664000,
+              "open": 684.39,
+              "high": 688.69,
+              "low": 683.18,
+              "close": 685.28,
+              "volume": 37524400,
+              "vwap": 685.385
+            },
+            {
+              "tsUnix": 1793750400,
+              "open": 688.43,
+              "high": 701.45,
+              "low": 687.87,
+              "close": 691.95,
+              "volume": 62365923,
+              "vwap": 692.425
+            },
+            {
+              "tsUnix": 1793836800,
+              "open": 683.12,
+              "high": 683.65,
+              "low": 647.05,
+              "close": 647.05,
+              "volume": 130677400,
+              "vwap": 665.2175
+            },
+            {
+              "tsUnix": 1793923200,
+              "open": 658.35,
+              "high": 664.52,
+              "low": 653.99,
+              "close": 656.1,
+              "volume": 70691400,
+              "vwap": 658.24
+            },
+            {
+              "tsUnix": 1794182400,
+              "open": 662.64,
+              "high": 682.48,
+              "low": 662.02,
+              "close": 679.35,
+              "volume": 54905600,
+              "vwap": 671.6225
+            },
+            {
+              "tsUnix": 1794268800,
+              "open": 672.54,
+              "high": 680.95,
+              "low": 667.05,
+              "close": 674.76,
+              "volume": 38845200,
+              "vwap": 673.825
+            },
+            {
+              "tsUnix": 1794355200,
+              "open": 687.28,
+              "high": 695.57,
+              "low": 683.56,
+              "close": 690.38,
+              "volume": 44871800,
+              "vwap": 689.1975
+            },
+            {
+              "tsUnix": 1794441600,
+              "open": 680.32,
+              "high": 694.56,
+              "low": 679.83,
+              "close": 688.17,
+              "volume": 37219500,
+              "vwap": 685.72
+            },
+            {
+              "tsUnix": 1794528000,
+              "open": 688.54,
+              "high": 688.75,
+              "low": 671.68,
+              "close": 679.89,
+              "volume": 42098628,
+              "vwap": 682.215
+            },
+            {
+              "tsUnix": 1794787200,
+              "open": 671.04,
+              "high": 672.15,
+              "low": 660.48,
+              "close": 661.75,
+              "volume": 43577000,
+              "vwap": 666.355
+            },
+            {
+              "tsUnix": 1794873600,
+              "open": 663.05,
+              "high": 663.36,
+              "low": 646.64,
+              "close": 656.95,
+              "volume": 55693846,
+              "vwap": 657.5
+            },
+            {
+              "tsUnix": 1794960000,
+              "open": 661.03,
+              "high": 662.8,
+              "low": 653.05,
+              "close": 659.51,
+              "volume": 45145700,
+              "vwap": 659.0975
+            },
+            {
+              "tsUnix": 1795046400,
+              "open": 671.09,
+              "high": 676.49,
+              "low": 644.34,
+              "close": 645.04,
+              "volume": 71465406,
+              "vwap": 659.24
+            },
+            {
+              "tsUnix": 1795132800,
+              "open": 638.84,
+              "high": 643.28,
+              "low": 606.23,
+              "close": 608.45,
+              "volume": 134753507,
+              "vwap": 624.2
+            },
+            {
+              "tsUnix": 1795392000,
+              "open": 655.98,
+              "high": 657.53,
+              "low": 641.95,
+              "close": 651.03,
+              "volume": 85330834,
+              "vwap": 651.6225
+            },
+            {
+              "tsUnix": 1795478400,
+              "open": 640.04,
+              "high": 648,
+              "low": 631.15,
+              "close": 638.1,
+              "volume": 57682101,
+              "vwap": 639.3225
+            },
+            {
+              "tsUnix": 1795564800,
+              "open": 617.1,
+              "high": 634.89,
+              "low": 607.74,
+              "close": 633.93,
+              "volume": 81996734,
+              "vwap": 623.415
+            },
+            {
+              "tsUnix": 1795737600,
+              "open": 645.72,
+              "high": 651.34,
+              "low": 636.72,
+              "close": 650.99,
+              "volume": 35503700,
+              "vwap": 646.1925
+            },
+            {
+              "tsUnix": 1795996800,
+              "open": 655.79,
+              "high": 661.76,
+              "low": 653.39,
+              "close": 658.15,
+              "volume": 50402643,
+              "vwap": 657.2725
+            },
+            {
+              "tsUnix": 1796083200,
+              "open": 661.38,
+              "high": 671.01,
+              "low": 659.5,
+              "close": 670.01,
+              "volume": 50007445,
+              "vwap": 665.475
+            }
+          ]
+        },
+        {
+          "symbol": "SOXX",
+          "timespan": "day",
+          "interval": null,
+          "from": "2026-10-01",
+          "to": "2026-12-01",
+          "count": 43,
+          "bars": [
+            {
+              "tsUnix": 1790812800,
+              "open": 189.73,
+              "high": 193.33,
+              "low": 188.01,
+              "close": 192.11,
+              "volume": 18257400,
+              "vwap": 191.15
+            },
+            {
+              "tsUnix": 1790899200,
+              "open": 196.97,
+              "high": 198.81,
+              "low": 195.75,
+              "close": 196.3,
+              "volume": 20632200,
+              "vwap": 196.95
+            },
+            {
+              "tsUnix": 1791158400,
+              "open": 195.54,
+              "high": 196.67,
+              "low": 194.03,
+              "close": 196.5,
+              "volume": 12699000,
+              "vwap": 195.73
+            },
+            {
+              "tsUnix": 1791244800,
+              "open": 197.85,
+              "high": 198.8,
+              "low": 196.21,
+              "close": 196.48,
+              "volume": 13297800,
+              "vwap": 197.16
+            },
+            {
+              "tsUnix": 1791331200,
+              "open": 192.25,
+              "high": 194.63,
+              "low": 191.38,
+              "close": 194.27,
+              "volume": 14905800,
+              "vwap": 193.43
+            },
+            {
+              "tsUnix": 1791417600,
+              "open": 191.1,
+              "high": 193.08,
+              "low": 185.27,
+              "close": 187.76,
+              "volume": 31065300,
+              "vwap": 188.7
+            },
+            {
+              "tsUnix": 1791504000,
+              "open": 190.34,
+              "high": 190.45,
+              "low": 185.75,
+              "close": 186.47,
+              "volume": 15078900,
+              "vwap": 187.56
+            },
+            {
+              "tsUnix": 1791763200,
+              "open": 184.21,
+              "high": 184.29,
+              "low": 181.11,
+              "close": 181.62,
+              "volume": 21585900,
+              "vwap": 182.34
+            },
+            {
+              "tsUnix": 1791849600,
+              "open": 176.9,
+              "high": 181.45,
+              "low": 175.72,
+              "close": 181.3,
+              "volume": 25439100,
+              "vwap": 179.49
+            },
+            {
+              "tsUnix": 1791936000,
+              "open": 177.29,
+              "high": 178.14,
+              "low": 172.49,
+              "close": 173.14,
+              "volume": 32701500,
+              "vwap": 174.59
+            },
+            {
+              "tsUnix": 1792022400,
+              "open": 166.81,
+              "high": 172.37,
+              "low": 165.26,
+              "close": 171.57,
+              "volume": 50011500,
+              "vwap": 169.73
+            },
+            {
+              "tsUnix": 1792108800,
+              "open": 168.34,
+              "high": 169.87,
+              "low": 164.28,
+              "close": 164.46,
+              "volume": 44020800,
+              "vwap": 166.2
+            },
+            {
+              "tsUnix": 1792368000,
+              "open": 170.36,
+              "high": 171.04,
+              "low": 166.86,
+              "close": 167.31,
+              "volume": 28060800,
+              "vwap": 168.4
+            },
+            {
+              "tsUnix": 1792454400,
+              "open": 165,
+              "high": 169.63,
+              "low": 163.23,
+              "close": 166.67,
+              "volume": 30676500,
+              "vwap": 166.51
+            },
+            {
+              "tsUnix": 1792540800,
+              "open": 169.91,
+              "high": 171.03,
+              "low": 167.79,
+              "close": 170.12,
+              "volume": 25104000,
+              "vwap": 169.65
+            },
+            {
+              "tsUnix": 1792627200,
+              "open": 163.24,
+              "high": 164.67,
+              "low": 157.4,
+              "close": 158.56,
+              "volume": 45100800,
+              "vwap": 160.21
+            },
+            {
+              "tsUnix": 1792713600,
+              "open": 158.25,
+              "high": 161.68,
+              "low": 157.7,
+              "close": 159.4,
+              "volume": 25911000,
+              "vwap": 159.59
+            },
+            {
+              "tsUnix": 1792972800,
+              "open": 160.95,
+              "high": 165.64,
+              "low": 159.96,
+              "close": 163.94,
+              "volume": 27782400,
+              "vwap": 163.18
+            },
+            {
+              "tsUnix": 1793059200,
+              "open": 166.61,
+              "high": 171.05,
+              "low": 166.12,
+              "close": 170.35,
+              "volume": 26054400,
+              "vwap": 169.17
+            },
+            {
+              "tsUnix": 1793145600,
+              "open": 171.9,
+              "high": 174.64,
+              "low": 170.55,
+              "close": 173.98,
+              "volume": 25176600,
+              "vwap": 173.06
+            },
+            {
+              "tsUnix": 1793232000,
+              "open": 170.68,
+              "high": 172.91,
+              "low": 168.86,
+              "close": 171.29,
+              "volume": 19446000,
+              "vwap": 171.02
+            },
+            {
+              "tsUnix": 1793318400,
+              "open": 159.79,
+              "high": 161.13,
+              "low": 153.37,
+              "close": 157.17,
+              "volume": 56419200,
+              "vwap": 157.22
+            },
+            {
+              "tsUnix": 1793577600,
+              "open": 158.86,
+              "high": 159.97,
+              "low": 150.7,
+              "close": 151.22,
+              "volume": 32415900,
+              "vwap": 153.96
+            },
+            {
+              "tsUnix": 1793664000,
+              "open": 155.34,
+              "high": 157.54,
+              "low": 153.94,
+              "close": 155,
+              "volume": 39884400,
+              "vwap": 155.49
+            },
+            {
+              "tsUnix": 1793750400,
+              "open": 152.76,
+              "high": 156.41,
+              "low": 147.23,
+              "close": 150.14,
+              "volume": 52569600,
+              "vwap": 151.26
+            },
+            {
+              "tsUnix": 1793836800,
+              "open": 143.08,
+              "high": 143.73,
+              "low": 130.75,
+              "close": 131.9,
+              "volume": 67658500,
+              "vwap": 137.365
+            },
+            {
+              "tsUnix": 1793923200,
+              "open": 139.56,
+              "high": 140.21,
+              "low": 133.8,
+              "close": 136.53,
+              "volume": 59291114,
+              "vwap": 137.525
+            },
+            {
+              "tsUnix": 1794182400,
+              "open": 138.6,
+              "high": 148.01,
+              "low": 137.97,
+              "close": 146.76,
+              "volume": 40107200,
+              "vwap": 142.835
+            },
+            {
+              "tsUnix": 1794268800,
+              "open": 144.04,
+              "high": 149.74,
+              "low": 143.13,
+              "close": 146.59,
+              "volume": 37158400,
+              "vwap": 145.875
+            },
+            {
+              "tsUnix": 1794355200,
+              "open": 153.52,
+              "high": 158.58,
+              "low": 150.88,
+              "close": 155.4,
+              "volume": 51433500,
+              "vwap": 154.595
+            },
+            {
+              "tsUnix": 1794441600,
+              "open": 150.47,
+              "high": 157.63,
+              "low": 150.03,
+              "close": 154.99,
+              "volume": 52383700,
+              "vwap": 153.28
+            },
+            {
+              "tsUnix": 1794528000,
+              "open": 153.32,
+              "high": 154.37,
+              "low": 144.64,
+              "close": 149.3,
+              "volume": 47874029,
+              "vwap": 150.4075
+            },
+            {
+              "tsUnix": 1794787200,
+              "open": 143.07,
+              "high": 144.5,
+              "low": 140.88,
+              "close": 141.22,
+              "volume": 37178532,
+              "vwap": 142.4175
+            },
+            {
+              "tsUnix": 1794873600,
+              "open": 142.89,
+              "high": 142.99,
+              "low": 136.16,
+              "close": 141.46,
+              "volume": 39173349,
+              "vwap": 140.875
+            },
+            {
+              "tsUnix": 1794960000,
+              "open": 143.77,
+              "high": 144.23,
+              "low": 139.07,
+              "close": 141.85,
+              "volume": 33935341,
+              "vwap": 142.23
+            },
+            {
+              "tsUnix": 1795046400,
+              "open": 146.2,
+              "high": 148.59,
+              "low": 137.61,
+              "close": 137.95,
+              "volume": 41350846,
+              "vwap": 142.5875
+            },
+            {
+              "tsUnix": 1795132800,
+              "open": 135.08,
+              "high": 135.41,
+              "low": 122.2,
+              "close": 123.4,
+              "volume": 88477700,
+              "vwap": 129.0225
+            },
+            {
+              "tsUnix": 1795392000,
+              "open": 142.11,
+              "high": 142.27,
+              "low": 136.64,
+              "close": 140.22,
+              "volume": 71817600,
+              "vwap": 140.31
+            },
+            {
+              "tsUnix": 1795478400,
+              "open": 133.75,
+              "high": 134.39,
+              "low": 126,
+              "close": 128.62,
+              "volume": 57364539,
+              "vwap": 130.69
+            },
+            {
+              "tsUnix": 1795564800,
+              "open": 121.21,
+              "high": 128.09,
+              "low": 118.18,
+              "close": 127.98,
+              "volume": 48968300,
+              "vwap": 123.865
+            },
+            {
+              "tsUnix": 1795737600,
+              "open": 132.02,
+              "high": 134.86,
+              "low": 128.01,
+              "close": 134.07,
+              "volume": 38944300,
+              "vwap": 132.24
+            },
+            {
+              "tsUnix": 1795996800,
+              "open": 137.15,
+              "high": 139.99,
+              "low": 136.26,
+              "close": 137.91,
+              "volume": 34844000,
+              "vwap": 137.8275
+            },
+            {
+              "tsUnix": 1796083200,
+              "open": 140.97,
+              "high": 145.72,
+              "low": 139.72,
+              "close": 144.86,
+              "volume": 41921188,
+              "vwap": 142.8175
+            }
+          ]
+        }
+      ]
+    },
+    "tsla_flow": {
+      "count": 1,
+      "results": [
+        {
+          "underlying": "TSLA",
+          "generatedAt": "2026-12-02T13:28:24.819Z",
+          "errors": {},
+          "quote": {
+            "symbol": "TSLA",
+            "price": 424.46,
+            "livePrice": null,
+            "prevClose": 424.46,
+            "size": 0,
+            "dayChange": 10.73,
+            "dayChangePct": 2.59348,
+            "volume": 34789631,
+            "tsUnix": 1796158800
+          },
+          "gex": {
+            "underlying": "TSLA",
+            "spot": 424.46,
+            "as_of_close": "2026-12-01",
+            "expiry": "2026-12-18",
+            "per_strike": [
+              {
+                "strike": 340,
+                "gex": -1361222.9054512007
+              },
+              {
+                "strike": 342.5,
+                "gex": -16104.644839023724
+              },
+              {
+                "strike": 345,
+                "gex": -1044976.1072868921
+              },
+              {
+                "strike": 347.5,
+                "gex": -51450.311534998444
+              },
+              {
+                "strike": 350,
+                "gex": -2874924.1833982957
+              },
+              {
+                "strike": 352.5,
+                "gex": -50935.440736444114
+              },
+              {
+                "strike": 355,
+                "gex": -440343.1394888228
+              },
+              {
+                "strike": 357.5,
+                "gex": 34157.64273506783
+              },
+              {
+                "strike": 360,
+                "gex": -2205064.571677653
+              },
+              {
+                "strike": 362.5,
+                "gex": 13519.780615700067
+              },
+              {
+                "strike": 365,
+                "gex": -298959.5475243146
+              },
+              {
+                "strike": 367.5,
+                "gex": -40643.15879675676
+              },
+              {
+                "strike": 370,
+                "gex": -541363.5909398957
+              },
+              {
+                "strike": 372.5,
+                "gex": -161453.52229583074
+              },
+              {
+                "strike": 375,
+                "gex": -439846.6517500165
+              },
+              {
+                "strike": 377.5,
+                "gex": 1958.7214757986949
+              },
+              {
+                "strike": 380,
+                "gex": -483298.22635696456
+              },
+              {
+                "strike": 382.5,
+                "gex": -235555.52935661486
+              },
+              {
+                "strike": 385,
+                "gex": -868825.3751484351
+              },
+              {
+                "strike": 387.5,
+                "gex": -44368.09739261845
+              },
+              {
+                "strike": 390,
+                "gex": -2199335.3644036856
+              },
+              {
+                "strike": 395,
+                "gex": 1574086.6312360899
+              },
+              {
+                "strike": 400,
+                "gex": 4540854.735844813
+              },
+              {
+                "strike": 405,
+                "gex": 2757367.229479581
+              },
+              {
+                "strike": 410,
+                "gex": 4398595.204051713
+              },
+              {
+                "strike": 415,
+                "gex": 5293619.024366004
+              },
+              {
+                "strike": 420,
+                "gex": 9213765.381254766
+              },
+              {
+                "strike": 425,
+                "gex": 5402843.239868258
+              },
+              {
+                "strike": 430,
+                "gex": 3162728.9327202514
+              },
+              {
+                "strike": 435,
+                "gex": 11234006.63682758
+              },
+              {
+                "strike": 440,
+                "gex": 17544491.093298312
+              },
+              {
+                "strike": 445,
+                "gex": 9284070.205041768
+              },
+              {
+                "strike": 450,
+                "gex": 19826689.12261692
+              },
+              {
+                "strike": 455,
+                "gex": 5190486.927593142
+              },
+              {
+                "strike": 460,
+                "gex": 6586048.198648196
+              },
+              {
+                "strike": 465,
+                "gex": 2199165.2700210335
+              },
+              {
+                "strike": 470,
+                "gex": 3184883.039214396
+              },
+              {
+                "strike": 475,
+                "gex": 768701.5917011802
+              },
+              {
+                "strike": 480,
+                "gex": 4469694.053809923
+              },
+              {
+                "strike": 485,
+                "gex": 1323093.1161537138
+              },
+              {
+                "strike": 490,
+                "gex": 1478183.3076661762
+              },
+              {
+                "strike": 495,
+                "gex": 257320.86570476473
+              },
+              {
+                "strike": 500,
+                "gex": 12128675.083471997
+              },
+              {
+                "strike": 505,
+                "gex": 469576.2262883611
+              }
+            ],
+            "net_gex": 118979910.893327,
+            "flip_strike": 371.72195827533403,
+            "unit": "usd_delta_per_1pct_underlying_move",
+            "sign_convention": "call_positive_put_negative",
+            "dealer_assumption": "dealers_long_call_gamma_short_put_gamma (industry standard; the put sign flip IS this assumption, no separate positioning model is applied)",
+            "flip_strike_basis": "zero_gamma: spot level where total GEX of all contracts crosses zero, repriced on a ±20% spot grid; crossing nearest spot"
+          },
+          "chainSummary": {
+            "totalContracts": 126,
+            "totalCallOI": 212343,
+            "totalPutOI": 126674,
+            "putCallOIRatio": 0.6,
+            "maxCallOIStrike": 500,
+            "maxPutOIStrike": 350,
+            "expirations": [
+              "2026-12-18"
+            ]
+          }
+        }
+      ]
+    },
+    "nvda_flow": {
+      "count": 1,
+      "results": [
+        {
+          "underlying": "NVDA",
+          "generatedAt": "2026-12-02T13:28:02.776Z",
+          "errors": {},
+          "quote": {
+            "symbol": "NVDA",
+            "price": 156.67,
+            "livePrice": null,
+            "prevClose": 156.67,
+            "size": 0,
+            "dayChange": 4.12,
+            "dayChangePct": 2.70075,
+            "volume": 229901157,
+            "tsUnix": 1796158800
+          },
+          "gex": {
+            "underlying": "NVDA",
+            "spot": 156.67,
+            "as_of_close": "2026-12-01",
+            "expiry": "2026-12-07",
+            "per_strike": [
+              {
+                "strike": 126,
+                "gex": -6753.00399449899
+              },
+              {
+                "strike": 127,
+                "gex": -16940.877717975018
+              },
+              {
+                "strike": 128,
+                "gex": -17020.86252140296
+              },
+              {
+                "strike": 129,
+                "gex": -1662.9909864205592
+              },
+              {
+                "strike": 130,
+                "gex": -172448.0355955841
+              },
+              {
+                "strike": 131,
+                "gex": -29363.041814739212
+              },
+              {
+                "strike": 132,
+                "gex": -15506.770883169474
+              },
+              {
+                "strike": 133,
+                "gex": -34254.969843287254
+              },
+              {
+                "strike": 134,
+                "gex": -30247.50259170719
+              },
+              {
+                "strike": 135,
+                "gex": -207624.95476312697
+              },
+              {
+                "strike": 136,
+                "gex": -71507.4601346793
+              },
+              {
+                "strike": 137,
+                "gex": -490170.50278536254
+              },
+              {
+                "strike": 138,
+                "gex": -81900.9552498388
+              },
+              {
+                "strike": 139,
+                "gex": -62091.02642705246
+              },
+              {
+                "strike": 140,
+                "gex": -536511.1953104951
+              },
+              {
+                "strike": 141,
+                "gex": -1637659.980586148
+              },
+              {
+                "strike": 142,
+                "gex": -532876.6909929217
+              },
+              {
+                "strike": 143,
+                "gex": -355656.76791632787
+              },
+              {
+                "strike": 144,
+                "gex": 25144.190473989758
+              },
+              {
+                "strike": 145,
+                "gex": -816058.3757440982
+              },
+              {
+                "strike": 146,
+                "gex": -320527.8611714237
+              },
+              {
+                "strike": 147,
+                "gex": -27562.937649793632
+              },
+              {
+                "strike": 148,
+                "gex": -174702.65181976734
+              },
+              {
+                "strike": 149,
+                "gex": -177383.3058916114
+              },
+              {
+                "strike": 150,
+                "gex": 222409.82506729197
+              },
+              {
+                "strike": 152.5,
+                "gex": 245284.07710827206
+              },
+              {
+                "strike": 155,
+                "gex": 1726837.3790840912
+              },
+              {
+                "strike": 157.5,
+                "gex": 951409.9519066736
+              },
+              {
+                "strike": 160,
+                "gex": 4070741.990851386
+              },
+              {
+                "strike": 162.5,
+                "gex": 486403.1273623073
+              },
+              {
+                "strike": 165,
+                "gex": 1265395.6816574102
+              },
+              {
+                "strike": 167.5,
+                "gex": 245865.94149668646
+              },
+              {
+                "strike": 170,
+                "gex": 2108722.076933958
+              },
+              {
+                "strike": 172.5,
+                "gex": 324161.0677873381
+              },
+              {
+                "strike": 175,
+                "gex": 770845.9883024815
+              },
+              {
+                "strike": 177.5,
+                "gex": 320262.11697047035
+              },
+              {
+                "strike": 180,
+                "gex": 1491319.4525123306
+              },
+              {
+                "strike": 182.5,
+                "gex": 339130.40167809726
+              },
+              {
+                "strike": 185,
+                "gex": 204569.70173310852
+              },
+              {
+                "strike": 187.5,
+                "gex": 123523.49739135911
+              }
+            ],
+            "net_gex": 9105593.745925827,
+            "flip_strike": 146.0029438389368,
+            "unit": "usd_delta_per_1pct_underlying_move",
+            "sign_convention": "call_positive_put_negative",
+            "dealer_assumption": "dealers_long_call_gamma_short_put_gamma (industry standard; the put sign flip IS this assumption, no separate positioning model is applied)",
+            "flip_strike_basis": "zero_gamma: spot level where total GEX of all contracts crosses zero, repriced on a ±20% spot grid; crossing nearest spot"
+          },
+          "chainSummary": {
+            "totalContracts": 80,
+            "totalCallOI": 46070,
+            "totalPutOI": 22842,
+            "putCallOIRatio": 0.5,
+            "maxCallOIStrike": 180,
+            "maxPutOIStrike": 141,
+            "expirations": [
+              "2026-12-07"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "publishedAtTaipei": "2026/12/02 21:40",
+  "sources": [
+    {
+      "id": "S1",
+      "name": "P1Research 12/2 查詢快照",
+      "url": null,
+      "note": "quote/cycle/bars/volatility/options_chain/report_options_flow/news/earnings_calendar；日線與期權以 12/1 快照為主"
+    },
+    {
+      "id": "S2",
+      "name": "Optionistics：TSLA 2026-12-18 410C，12/1 歷史報價",
+      "url": "https://www.optionistics.com/quotes/option-prices?optsym=TSLA++261218C00410000"
+    },
+    {
+      "id": "S3",
+      "name": "Optionistics：NVDA 2026-12-07 選擇權鏈，12/1",
+      "url": "https://www.optionistics.com/quotes/stock-option-chains/NVDA?date=2026-12-01&expirations=0&expiry=2026-12-07&greeks=0&nonstd=-1&putcall=all&range=ntm"
+    },
+    {
+      "id": "S4",
+      "name": "美國參議院銀行委員會：12/3 聽證會",
+      "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+    },
+    {
+      "id": "S5",
+      "name": "Tesla 官方股東信：12/3 15:00 CT 股東會",
+      "url": "https://www.votetesla.com/wp-content/uploads/2026/10/Tesla-Letter-to-Shareholders-10-29-26.pdf"
+    },
+    {
+      "id": "S6",
+      "name": "BLS：2026 年官方發布行事曆",
+      "url": "https://www.bls.gov/schedule/2026/"
+    },
+    {
+      "id": "S7",
+      "name": "Federal Reserve：2026 年 12 月行事曆",
+      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "id": "S8",
+      "name": "Reuters：12/2 美股盤前／科技股回落",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/"
+    },
+    {
+      "id": "S9",
+      "name": "Reuters：Tesla 11 月中國製造車銷量",
+      "url": "https://www.reuters.com/business/autos-transportation/teslas-november-china-made-ev-sales-fall-11-year-year-2026-12-02/"
+    },
+    {
+      "id": "S10",
+      "name": "OIC：Long Call",
+      "url": "https://www.optionseducation.org/strategies/all-strategies/long-call"
+    },
+    {
+      "id": "S11",
+      "name": "OIC：Theta 與週末時間耗損",
+      "url": "https://www.optionseducation.org/advancedconcepts/theta"
+    },
+    {
+      "id": "S12",
+      "name": "OIC：Vega 的單位與意義",
+      "url": "https://www.optionseducation.org/advancedconcepts/vega"
+    },
+    {
+      "id": "S13",
+      "name": "NVIDIA 官方：每股 0.25 美元股利／12/2 記錄日",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
+    {
+      "id": "S14",
+      "name": "CIBC 公司行動公告：NVDA 原股 12/2 除息",
+      "url": "https://cdr.cibc.com/documents/corporate-actions/2367/en/nvda-dividend-prelim.pdf"
+    }
+  ],
+  "crossCheck": {
+    "TSLA": {
+      "source": "Optionistics",
+      "asOf": "2026-12-01",
+      "bid": 25.2,
+      "ask": 26.25,
+      "last": 26.0,
+      "iv": 0.4739,
+      "delta": 0.6632,
+      "openInterest": 7662
+    },
+    "NVDA": {
+      "source": "Optionistics",
+      "asOf": "2026-12-01",
+      "bid": 3.6,
+      "ask": 3.75,
+      "last": 3.7,
+      "openInterest": 4882
+    }
+  },
+  "analysis": {
+    "stance": "Protect TSLA gains; prioritize NVDA close; do not average down",
+    "costUnitsUnconfirmed": true,
+    "quotesAreNotLive": true,
+    "TSLA": {
+      "premiumProtection": 22.0,
+      "premiumTargets": [
+        26.94,
+        31.43
+      ],
+      "stockBreakout": 425.66,
+      "stockExit": 413.13,
+      "preEventExitTaipei": "2026-12-04T04:45:00+08:00"
+    },
+    "NVDA": {
+      "preferredAction": "Close during December 2 regular session",
+      "premiumExit": 2.1,
+      "premiumTargets": [
+        3.9,
+        4.5
+      ],
+      "stockDefenseAfterDividend": 155.3,
+      "stockConfirmation": 160,
+      "timeExitIfNotAbove160Taipei": "2026-12-03T04:45:00+08:00",
+      "preEventExitTaipei": "2026-12-03T22:55:00+08:00"
+    }
+  },
+  "retrievalWindowTaipei": "2026-12-02 21:26–21:33 UTC+8"
+}
