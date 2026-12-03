@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026-12-03｜P1Research V3.0 美股盤前｜AMGN、NEE、RTX、PG、EOG 五檔條件式交易</title>
+  <meta name="description" content="橙燈防禦。12/2 收盤獨立篩選 AMGN、NEE、RTX、PG、EOG，附台灣 23:30 盤勢確認、進場上限、失效、壓力與風報比，以及 ISM 與非農前的風險預算。">
+  <link rel="canonical" href="https://uysa247.icu/reports/2026-12-03.html">
+  <style>:root {
+  color-scheme: light;
+  --paper: #f6f6ef;
+  --surface: #fffef8;
+  --ink: #173b42;
+  --muted: #536b6d;
+  --line: #ced9d0;
+  --green: #176449;
+  --rust: #8c4b20;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink); background: var(--paper);
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  font-variant-numeric: tabular-nums; overflow-wrap: break-word;
+}
+a { color: var(--green); text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { color: var(--rust); }
+a:focus-visible, .tw:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.page { margin: 0 auto; width: min(100% - 64px, 1060px); padding-bottom: 56px; }
+header { padding: 0 0 25px; }
+.report-nav {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;
+  margin-bottom: 32px; padding: 21px 0 16px; border-bottom: 2px solid var(--ink);
+}
+.report-nav a { font-size: .88rem; text-decoration: none; font-weight: 700; }
+.report-nav span { font-weight: 760; font-size: .77rem; letter-spacing: .12em; }
+.date-range, .stamp, .small-note, .sources, footer { color: var(--muted); }
+.date-range { font-size: .91rem; color: var(--green); font-weight: 680; letter-spacing: .035em; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.6vw, 4.65rem); letter-spacing: -.055em; line-height: 1.16; margin: 12px 0 15px; }
+h2 { font-size: clamp(1.45rem, 3vw, 2.02rem); letter-spacing: -.035em; line-height: 1.4; }
+.intro { font-size: clamp(1.03rem, 2vw, 1.22rem); max-width: 44em; }
+.stamp { font-size: .84rem; margin-top: 12px; }
+.summary-band { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); background: var(--surface); }
+.stat-card { padding: 16px 20px; border-right: 1px solid var(--line); }
+.stat-card:last-child { border-right: 0; }
+.stat-card.warn { box-shadow: inset 3px 0 var(--rust); background: #fcf0e1; }
+.warn .stat-num { color: var(--rust); }
+.stat-label, .stat-delta { color: var(--muted); font-size: .83rem; }
+.stat-num { font-weight: 750; font-size: 1.94rem; line-height: 1.35; letter-spacing: -.035em; }
+section { margin: 38px 0; scroll-margin-top: 18px; }
+section > * + * { margin-top: 14px; }
+.rule { border: 0; height: 1px; background: var(--line); margin: 9px 0 19px; }
+.lede { font-size: 1.03rem; }
+.highlights { padding: 0; list-style: none; }
+.highlights li { padding: 11px 0; border-top: 1px dotted var(--line); }
+.highlights li:first-child { border-top: 0; padding-top: 0; }
+.highlights li:last-child { padding-bottom: 0; }
+.highlights strong:first-child { color: #274f43; }
+#decision .highlights, #plans .highlights { background: #edf2e9; padding: 16px 20px; border-left: 3px solid #85a18d; }
+.tw { overflow-x: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+table { border-collapse: collapse; font-size: .94rem; line-height: 1.45; width: 100%; }
+th, td { border-bottom: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+thead th { font-weight: 650; color: var(--muted); background: #edf2eb; white-space: nowrap; }
+tbody tr:last-child > * { border-bottom: 0; }
+tbody th { white-space: nowrap; font-weight: 650; }
+.num { text-align: right; white-space: nowrap; }
+small { display: block; font-size: .82rem; line-height: 1.5; color: var(--muted); font-weight: 450; margin-top: 4px; }
+#plans table { min-width: 775px; }
+#plans td:nth-child(3) { min-width: 151px; }
+.small-note, .sources, .chart-caption, footer { font-size: .88rem; }
+.sources { line-height: 1.9; }
+.sources a { white-space: normal; }
+.chart-panel { padding: 15px 18px 12px; margin: 15px 0; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.plot { max-width: 880px; margin: 0 auto; }
+.plot svg { display: block; width: 100%; height: auto; }
+.plot .mobile-plot { display: none; }
+.chart-caption { color: var(--muted); margin-top: 8px; }
+footer { border-top: 2px solid var(--ink); padding-top: 18px; }
+footer p + p { margin-top: 9px; }
+@media (max-width: 690px) {
+  .page { width: calc(100% - 32px); padding-bottom: 32px; }
+  .report-nav { margin-bottom: 24px; }
+  .summary-band { grid-template-columns: repeat(2, 1fr); }
+  .stat-card { padding: 10px 13px; }
+  .stat-card:nth-child(2) { border-right: 0; }
+  .stat-card:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .stat-num { font-size: 1.6rem; }
+  .plot .desktop-plot { display: none; }
+  .plot .mobile-plot { display: block; }
+  .chart-panel { padding: 10px 8px; }
+  #decision .highlights, #plans .highlights { padding: 13px 15px; }
+  section { margin: 29px 0; }
+  .tw { -webkit-overflow-scrolling: touch; }
+  th, td { padding: 8px 9px; }
+  #risk table { min-width: 520px; }
+}
+@media print {
+  .page { width: 100%; }
+  body { background: white; font-size: 10pt; }
+  header { padding-bottom: 8px; }
+  .report-nav { margin-bottom: .7em; }
+  .tw { overflow: visible; }
+  table, #plans table { min-width: 0; font-size: 9pt; }
+  section { margin: 18px 0; }
+  .chart-panel, tr, .summary-band { break-inside: avoid; }
+  a { color: inherit; }
+}
+.section-nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 14px 0 0; font-size: .9rem; }
+.section-nav a { text-underline-offset: .28em; }
+@media (max-width: 690px) {
+  #plans .tw { background: transparent; border: none; border-radius: 0; }
+  #plans table { display: block; width: 100%; min-width: 0; }
+  #plans thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #plans tbody { display: grid; gap: 10px; }
+  #plans tr { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); padding: 9px 12px; }
+  #plans tbody th { grid-column: 1 / -1; padding: 0 0 6px; border-bottom: 1px solid var(--line); font-size: 1.13rem; }
+  #plans tbody th small { display: inline; margin-left: .65em; }
+  #plans tbody td { display: flex; flex-direction: column; text-align: left; padding: 5px 3px 0 0; border: 0; }
+  #plans tbody td::before { content: attr(data-label); font-size: .76rem; color: var(--muted); }
+  #plans tbody td:nth-child(3) { grid-column: 1 / -1; grid-row: 2; min-width: 0; }
+  #plans tbody td:nth-child(3) small { margin: 0; }
+}
+</style>
+</head>
+<body>
+<div class="page"><header><nav class="report-nav" aria-label="報告導覽"><a href="/" class="back-link">← 返回文章列表</a><span>T1 DAILY REPORT</span></nav><div class="date-range">2026 年 12 月 3 日 · 美股盤前研究 · P1Research V3.0</div>
+<div class="header-top"><h1>先等 ISM，再看五檔回踩</h1></div>
+<p class="intro">醫療與公用事業領漲，科技股回落。今晚先看安進、NextEra Energy 與 RTX 能否守住前一日的關鍵價位，再決定是否做多。</p>
+<p class="stamp">美股日線截至 12/2 正規盤收盤 · 研究截點 12/3 台灣 17:04（美東 04:04）· 只做多 · 風險偏好 4/10</p>
+</header>
+<div class="summary-band"><div class="stat-card warn"><div class="stat-label">Market Gate</div>
+<div class="stat-num">橙燈</div>
+<div class="stat-delta">防禦，等待盤中升級</div>
+</div>
+<div class="stat-card "><div class="stat-label">盤前已觸發</div>
+<div class="stat-num">0 檔</div>
+<div class="stat-delta">5 檔具條件式計畫</div>
+</div>
+<div class="stat-card "><div class="stat-label">單筆風險上限</div>
+<div class="stat-num">0.20%</div>
+<div class="stat-delta">今晚最多一筆現股</div>
+</div>
+<div class="stat-card "><div class="stat-label">台灣時間</div>
+<div class="stat-num">23:30</div>
+<div class="stat-delta">最早評估進場</div>
+</div>
+</div>
+<nav class="section-nav" aria-label="跳至章節"><a href="#plans">五檔價位</a><a href="#market">市場廣度</a><a href="#options">選擇權</a><a href="#risk">事件與風控</a></nav>
+<section id="decision"><h2>今晚什麼時候可以做多？</h2><hr class="rule"><p class="lede">台灣 23:00 公布 ISM 服務業指數與工廠訂單。若兩根完整的 15 分 K 都支持行情，最早在 <b>23:30（美東 10:30）</b>重新判斷。下列條件依序成立，才考慮一筆現股試單。</p>
+<ul class="highlights"><li><strong>橙燈維持，先等。</strong> P1 的 SPY、QQQ、SOXX 仍屬 C4 下跌階段，IWM 為 C5。四者的 Chandelier Exit（依波動調整的趨勢停損指標）已翻多，兩組訊號尚在拉鋸。橙燈只容許完整確認的小額超跌反彈或價差，今天盤前這兩種都沒有合格訊號。</li><li><strong>升為黃燈，才啟用五檔。</strong> 從 ISM 發布後開始計算。連續兩根 15 分 K 收盤，SPY 都在 738.86 以上、QQQ 都在 666.26 以上，兩者各自也高於當日 VWAP。第二根收盤時，等權重 ETF（RSP）須高於當日 VWAP。此時再確認 12/4 到期的 SPY 與 QQQ 淨 GEX 仍為正，且現價高於其最新 flip。</li><li><strong>個股的第二道確認。</strong> 對應產業 ETF 守在當日 VWAP 上方；個股先測表中支撐，再由一根 15 分 K 收回指定價格與當日 VWAP。該股當日累計量須達前 20 個正常交易日<strong>同一時刻</strong>均量的 1.2 倍。下一次回踩可在上限內承接；直接跳過上限就讓它走。</li><li><strong>轉紅燈，取消當日計畫。</strong> 若 SPY 的 15 分 K 收在 736.75 以下，或 QQQ 收在 662.01 以下，即跌破 12/2 低點。盤中缺少可核對的量能或到期別 GEX 時，維持等待。</li></ul>
+<p class="sources"><a href="https://www.newyorkfed.org/research/calendars/i-dec26.html">紐約聯準銀行｜12 月經濟日曆</a></p>
+</section>
+<section id="plans"><h2>五檔交易候選與可接受價格</h2><hr class="rule"><p class="lede">只採正股、美元計價。三檔優先、兩檔備選；若同時觸發，依表中順序取一檔。下表的進場上限只有在大盤升至黃燈、個股回踩確認後才生效。</p>
+<div class="tw" tabindex="0"><table class="shipped"><thead><tr><th scope="col">股票</th><th scope="col" class="num">12/2 收盤</th><th scope="col">型態與觸發</th><th scope="col" class="num">進場上限</th><th scope="col" class="num">失效／停損</th><th scope="col" class="num">參考壓力</th><th scope="col" class="num">空間／風險</th></tr>
+</thead><tbody><tr><th scope="row"><strong>AMGN</strong><small>優先 · XLV</small></th><td data-label="12/2 收盤" class="num">482.40</td><td data-label="型態與觸發">突破後回踩<small>回測 480.84–481.00，收復 481.00</small></td><td data-label="進場上限" class="num"><strong>481.20</strong></td><td data-label="失效／停損" class="num">479.80</td><td data-label="參考壓力" class="num">484.12</td><td data-label="空間／風險" class="num">2.09R</td></tr>
+<tr><th scope="row"><strong>NEE</strong><small>優先 · XLU</small></th><td data-label="12/2 收盤" class="num">87.47</td><td data-label="型態與觸發">跳空後回踩<small>回測 86.25 附近，收復 86.25</small></td><td data-label="進場上限" class="num"><strong>86.30</strong></td><td data-label="失效／停損" class="num">85.65</td><td data-label="參考壓力" class="num">87.97</td><td data-label="空間／風險" class="num">2.57R</td></tr>
+<tr><th scope="row"><strong>RTX</strong><small>優先 · XLI</small></th><td data-label="12/2 收盤" class="num">203.76</td><td data-label="型態與觸發">前高回測<small>回測 200.88–200.90，收復 200.90</small></td><td data-label="進場上限" class="num"><strong>201.00</strong></td><td data-label="失效／停損" class="num">199.20</td><td data-label="參考壓力" class="num">204.69</td><td data-label="空間／風險" class="num">2.05R</td></tr>
+<tr><th scope="row"><strong>PG</strong><small>備選 · XLP</small></th><td data-label="12/2 收盤" class="num">174.32</td><td data-label="型態與觸發">趨勢回踩<small>回測 172.00 附近，收復 172.00</small></td><td data-label="進場上限" class="num"><strong>172.05</strong></td><td data-label="失效／停損" class="num">170.90</td><td data-label="參考壓力" class="num">174.40</td><td data-label="空間／風險" class="num">2.04R</td></tr>
+<tr><th scope="row"><strong>EOG</strong><small>備選 · XLE</small></th><td data-label="12/2 收盤" class="num">153.42</td><td data-label="型態與觸發">區間上緣回測<small>回測 152.57–152.81，收復 152.81</small></td><td data-label="進場上限" class="num"><strong>152.90</strong></td><td data-label="失效／停損" class="num">151.45</td><td data-label="參考壓力" class="num">156.07</td><td data-label="空間／風險" class="num">2.19R</td></tr>
+</tbody></table>
+</div>
+<p class="small-note"><b>R 的算法</b>　（參考壓力 − 進場上限）÷（進場上限 − 停損）。分子採已發生的高點，分母採每股計畫風險。以 AMGN 為例，2.92 ÷ 1.40 = 2.09R。成交前計入手續費與預估滑價，低於 2R 即跳過。</p>
+<ul class="highlights"><li><strong>AMGN · 安進</strong> 12/2 收漲 3.38%，成交量為前 20 日均量的 1.22 倍。股價越過 11/30 高點 480 後，12/2 午後的 15 分 K 數度守住 481 附近。 回踩若跌穿 479.80，視為回到突破前區間。484.12 取 12/2 美東 15:00 那根 15 分 K 的高點。</li><li><strong>NEE · NextEra Energy</strong> 12/2 開盤與最低價同為 86.25，收漲 2.03%。前一日高點 85.79、收盤 85.73，形成兩天之間明確的跳空區。 85.65 低於 12/1 收盤，跌到此處即放棄守住跳空區的假設。觀察公用事業 ETF 是否仍強於大盤，並留意長債殖利率急升。</li><li><strong>RTX</strong> 12/1 高點 200.90 與 12/2 低點約 200.89 重疊。近五日上漲 4.32%，工業 ETF 同期上漲 5.74%，板塊支持這項回測。 199.20 略低於 11/30 高點 199.25。12/2 日量只有前 20 日均量的 0.81 倍，需等當日量能補上。</li><li><strong>PG · 寶僑</strong> 12/2 在投資人會議當天收 174.32，接近 11/25 高點 174.56。回到 12/2 低點 172.00 才有較佳進場空間。 170.90 位於 12/1 低點 170.94 下方。按進場上限計算，到 174.40 僅略多於 2R，滑價特別重要。</li><li><strong>EOG · EOG Resources</strong> 11/30 高點 152.66，隨後兩日低點為 152.57 與 152.81。這三個價格形成可檢驗的支撐區，12/1 高點 156.07 提供上方參考。 151.45 低於 11/30 收盤 151.52。12/2 漲幅 0.50% 落後能源 ETF 的 0.87%，只在能源股同步回穩時考慮。</li></ul>
+<p class="sources"><a href="https://stockanalysis.com/stocks/amgn/history/">AMGN 收盤</a> · <a href="https://www.marketwatch.com/data-news/dominion-energy-inc-stock-underperforms-wednesday-when-compared-to-competitors-despite-daily-gains-f31f9cae-978bd1fc9f8d">NEE 收盤</a> · <a href="https://finance.yahoo.com/quote/RTX/history/">RTX 日線</a> · <a href="https://www.stocknear.com/stocks/PG/history">PG 日線</a> · <a href="https://santamariatimes.marketminute.com/quote/NY%3AEOG/historical">EOG 日線</a> · <a href="https://www.pginvestor.com/news/news-details/2026/PG-to-Webcast-Fireside-Chat-From-the-Morgan-Stanley-Global-Consumer--Retail-Conference-December-2/default.aspx">P&amp;G 投資人會議公告</a></p>
+</section>
+<section id="market"><h2>市場廣度比指數好，科技仍落後</h2><hr class="rule"><p>12/2 標普 500 約三分之二成分股上漲。等權重 RSP 漲 0.47%、小型股 IWM 漲 0.53%，SPY 接近平盤，QQQ 跌 0.56%，半導體 SOXX 跌 2.55%。資金仍願意買股票，但產業選擇直接影響了報酬。近五日反彈後，SPY 與 QQQ 的二十日價格報酬仍為負。</p>
+<div class="tw" tabindex="0"><table class="shipped"><thead><tr><th scope="col">ETF</th><th scope="col" class="num">12/2 收盤</th><th scope="col" class="num">單日</th><th scope="col" class="num">近 5 日</th><th scope="col" class="num">近 20 日</th><th scope="col">P1 日線階段</th></tr>
+</thead><tbody><tr><th scope="row">SPY</th><td class="num">738.86</td><td class="num">−0.03%</td><td class="num">+2.79%</td><td class="num">−2.05%</td><td>C4 · CE 多頭</td></tr>
+<tr><th scope="row">QQQ</th><td class="num">666.26</td><td class="num">−0.56%</td><td class="num">+4.41%</td><td class="num">−2.78%</td><td>C4 · CE 多頭</td></tr>
+<tr><th scope="row">IWM</th><td class="num">276.97</td><td class="num">+0.53%</td><td class="num">+3.68%</td><td class="num">−1.01%</td><td>C5 · CE 多頭</td></tr>
+<tr><th scope="row">SOXX</th><td class="num">141.16</td><td class="num">−2.55%</td><td class="num">+9.75%</td><td class="num">−8.93%</td><td>C4 · CE 多頭</td></tr>
+<tr><th scope="row">RSP</th><td class="num">219.62</td><td class="num">+0.47%</td><td class="num">+2.65%</td><td class="num">+0.16%</td><td>廣度參照</td></tr>
+</tbody></table>
+</div>
+<figure class="chart-panel"><div id="breadthChart" class="plot"><svg class="desktop-plot" viewBox="0 0 800 244" role="img" aria-label="SPY、QQQ、IWM 與 RSP 近二十個交易日的價格指數，首日為 100" xmlns="http://www.w3.org/2000/svg"><title>SPY、QQQ、IWM 與 RSP 近二十個交易日的價格指數，首日為 100</title><g font-family="system-ui,sans-serif" font-size="13" fill="#536b6d"><line x1="38" y1="218" x2="785" y2="218" stroke="#dce5de" /><text x="31" y="222" text-anchor="end">86</text><line x1="38" y1="193.14285714285714" x2="785" y2="193.14285714285714" stroke="#dce5de" /><text x="31" y="197.14285714285714" text-anchor="end">88</text><line x1="38" y1="168.28571428571428" x2="785" y2="168.28571428571428" stroke="#dce5de" /><text x="31" y="172.28571428571428" text-anchor="end">90</text><line x1="38" y1="143.42857142857144" x2="785" y2="143.42857142857144" stroke="#dce5de" /><text x="31" y="147.42857142857144" text-anchor="end">92</text><line x1="38" y1="118.57142857142857" x2="785" y2="118.57142857142857" stroke="#dce5de" /><text x="31" y="122.57142857142857" text-anchor="end">94</text><line x1="38" y1="93.71428571428572" x2="785" y2="93.71428571428572" stroke="#dce5de" /><text x="31" y="97.71428571428572" text-anchor="end">96</text><line x1="38" y1="68.85714285714286" x2="785" y2="68.85714285714286" stroke="#dce5de" /><text x="31" y="72.85714285714286" text-anchor="end">98</text><line x1="38" y1="44" x2="785" y2="44" stroke="#81958b" stroke-dasharray="4 3"/><text x="31" y="48" text-anchor="end">100</text><line x1="38" y1="16" x2="55" y2="16" stroke="#173b42" stroke-width="3"/><text x="60" y="20" fill="#173b42" font-weight="650">SPY</text><polyline fill="none" stroke="#173b42" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 77.32,98.81 116.63,95.08 155.95,66.87 195.26,71.34 234.58,55.31 273.89,59.66 313.21,64.13 352.53,87.50 391.84,99.68 431.16,103.28 470.47,126.53 509.79,168.78 549.11,116.21 588.42,121.80 627.74,125.16 667.05,106.39 706.37,98.93 745.68,88.99 785.00,89.24"/><circle cx="785" cy="89.24000000000001" r="2.5" fill="#173b42"/><line x1="198" y1="16" x2="215" y2="16" stroke="#337695" stroke-width="3"/><text x="220" y="20" fill="#337695" font-weight="650">QQQ</text><polyline fill="none" stroke="#337695" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 77.32,124.66 116.63,108.38 155.95,66.62 195.26,74.82 234.58,46.86 273.89,50.84 313.21,65.63 352.53,98.19 391.84,106.89 431.16,102.29 470.47,128.27 509.79,194.01 549.11,117.45 588.42,140.69 627.74,148.15 667.05,117.58 706.37,104.65 745.68,83.40 785.00,90.11"/><circle cx="785" cy="90.10999999999993" r="2.5" fill="#337695"/><line x1="358" y1="16" x2="375" y2="16" stroke="#965822" stroke-width="3"/><text x="380" y="20" fill="#965822" font-weight="650">IWM</text><polyline fill="none" stroke="#965822" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 77.32,101.05 116.63,89.24 155.95,50.59 195.26,59.04 234.58,48.10 273.89,68.36 313.21,72.34 352.53,92.47 391.84,109.50 431.16,104.78 470.47,130.63 509.79,163.94 549.11,124.04 588.42,117.83 627.74,110.24 667.05,88.74 706.37,89.61 745.68,81.16 785.00,74.82"/><circle cx="785" cy="74.82285714285719" r="2.5" fill="#965822"/><line x1="518" y1="16" x2="535" y2="16" stroke="#825a89" stroke-width="3"/><text x="540" y="20" fill="#825a89" font-weight="650">RSP</text><polyline fill="none" stroke="#825a89" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 77.32,79.92 116.63,84.52 155.95,57.30 195.26,57.67 234.58,47.73 273.89,58.54 313.21,56.06 352.53,68.48 391.84,86.13 431.16,88.00 470.47,109.13 509.79,132.49 549.11,102.54 588.42,96.20 627.74,86.26 667.05,71.59 706.37,75.32 745.68,70.35 785.00,64.63"/><circle cx="785" cy="64.63142857142853" r="2.5" fill="#825a89"/><text x="38" y="239" text-anchor="start">11/04</text><text x="195.26315789473685" y="239" text-anchor="middle">11/10</text><text x="352.5263157894737" y="239" text-anchor="middle">11/16</text><text x="509.7894736842105" y="239" text-anchor="middle">11/20</text><text x="667.0526315789474" y="239" text-anchor="middle">11/27</text><text x="785" y="239" text-anchor="end">12/02</text></g></svg><svg class="mobile-plot" viewBox="0 0 350 220" role="img" aria-label="SPY、QQQ、IWM 與 RSP 近二十個交易日的價格指數，首日為 100" xmlns="http://www.w3.org/2000/svg"><title>SPY、QQQ、IWM 與 RSP 近二十個交易日的價格指數，首日為 100</title><g font-family="system-ui,sans-serif" font-size="11" fill="#536b6d"><line x1="38" y1="194" x2="335" y2="194" stroke="#dce5de" /><text x="31" y="198" text-anchor="end">86</text><line x1="38" y1="172.57142857142858" x2="335" y2="172.57142857142858" stroke="#dce5de" /><text x="31" y="176.57142857142858" text-anchor="end">88</text><line x1="38" y1="151.14285714285714" x2="335" y2="151.14285714285714" stroke="#dce5de" /><text x="31" y="155.14285714285714" text-anchor="end">90</text><line x1="38" y1="129.71428571428572" x2="335" y2="129.71428571428572" stroke="#dce5de" /><text x="31" y="133.71428571428572" text-anchor="end">92</text><line x1="38" y1="108.28571428571429" x2="335" y2="108.28571428571429" stroke="#dce5de" /><text x="31" y="112.28571428571429" text-anchor="end">94</text><line x1="38" y1="86.85714285714286" x2="335" y2="86.85714285714286" stroke="#dce5de" /><text x="31" y="90.85714285714286" text-anchor="end">96</text><line x1="38" y1="65.42857142857143" x2="335" y2="65.42857142857143" stroke="#dce5de" /><text x="31" y="69.42857142857143" text-anchor="end">98</text><line x1="38" y1="44" x2="335" y2="44" stroke="#81958b" stroke-dasharray="4 3"/><text x="31" y="48" text-anchor="end">100</text><line x1="20" y1="16" x2="37" y2="16" stroke="#173b42" stroke-width="3"/><text x="42" y="20" fill="#173b42" font-weight="650">SPY</text><polyline fill="none" stroke="#173b42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 53.63,91.25 69.26,88.04 84.89,63.71 100.53,67.57 116.16,53.75 131.79,57.50 147.42,61.36 163.05,81.50 178.68,92.00 194.32,95.11 209.95,115.14 225.58,151.57 241.21,106.25 256.84,111.07 272.47,113.96 288.11,97.79 303.74,91.36 319.37,82.79 335.00,83.00"/><circle cx="335" cy="83" r="2.5" fill="#173b42"/><line x1="98" y1="16" x2="115" y2="16" stroke="#337695" stroke-width="3"/><text x="120" y="20" fill="#337695" font-weight="650">QQQ</text><polyline fill="none" stroke="#337695" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 53.63,113.54 69.26,99.50 84.89,63.50 100.53,70.57 116.16,46.46 131.79,49.89 147.42,62.64 163.05,90.71 178.68,98.21 194.32,94.25 209.95,116.64 225.58,173.32 241.21,107.32 256.84,127.36 272.47,133.79 288.11,107.43 303.74,96.29 319.37,77.96 335.00,83.75"/><circle cx="335" cy="83.74999999999994" r="2.5" fill="#337695"/><line x1="176" y1="16" x2="193" y2="16" stroke="#965822" stroke-width="3"/><text x="198" y="20" fill="#965822" font-weight="650">IWM</text><polyline fill="none" stroke="#965822" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 53.63,93.18 69.26,83.00 84.89,49.68 100.53,56.96 116.16,47.54 131.79,65.00 147.42,68.43 163.05,85.79 178.68,100.46 194.32,96.39 209.95,118.68 225.58,147.39 241.21,113.00 256.84,107.64 272.47,101.11 288.11,82.57 303.74,83.32 319.37,76.04 335.00,70.57"/><circle cx="335" cy="70.57142857142861" r="2.5" fill="#965822"/><line x1="254" y1="16" x2="271" y2="16" stroke="#825a89" stroke-width="3"/><text x="276" y="20" fill="#825a89" font-weight="650">RSP</text><polyline fill="none" stroke="#825a89" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="38.00,44.00 53.63,74.96 69.26,78.93 84.89,55.46 100.53,55.79 116.16,47.21 131.79,56.54 147.42,54.39 163.05,65.11 178.68,80.32 194.32,81.93 209.95,100.14 225.58,120.29 241.21,94.46 256.84,89.00 272.47,80.43 288.11,67.79 303.74,71.00 319.37,66.71 335.00,61.79"/><circle cx="335" cy="61.78571428571425" r="2.5" fill="#825a89"/><text x="38" y="215" text-anchor="start">11/04</text><text x="131.78947368421052" y="215" text-anchor="middle">11/12</text><text x="225.57894736842104" y="215" text-anchor="middle">11/20</text><text x="335" y="215" text-anchor="end">12/02</text></g></svg></div>
+<figcaption class="chart-caption">最近 20 個交易日的價格表現。首日設為 100，觀察等權重、小型股和大型科技股如何分化。</figcaption></figure>
+<p>12/2 VIX 收 18.38，前一日為 19.26。路透同日市場報導的美國十年債殖利率約 5.08%、美元指數 104.84。到台灣 12/3 13:33 的路透早盤報導，美元指數已到 105.02，標普 E-mini 期貨約漲 0.1%。這是不同時點的報價，今晚的觸發仍以美股正式交易時段為準。</p>
+<p class="sources"><a href="https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e">美聯社｜12/2 市場廣度</a> · <a href="https://finance.yahoo.com/quote/%5EVIX/history/">VIX 收盤歷史資料</a> · <a href="https://www.reuters.com/world/china/global-markets-global-markets-2026-12-02/">Reuters｜12/2 美債與美元</a> · <a href="https://www.reuters.com/world/americas/global-markets-view-europe-2026-12-03/">Reuters｜12/3 亞洲與歐洲早盤</a></p>
+</section>
+<section id="rotation"><h2>從十一個產業縮小到五檔</h2><hr class="rule"><p>12/2 十一個美股產業 ETF 中有七個上漲。醫療、公用事業與民生消費單日領漲，能源與工業的五日漲幅分別達 5.28% 與 5.74%。醫療的五日報酬仍為 −0.48%，因此 AMGN 的放量比只看醫療股普漲更有辨識力。</p>
+<figure class="chart-panel"><div id="sectorChart" class="plot"><svg class="desktop-plot" viewBox="0 0 800 304" role="img" aria-label="美國十一個產業 ETF 單日價格漲跌百分比" xmlns="http://www.w3.org/2000/svg"><title>美國十一個產業 ETF 單日價格漲跌百分比</title><g font-family="system-ui,sans-serif" font-size="13" fill="#536b6d"><line x1="145" y1="7" x2="145" y2="282" stroke="#dce5de"/><text x="145" y="300" text-anchor="middle">-1%</text><line x1="362.1428571428571" y1="7" x2="362.1428571428571" y2="282" stroke="#81958b"/><text x="362.1428571428571" y="300" text-anchor="middle">0%</text><line x1="579.2857142857142" y1="7" x2="579.2857142857142" y2="282" stroke="#dce5de"/><text x="579.2857142857142" y="300" text-anchor="middle">+1%</text><text x="140" y="23.5" text-anchor="end" fill="#173b42">XLV 醫療保健</text><rect x="362.1428571428571" y="14.7" width="366.97142857142865" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="23.5" text-anchor="end" fill="#176449">+1.69%</text><text x="140" y="48.5" text-anchor="end" fill="#173b42">XLU 公用事業</text><rect x="362.1428571428571" y="39.7" width="301.8285714285714" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="48.5" text-anchor="end" fill="#176449">+1.39%</text><text x="140" y="73.5" text-anchor="end" fill="#173b42">XLP 民生消費</text><rect x="362.1428571428571" y="64.7" width="275.7714285714286" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="73.5" text-anchor="end" fill="#176449">+1.27%</text><text x="140" y="98.5" text-anchor="end" fill="#173b42">XLE 能源</text><rect x="362.1428571428571" y="89.7" width="188.91428571428582" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="98.5" text-anchor="end" fill="#176449">+0.87%</text><text x="140" y="123.5" text-anchor="end" fill="#173b42">XLF 金融</text><rect x="362.1428571428571" y="114.7" width="141.14285714285717" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="123.5" text-anchor="end" fill="#176449">+0.65%</text><text x="140" y="148.5" text-anchor="end" fill="#173b42">XLRE 不動產</text><rect x="362.1428571428571" y="139.7" width="115.08571428571435" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="148.5" text-anchor="end" fill="#176449">+0.53%</text><text x="140" y="173.5" text-anchor="end" fill="#173b42">XLI 工業</text><rect x="362.1428571428571" y="164.7" width="110.74285714285725" height="9.6" rx="1.5" fill="#176449"/><text x="798" y="173.5" text-anchor="end" fill="#176449">+0.51%</text><text x="140" y="198.5" text-anchor="end" fill="#173b42">XLY 非必需消費</text><rect x="353.45714285714286" y="189.7" width="8.685714285714255" height="9.6" rx="1.5" fill="#a43b32"/><text x="798" y="198.5" text-anchor="end" fill="#a43b32">−0.04%</text><text x="140" y="223.5" text-anchor="end" fill="#173b42">XLB 原物料</text><rect x="303.51428571428573" y="214.7" width="58.62857142857138" height="9.6" rx="1.5" fill="#a43b32"/><text x="798" y="223.5" text-anchor="end" fill="#a43b32">−0.27%</text><text x="140" y="248.5" text-anchor="end" fill="#173b42">XLC 通訊服務</text><rect x="299.1714285714286" y="239.7" width="62.97142857142853" height="9.6" rx="1.5" fill="#a43b32"/><text x="798" y="248.5" text-anchor="end" fill="#a43b32">−0.29%</text><text x="140" y="273.5" text-anchor="end" fill="#173b42">XLK 資訊科技</text><rect x="168.8857142857143" y="264.7" width="193.2571428571428" height="9.6" rx="1.5" fill="#a43b32"/><text x="798" y="273.5" text-anchor="end" fill="#a43b32">−0.89%</text></g></svg><svg class="mobile-plot" viewBox="0 0 350 282" role="img" aria-label="美國十一個產業 ETF 單日價格漲跌百分比" xmlns="http://www.w3.org/2000/svg"><title>美國十一個產業 ETF 單日價格漲跌百分比</title><g font-family="system-ui,sans-serif" font-size="11" fill="#536b6d"><line x1="98" y1="7" x2="98" y2="260" stroke="#dce5de"/><text x="98" y="278" text-anchor="middle">-1%</text><line x1="171.21428571428572" y1="7" x2="171.21428571428572" y2="260" stroke="#81958b"/><text x="171.21428571428572" y="278" text-anchor="middle">0%</text><line x1="244.42857142857144" y1="7" x2="244.42857142857144" y2="260" stroke="#dce5de"/><text x="244.42857142857144" y="278" text-anchor="middle">+1%</text><text x="93" y="22.5" text-anchor="end" fill="#173b42">XLV 醫療保健</text><rect x="171.21428571428572" y="13.7" width="123.73214285714283" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="22.5" text-anchor="end" fill="#176449">+1.69%</text><text x="93" y="45.5" text-anchor="end" fill="#173b42">XLU 公用事業</text><rect x="171.21428571428572" y="36.7" width="101.76785714285717" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="45.5" text-anchor="end" fill="#176449">+1.39%</text><text x="93" y="68.5" text-anchor="end" fill="#173b42">XLP 民生消費</text><rect x="171.21428571428572" y="59.7" width="92.98214285714283" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="68.5" text-anchor="end" fill="#176449">+1.27%</text><text x="93" y="91.5" text-anchor="end" fill="#173b42">XLE 能源</text><rect x="171.21428571428572" y="82.7" width="63.696428571428584" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="91.5" text-anchor="end" fill="#176449">+0.87%</text><text x="93" y="114.5" text-anchor="end" fill="#173b42">XLF 金融</text><rect x="171.21428571428572" y="105.7" width="47.58928571428572" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="114.5" text-anchor="end" fill="#176449">+0.65%</text><text x="93" y="137.5" text-anchor="end" fill="#173b42">XLRE 不動產</text><rect x="171.21428571428572" y="128.7" width="38.803571428571445" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="137.5" text-anchor="end" fill="#176449">+0.53%</text><text x="93" y="160.5" text-anchor="end" fill="#173b42">XLI 工業</text><rect x="171.21428571428572" y="151.7" width="37.33928571428572" height="9.6" rx="1.5" fill="#176449"/><text x="348" y="160.5" text-anchor="end" fill="#176449">+0.51%</text><text x="93" y="183.5" text-anchor="end" fill="#173b42">XLY 非必需消費</text><rect x="168.28571428571428" y="174.7" width="2.928571428571445" height="9.6" rx="1.5" fill="#a43b32"/><text x="348" y="183.5" text-anchor="end" fill="#a43b32">−0.04%</text><text x="93" y="206.5" text-anchor="end" fill="#173b42">XLB 原物料</text><rect x="151.44642857142858" y="197.7" width="19.76785714285714" height="9.6" rx="1.5" fill="#a43b32"/><text x="348" y="206.5" text-anchor="end" fill="#a43b32">−0.27%</text><text x="93" y="229.5" text-anchor="end" fill="#173b42">XLC 通訊服務</text><rect x="149.98214285714286" y="220.7" width="21.23214285714286" height="9.6" rx="1.5" fill="#a43b32"/><text x="348" y="229.5" text-anchor="end" fill="#a43b32">−0.29%</text><text x="93" y="252.5" text-anchor="end" fill="#173b42">XLK 資訊科技</text><rect x="106.05357142857143" y="243.7" width="65.16071428571429" height="9.6" rx="1.5" fill="#a43b32"/><text x="348" y="252.5" text-anchor="end" fill="#a43b32">−0.89%</text></g></svg></div>
+<figcaption class="chart-caption">十一個產業 ETF 的 12/2 收盤漲跌。同期 XLK 跌 0.89%，與醫療、公用事業的方向相反。</figcaption></figure>
+<p><b>選股範圍。</b> 檢視 P1 當日 168 檔原始排名，前三名按模型進場至停損的距離約為 17.19% 至 23.81%。風險設定 4/10 下，另在上述五個產業抽查 35 檔流動性較高的個股。要求 C1、CE 多頭、收盤同時高於 20 與 50 日均線、14 日平均真實波幅不超過股價 3%、20 日平均日成交額至少 5 億美元。11 檔通過；再按可辨識的支撐、到壓力至少 2R 的空間以及產業分散度，各選一檔。完整樣本與結果列於 <a href="data/2026-12-03.json" class="data-link">本篇研究數據（JSON）</a>。</p>
+<div class="tw" tabindex="0"><table class="shipped"><thead><tr><th scope="col">候選</th><th scope="col" class="num">單日</th><th scope="col" class="num">近 5 日</th><th scope="col" class="num">日量／前 20 日均量</th><th scope="col" class="num">ATR14／收盤</th><th scope="col" class="num">20 日均成交額</th></tr>
+</thead><tbody><tr><th scope="row">AMGN</th><td class="num">+3.38%</td><td class="num">+1.79%</td><td class="num">1.22×</td><td class="num">2.64%</td><td class="num">13.79 億美元</td></tr>
+<tr><th scope="row">NEE</th><td class="num">+2.03%</td><td class="num">+3.42%</td><td class="num">1.11×</td><td class="num">1.71%</td><td class="num">10.56 億美元</td></tr>
+<tr><th scope="row">RTX</th><td class="num">+1.77%</td><td class="num">+4.32%</td><td class="num">0.81×</td><td class="num">2.17%</td><td class="num">8.91 億美元</td></tr>
+<tr><th scope="row">PG</th><td class="num">+1.34%</td><td class="num">+1.07%</td><td class="num">0.82×</td><td class="num">1.58%</td><td class="num">16.36 億美元</td></tr>
+<tr><th scope="row">EOG</th><td class="num">+0.50%</td><td class="num">+4.66%</td><td class="num">0.71×</td><td class="num">2.51%</td><td class="num">6.12 億美元</td></tr>
+</tbody></table>
+</div>
+<p class="small-note">P1 追蹤帳號在 72 小時內共有 1,879 篇貼文；最多人提及的 NVDA 出現 105 次、來自 34 個帳號。這衡量關注度。當日醫療、公用事業與科技的價格表現，才是本篇選擇產業的依據。</p>
+</section>
+<section id="options"><h2>不同到期別的 Gamma 指向不同</h2><hr class="rule"><p>P1 彙總快照顯示，SPY 淨 GEX 約 +10.72 億美元，QQQ 約 −3.18 億。拆開有效到期日後，12/4 兩檔都為正，12/18 兩檔都為負。短天期對沖可能減緩波動，月合約則可能放大走勢；跨到期摘要掩蓋了這個差異。</p>
+<div class="tw" tabindex="0"><table class="shipped"><thead><tr><th scope="col">標的／到期</th><th scope="col" class="num">淨 GEX（百萬美元）</th><th scope="col" class="num">Gamma flip</th><th scope="col" class="num">Put／Call 未平倉比</th></tr>
+</thead><tbody><tr><th scope="row">SPY · 12/04</th><td class="num">+1,470.85</td><td class="num">731.80</td><td class="num">0.90</td></tr>
+<tr><th scope="row">QQQ · 12/04</th><td class="num">+130.61</td><td class="num">662.99</td><td class="num">1.96</td></tr>
+<tr><th scope="row">SPY · 12/18</th><td class="num">−1,084.02</td><td class="num">744.30</td><td class="num">1.21</td></tr>
+<tr><th scope="row">QQQ · 12/18</th><td class="num">−457.59</td><td class="num">669.16</td><td class="num">1.09</td></tr>
+</tbody></table>
+</div>
+<figure class="chart-panel"><div id="gammaChart" class="plot"><svg class="desktop-plot" viewBox="0 0 800 208" role="img" aria-label="SPY、QQQ 的 12/4 與 12/18 淨 GEX" xmlns="http://www.w3.org/2000/svg"><title>SPY、QQQ 的 12/4 與 12/18 淨 GEX</title><g font-family="system-ui,sans-serif" font-size="13" fill="#536b6d"><line x1="94.16666666666667" y1="22" x2="94.16666666666667" y2="179" stroke="#dce5de"/><text x="94.16666666666667" y="201" text-anchor="middle">-1,500</text><line x1="190" y1="22" x2="190" y2="179" stroke="#dce5de"/><text x="190" y="201" text-anchor="middle">-1,000</text><line x1="285.83333333333337" y1="22" x2="285.83333333333337" y2="179" stroke="#dce5de"/><text x="285.83333333333337" y="201" text-anchor="middle">-500</text><line x1="381.6666666666667" y1="22" x2="381.6666666666667" y2="179" stroke="#81958b"/><text x="381.6666666666667" y="201" text-anchor="middle">0</text><line x1="477.5" y1="22" x2="477.5" y2="179" stroke="#dce5de"/><text x="477.5" y="201" text-anchor="middle">500</text><line x1="573.3333333333333" y1="22" x2="573.3333333333333" y2="179" stroke="#dce5de"/><text x="573.3333333333333" y="201" text-anchor="middle">1,000</text><line x1="669.1666666666666" y1="22" x2="669.1666666666666" y2="179" stroke="#dce5de"/><text x="669.1666666666666" y="201" text-anchor="middle">1,500</text><text x="75" y="12" fill="#536b6d">百萬美元</text><text x="69" y="50" text-anchor="end" fill="#173b42">SPY 12/4</text><rect x="381.6666666666667" y="39.5" width="281.9129166666666" height="13" rx="2" fill="#176449"/><text x="376.6666666666667" y="50" text-anchor="end" fill="#176449">+1,470.9</text><text x="69" y="88" text-anchor="end" fill="#173b42">SPY 12/18</text><rect x="173.89616666666666" y="77.5" width="207.77050000000003" height="13" rx="2" fill="#a43b32"/><text x="386.6666666666667" y="88" text-anchor="start" fill="#a43b32">−1,084</text><text x="69" y="126" text-anchor="end" fill="#173b42">QQQ 12/4</text><rect x="381.6666666666667" y="115.5" width="25.033583333333354" height="13" rx="2" fill="#176449"/><text x="376.6666666666667" y="126" text-anchor="end" fill="#176449">+130.6</text><text x="69" y="164" text-anchor="end" fill="#173b42">QQQ 12/18</text><rect x="293.96191666666664" y="153.5" width="87.70475000000005" height="13" rx="2" fill="#a43b32"/><text x="386.6666666666667" y="164" text-anchor="start" fill="#a43b32">−457.6</text></g></svg><svg class="mobile-plot" viewBox="0 0 350 196" role="img" aria-label="SPY、QQQ 的 12/4 與 12/18 淨 GEX" xmlns="http://www.w3.org/2000/svg"><title>SPY、QQQ 的 12/4 與 12/18 淨 GEX</title><g font-family="system-ui,sans-serif" font-size="11" fill="#536b6d"><line x1="109" y1="22" x2="109" y2="167" stroke="#dce5de"/><text x="109" y="189" text-anchor="middle">-1,000</text><line x1="184" y1="22" x2="184" y2="167" stroke="#81958b"/><text x="184" y="189" text-anchor="middle">0</text><line x1="259" y1="22" x2="259" y2="167" stroke="#dce5de"/><text x="259" y="189" text-anchor="middle">1,000</text><text x="64" y="12" fill="#536b6d">百萬美元</text><text x="58" y="48.5" text-anchor="end" fill="#173b42">SPY 12/4</text><rect x="184" y="38" width="110.31375000000003" height="13" rx="2" fill="#176449"/><text x="179" y="48.5" text-anchor="end" fill="#176449">+1,470.9</text><text x="58" y="83.5" text-anchor="end" fill="#173b42">SPY 12/18</text><rect x="102.6985" y="73" width="81.3015" height="13" rx="2" fill="#a43b32"/><text x="189" y="83.5" text-anchor="start" fill="#a43b32">−1,084</text><text x="58" y="118.5" text-anchor="end" fill="#173b42">QQQ 12/4</text><rect x="184" y="108" width="9.795749999999998" height="13" rx="2" fill="#176449"/><text x="179" y="118.5" text-anchor="end" fill="#176449">+130.6</text><text x="58" y="153.5" text-anchor="end" fill="#173b42">QQQ 12/18</text><rect x="149.68075" y="143" width="34.31925000000001" height="13" rx="2" fill="#a43b32"/><text x="189" y="153.5" text-anchor="start" fill="#a43b32">−457.6</text></g></svg></div>
+<figcaption class="chart-caption">同一標的在兩個到期日的淨 GEX。單位為標的價格變動 1% 時的估計美元 delta，以百萬美元表示。</figcaption></figure>
+<p class="small-note">Gamma flip 是模型估計淨 Gamma 變號時的標的價格。P1 依未平倉量與「Call 正、Put 負」的部位假設估算；Put／Call 也是未平倉口數比。本次未取得逐筆主動買賣方向。期權鏈採用的 SPY 現價為 738.82，交易門檻統一用日 K 收盤 738.86。</p>
+<p><b>今晚執行工具為現股。</b> V3 啟用牛市買權價差（Bull Call Spread）、單買 Call 與 LEAPS。短線到期結構分歧，且隔日有非農數據，盤前沒有足以計算可成交淨權利金與滑價的即時雙邊報價，本次給予選擇權的風險預算為 0。</p>
+</section>
+<section id="bounce"><h2>布林反彈篩選｜可口可樂差在哪一關？</h2><hr class="rule"><p>KO 在 12/1 收 93.98，略低於當天下軌 94.04；12/2 收 94.58，回到下軌 94.00 之上。RSI(14) 從 43.71 升至 46.27，未曾在這次訊號日跌破 35；MACD(12,26,9) 柱值從 −0.56 降至 −0.62，負柱擴大。這次收回下軌不足以成立 V3 的反彈交易。</p>
+<p>12/1 恰逢每股 0.53 美元除息。以上 BB(20,2) 採未作股息還原的收盤價，機械性的除息落差也會影響觸軌。若之後出現新的下軌測試，需重新檢查 RSI 從 35 以下回升、MACD 負柱收斂、量能及 VWAP 確認。</p>
+<p class="sources"><a href="https://finance.yahoo.com/quote/KO/history/?p=KO">KO 除息與日線</a></p>
+</section>
+<section id="risk"><h2>事件、部位與退出</h2><hr class="rule"><div class="tw" tabindex="0"><table class="shipped"><thead><tr><th scope="col">台灣時間</th><th scope="col">事件或決策</th><th scope="col">今晚的動作</th></tr>
+</thead><tbody><tr><th scope="row">12/3 21:30</th><td>美國初領失業救濟金</td><td>觀察美債、美元與股指期貨反應。</td></tr>
+<tr><th scope="row">12/3 22:30</th><td>美股開盤</td><td>建立當日 VWAP 與開盤區間，先觀察。</td></tr>
+<tr><th scope="row">12/3 23:00</th><td>ISM 服務業、工廠訂單</td><td>重新開始計算事件後的兩根 15 分 K。</td></tr>
+<tr><th scope="row">12/3 23:30 起</th><td>首次可能升至黃燈</td><td>市場、個股、量能與風報比同時達標，才考慮一筆。</td></tr>
+<tr><th scope="row">12/4 04:45</th><td>美東 12/3 15:45</td><td>退出當日試單、撤銷未成交委託。</td></tr>
+<tr><th scope="row">12/4 21:30</th><td>美國 11 月就業報告（非農）</td><td>數據發布後重新評估下一個交易日。</td></tr>
+<tr><th scope="row">美東 12/8–9</th><td>FOMC 會議</td><td>跨會期策略另計事件風險。</td></tr>
+</tbody></table>
+</div>
+<p><b>風險預算。</b> V3 原設定全體未平倉計畫風險上限為淨值 1.5%，同產業合計 0.75%，基本風報比下限 1.5R。考量兩天內連續發布經濟數據，本報告採更緊的當日條件，只做一筆、最多淨值 0.20%、進場前至少 2R。若現有風險預算不足，按剩餘額度縮小部位。</p>
+<p><b>怎麼算股數。</b> 用可用風險金額除以「實際進場價 − 停損價 ＋ 每股成本與滑價預留」，向下取整，同時以可用現金為上限。例如每 1 萬美元淨值可用 20 美元風險；NEE 以 86.30 進場、85.65 停損，每股風險 0.65，若每股另留 0.03 美元成本，最多 29 股。此例的淨值純供試算。</p>
+<p><b>觸價後如何退出。</b> 成交前先碰失效價，當日撤銷該檔計畫。成交後碰停損即退出，先到參考壓力就結束該筆短線。兩者均未到則於台灣 12/4 04:45 平倉，降低隔夜非農跳空風險。實際損失仍可能受跳空與流動性影響而超過預算。</p>
+<p class="small-note">P1 財報日曆在 12/3–12/11 對這五家公司均回傳 0 筆排程。臨時公司公告仍可能影響價格。</p>
+<p class="sources"><a href="https://www.newyorkfed.org/research/calendars/i-dec26.html">紐約聯準銀行｜12 月經濟日曆</a> · <a href="https://www.bls.gov/schedule/2026/12_sched_list.htm">美國勞工統計局｜12 月發布日程</a> · <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">聯準會｜FOMC 會期</a></p>
+</section>
+<footer><p><b>資料與方法</b>　P1Research 美股日線、15 分 K、趨勢週期、選擇權到期鏈、追蹤帳號樣本與財報日曆。日報掃描執行於台灣 16:50，12/4 及 12/18 到期鏈在 16:57–17:02 核對。價格與歷史指標採同一交易日，盤中量比以當日同時段判斷。</p>
+<p><a href="data/2026-12-03.json" class="data-link">本篇研究數據（JSON）</a> · <a href="/" class="back-link">返回文章列表</a></p>
+</footer>
+</div>
+
+</body>
+</html>
