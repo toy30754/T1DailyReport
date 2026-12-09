@@ -1,0 +1,56 @@
+{
+  "version": "P1Research V3.0",
+  "updatedAt": "2026-12-09",
+  "riskPreference": 4,
+  "riskScale": 10,
+  "longOnly": true,
+  "forceTrades": false,
+  "independentOfPastTrades": true,
+  "primaryWatchlist": [
+    "SOXX",
+    "NVDA",
+    "LITE",
+    "TSM",
+    "DRAM",
+    "TSLA",
+    "QQQ"
+  ],
+  "tickerMapping": {
+    "TSMC": "NYSE:TSM",
+    "Tesla": "NASDAQ:TSLA",
+    "DRAM": "CBOE:DRAM (provisional interpretation)"
+  },
+  "comparisonUniverse": [
+    "AAPL",
+    "MSFT",
+    "GOOGL",
+    "AMZN",
+    "META",
+    "AVGO",
+    "MU",
+    "COHR"
+  ],
+  "themes": [
+    "Magnificent Seven",
+    "technology",
+    "semiconductors",
+    "optical communications",
+    "memory"
+  ],
+  "strategies": [
+    "Trend Following",
+    "Pullback",
+    "Bollinger Bounce",
+    "Breakout",
+    "Bull Call Spread",
+    "Buy Call / LEAPS"
+  ],
+  "marketGateRequired": true,
+  "maxActionableIdeas": 5,
+  "horizon": null,
+  "horizonNote": "3-12 months is a report-specific assumption, not a confirmed standing preference",
+  "runMode": "on user request only",
+  "automaticTrading": false,
+  "automaticMonitoring": false,
+  "reportPublishing": "GitHub T1DailyReport; preserve earlier reports"
+}
