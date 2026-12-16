@@ -1,0 +1,439 @@
+{
+  "research": "P1Research V3.0",
+  "asOfTaipei": "2026-12-16T22:08:19+08:00",
+  "queriedAtUTC": "2026-12-16T14:08:19.688Z",
+  "closeDateET": "2026-12-15",
+  "currency": "USD",
+  "source": "P1Research / TradingView / Optionistics / Cboe",
+  "quotes": {
+    "QQQ": {
+      "price": 635.23,
+      "percentChange": 1.3886,
+      "premarketVolumeShares": 1128835
+    },
+    "SPY": {
+      "price": 692.62,
+      "percentChange": 0.5882,
+      "premarketVolumeShares": 782379
+    },
+    "SOXX": {
+      "price": 134.43,
+      "percentChange": 4.6963,
+      "premarketVolumeShares": 1098084
+    },
+    "SHOP": {
+      "price": 168.8,
+      "percentChange": 0.1662,
+      "premarketVolumeShares": 18486
+    },
+    "SPCX": {
+      "price": 150.59,
+      "percentChange": 0.8978,
+      "premarketVolumeShares": 1391877
+    },
+    "RMBS": {
+      "price": 85.497,
+      "percentChange": 4.5068,
+      "premarketVolumeShares": 2118
+    },
+    "RSP": {
+      "price": 207.73,
+      "percentChange": 0.1398,
+      "premarketVolumeShares": 9219
+    },
+    "IWM": {
+      "price": 257.57,
+      "percentChange": 0.3898,
+      "premarketVolumeShares": 324647
+    },
+    "NQH2027": {
+      "price": 26386,
+      "percentChange": 1.4212,
+      "premarketVolumeShares": null
+    },
+    "NQZ2026": {
+      "price": 26119.25,
+      "percentChange": 1.4399,
+      "premarketVolumeShares": null
+    },
+    "VIX": {
+      "price": 24.39,
+      "percentChange": -3.9764,
+      "premarketVolumeShares": null
+    },
+    "US10Y": {
+      "price": 4.879,
+      "percentChange": 0.8266,
+      "premarketVolumeShares": null
+    },
+    "NVDA": {
+      "price": 121.57,
+      "percentChange": 1.9711,
+      "premarketVolumeShares": 6475150
+    },
+    "AVGO": {
+      "price": 362.6,
+      "percentChange": 3.6148,
+      "premarketVolumeShares": 410349
+    },
+    "MU": {
+      "price": 781.09,
+      "percentChange": 5.0897,
+      "premarketVolumeShares": 1367636
+    }
+  },
+  "dailyAndOpenVolume": {
+    "QQQ": {
+      "last": 626.53,
+      "high": 639.23,
+      "low": 626.34,
+      "chg": -0.8341,
+      "five": -3.5707,
+      "twenty": -5.3223,
+      "rsi14": 39.2766,
+      "atr14": 17.3355,
+      "ema5": 635.69,
+      "ema20": 651.13,
+      "ema40": 667.32,
+      "BBupper": 677.8581,
+      "BBlower": 616.5489,
+      "prevVolTo20": 0.7717,
+      "priorVWAP": 632.551,
+      "avg30": 7018041.9,
+      "v30": [
+        8421651,
+        10527063
+      ],
+      "avg60": 11835273,
+      "v60": [
+        14202328,
+        17752910
+      ]
+    },
+    "SPY": {
+      "last": 688.57,
+      "high": 701.89,
+      "low": 688.45,
+      "chg": -1.2704,
+      "five": -4.9409,
+      "twenty": -6.9437,
+      "rsi14": 31.3168,
+      "atr14": 13.0826,
+      "ema5": 701.98,
+      "ema20": 721.11,
+      "ema40": 733.46,
+      "BBupper": 750.2786,
+      "BBlower": 689.4754,
+      "prevVolTo20": 1.2458,
+      "priorVWAP": 694.076,
+      "avg30": 5689933.1,
+      "v30": [
+        6827920,
+        8534900
+      ],
+      "avg60": 9680132.8,
+      "v60": [
+        11616160,
+        14520200
+      ]
+    },
+    "SOXX": {
+      "last": 128.4,
+      "high": 132.57,
+      "low": 128.34,
+      "chg": -0.7421,
+      "five": -1.9473,
+      "twenty": -9.078,
+      "rsi14": 41.6924,
+      "atr14": 7.9641,
+      "ema5": 130.83,
+      "ema20": 136.84,
+      "ema40": 145.15,
+      "BBupper": 147.7506,
+      "BBlower": 122.5484,
+      "prevVolTo20": 0.6617,
+      "priorVWAP": 130.389,
+      "avg30": 8077515.55,
+      "v30": [
+        9693019,
+        12116274
+      ],
+      "avg60": 12684863,
+      "v60": [
+        15221836,
+        19027295
+      ]
+    },
+    "SHOP": {
+      "last": 168.52,
+      "high": 172.05,
+      "low": 165.765,
+      "chg": 2.6122,
+      "five": 11.7136,
+      "twenty": 14.0112,
+      "rsi14": 64.992,
+      "atr14": 8.7999,
+      "ema5": 160.3,
+      "ema20": 149.95,
+      "ema40": 149.28,
+      "BBupper": 165.9503,
+      "BBlower": 121.4367,
+      "prevVolTo20": 1.2342,
+      "priorVWAP": 169.522,
+      "avg30": 1110102.3,
+      "v30": [
+        1332123,
+        1665154
+      ],
+      "avg60": 1832507.3,
+      "v60": [
+        2199009,
+        2748761
+      ]
+    },
+    "SPCX": {
+      "last": 149.25,
+      "high": 150.38,
+      "low": 145.8,
+      "chg": 1.5652,
+      "five": 10.4533,
+      "twenty": 8.6561,
+      "rsi14": 59.737,
+      "atr14": 7.4327,
+      "ema5": 144.3024,
+      "ema20": 139.2269,
+      "ema40": 140.2825,
+      "BBupper": 149.8107,
+      "BBlower": 124.1028,
+      "prevVolTo20": 1.0537,
+      "priorVWAP": 148.598,
+      "avg30": 16516337.15,
+      "v30": [
+        19819605,
+        24774506
+      ],
+      "avg60": 26191243.35,
+      "v60": [
+        31429493,
+        39286866
+      ]
+    },
+    "RMBS": {
+      "last": 81.81,
+      "high": 84.71,
+      "low": 80.49,
+      "chg": 2.0711,
+      "five": 4.1767,
+      "twenty": 4.9654,
+      "rsi14": 51.8071,
+      "atr14": 5.8033,
+      "ema5": 80.76,
+      "ema20": 79.52,
+      "ema40": 82.07,
+      "BBupper": 86.3614,
+      "BBlower": 68.0006,
+      "prevVolTo20": 0.816,
+      "priorVWAP": 82.7042,
+      "avg30": 145074.35,
+      "v30": [
+        174090,
+        217612
+      ],
+      "avg60": 235491,
+      "v60": [
+        282590,
+        353237
+      ]
+    },
+    "NQ": {
+      "last": 26016.25,
+      "high": 26579,
+      "low": 26001,
+      "chg": -0.931,
+      "five": -3.6319,
+      "twenty": -5.7006,
+      "rsi14": 38.5186,
+      "atr14": 834.3243,
+      "ema5": 26410.6201,
+      "ema20": 27096.7619,
+      "ema40": 28040.4935,
+      "BBupper": 28197.6153,
+      "BBlower": 25654.9347,
+      "priorVWAP": null
+    },
+    "RSP": {
+      "last": 207.44,
+      "high": 211.4,
+      "low": 207.37,
+      "chg": -1.3271,
+      "five": -4.7479,
+      "twenty": -5.2483,
+      "rsi14": 32.8137,
+      "atr14": 3.2138,
+      "ema5": 211.34,
+      "ema20": 215.13,
+      "ema40": 215.77,
+      "BBupper": 222.8506,
+      "BBlower": 207.3934,
+      "prevVolTo20": 1.0203,
+      "priorVWAP": 208.907
+    },
+    "IWM": {
+      "last": 256.57,
+      "high": 261.59,
+      "low": 256.4,
+      "chg": -1.6672,
+      "five": -5.1462,
+      "twenty": -5.9977,
+      "rsi14": 32.5312,
+      "atr14": 5.0989,
+      "ema5": 262.45,
+      "ema20": 269.08,
+      "ema40": 272.67,
+      "BBupper": 280.8504,
+      "BBlower": 256.4876,
+      "prevVolTo20": 0.9606,
+      "priorVWAP": 258.701
+    }
+  },
+  "notes": [
+    "NQ = NQH2027, same contract; VIX and NQ in points; US10Y in percent",
+    "Opening averages cover first 30 or 60 regular-session minutes, 20 sessions ending 2026-12-15. v30 and v60 are [1.2x, 1.5x], rounded up.",
+    "Scenarios only. maxBuy rounded down to cents; estimated round trip friction = entry * 0.001.",
+    "Option quotes are historical, not current orders. Option multiplier assumed 100."
+  ],
+  "equityExamples": [
+    {
+      "ticker": "SHOP",
+      "profile": 4,
+      "entry": 172.12,
+      "stop": 171.35,
+      "target": 174.36,
+      "extended": 176.26,
+      "maxBuy": 172.18,
+      "risk": 0.9421,
+      "rewardR": 2.195
+    },
+    {
+      "ticker": "SHOP",
+      "profile": 9,
+      "entry": 168.05,
+      "stop": 165.75,
+      "target": 172.05,
+      "extended": 174.36,
+      "maxBuy": 168.1,
+      "risk": 2.4681,
+      "rewardR": 1.553
+    },
+    {
+      "ticker": "SPCX",
+      "profile": 4,
+      "entry": 151.5,
+      "stop": 150.38,
+      "target": 154.25,
+      "extended": 155.44,
+      "maxBuy": 151.51,
+      "risk": 1.2715,
+      "rewardR": 2.044
+    },
+    {
+      "ticker": "SPCX",
+      "profile": 9,
+      "entry": 149.3,
+      "stop": 148.45,
+      "target": 151.36,
+      "extended": 154.25,
+      "maxBuy": 149.46,
+      "risk": 0.9993,
+      "rewardR": 1.912
+    },
+    {
+      "ticker": "RMBS",
+      "profile": 4,
+      "entry": 86.05,
+      "stop": 85.35,
+      "target": 87.82,
+      "extended": 89.5,
+      "maxBuy": 86.08,
+      "risk": 0.786,
+      "rewardR": 2.142
+    },
+    {
+      "ticker": "RMBS",
+      "profile": 9,
+      "entry": 84.8,
+      "stop": 84.25,
+      "target": 85.96,
+      "extended": 87.82,
+      "maxBuy": 84.84,
+      "risk": 0.6348,
+      "rewardR": 1.694
+    }
+  ],
+  "optionExpiry": "2027-01-15",
+  "optionHistory": {
+    "SHOP160C": {
+      "bid": 14.45,
+      "ask": 18.3,
+      "last": 16.77,
+      "volume": 113
+    },
+    "SPCX150C": {
+      "bid": 8.35,
+      "ask": 8.7,
+      "last": 8.45,
+      "volume": 6131
+    },
+    "SPCX160C": {
+      "bid": 4.3,
+      "ask": 4.5,
+      "last": 4.35,
+      "volume": 5021
+    },
+    "RMBS85C": {
+      "bid": null,
+      "ask": null,
+      "previousClose": 6.2,
+      "openInterest": 131
+    }
+  },
+  "p1ModelSHOP160C": {
+    "delta": 0.66818,
+    "gamma": 0.013114,
+    "theta": -0.182149,
+    "vega": 0.185658
+  },
+  "vxMonthlyPriorSettlement": {
+    "2026-12-16": 24.7431,
+    "2027-01-20": 23.7489,
+    "2027-02-17": 23.5444,
+    "2027-03-17": 23.4488
+  },
+  "links": {
+    "shop": "https://www.optionistics.com/quotes/option-prices?optsym=SHOP++270115C00160000",
+    "sp150": "https://www.optionistics.com/quotes/option-prices?optsym=SPCX++270115C00150000",
+    "sp160": "https://www.optionistics.com/quotes/option-prices?optsym=SPCX++270115C00160000",
+    "occ": "https://www.theocc.com/clearance-and-settlement/clearing/equity-options-product-specifications",
+    "call": "https://www.optionseducation.org/strategies/all-strategies/long-call",
+    "bull": "https://www.optionseducation.org/strategies/all-strategies/bull-call-spread-debit-call-spread",
+    "micron": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+    "retail": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/",
+    "chip": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+    "cboe": "https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/",
+    "calendar": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar",
+    "roll": "https://www.cmegroup.com/trading/equity-index/rolldates.html",
+    "space": "https://www.nasdaq.com/newsroom/spacex-ipo-rocket-company-launches-historic-ipo",
+    "launch": "https://www.investors.com/news/spacex-starship-flight-16-plans-tower-catch-elon-musk-starlink-spcx-stock/",
+    "rambus": "https://www.rambus.com/memory-interface-chips/",
+    "catalyst": "https://www.fool.com/investing/2026/12/15/why-shopify-stock-popped-on-tuesday/",
+    "QQQ": "https://www.tradingview.com/symbols/NASDAQ-QQQ/",
+    "SPY": "https://www.tradingview.com/symbols/AMEX-SPY/",
+    "SOXX": "https://www.tradingview.com/symbols/NASDAQ-SOXX/",
+    "SHOP": "https://www.tradingview.com/symbols/NASDAQ-SHOP/",
+    "SPCX": "https://www.tradingview.com/symbols/NASDAQ-SPCX/",
+    "RMBS": "https://www.tradingview.com/symbols/NASDAQ-RMBS/",
+    "NQH2027": "https://www.tradingview.com/symbols/CME_MINI-NQH2027/",
+    "VIX": "https://www.tradingview.com/symbols/CBOE-VIX/",
+    "US10Y": "https://www.tradingview.com/symbols/TVC-US10Y/"
+  }
+}
