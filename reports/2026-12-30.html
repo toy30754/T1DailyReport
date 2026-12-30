@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<title>12/30 美股盤前交易日報｜QQQ 接近 680，QMCO、ZBRA、BWET 等待確認</title>
+<meta name="description" content="P1Research 從 176 檔篩出三檔。以 T1MCP 盤前行情檢查晶片股反彈，對照 QQQ 今日到期與多到期日 Gamma、聯準會紀要時間、五檔財報與近五日模擬結果。">
+<link rel="canonical" href="https://uysa247.icu/reports/2026-12-30.html">
+<style>
+:root{--white:#fff;--olive:#76865c;--rust:#b54d39;--clay:#d97755;--gray-500:#68675f;--gray-300:#d5d1c9;--gray-100:#f1eee7;--border:1px solid var(--gray-300);--radius-panel:12px}
+*{box-sizing:border-box}html{background:#faf9f5;color:#181815}body{margin:0;padding:50px 28px 88px;font:15px/1.75 system-ui,-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif;overflow-wrap:anywhere}.page{max-width:860px;margin:0 auto}
+header{margin-bottom:28px}.date-range a{white-space:nowrap;display:inline-block;line-height:2.2}.date-range a:hover{color:#492516}.header-top{display:flex;align-items:center;justify-content:space-between}h1,h2,h3,h4,p,ul,hr{margin:0}h1,h2,h3,.stat-num{font-family:Georgia,"Times New Roman","Noto Serif TC",serif;font-weight:500;line-height:1.28}
+h1{font-size:38px}h2{font-size:25px;margin-bottom:11px}h3{font-size:22px}h4{font-size:16px;font-weight:650;color:#664c38}.date-range{color:var(--gray-500);font-size:14px;margin-top:13px}.rule{border:0;border-top:var(--border);margin-bottom:18px}
+section{margin:0 0 54px;scroll-margin-top:18px}a{color:#7f432c;text-underline-offset:3px}a:hover{color:#372a1f}footer{color:var(--gray-500);font-size:13px;border-top:var(--border);padding-top:20px}footer p{margin:12px 0}
+.summary-band{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.stat-card,.chart-panel{background:var(--white);border:var(--border);border-radius:var(--radius-panel);min-width:0}.stat-card{padding:17px 20px}.stat-card.warn{border-left:4px solid var(--clay)}.stat-label,.stat-delta,.chart-caption{font-size:13px;color:var(--gray-500)}.stat-label{text-transform:uppercase;letter-spacing:.055em;margin:4px 0}.stat-num{line-height:1.25;letter-spacing:-.015em;font-variant-numeric:tabular-nums}.chart-caption{margin:10px 0 0}
+.highlights{padding:0 0 0 20px}.highlights li{padding:0 0 11px 3px}.highlights li::marker{color:var(--clay)}.highlights strong{font-weight:650}.empty{color:var(--gray-500)}
+table.shipped{width:100%;font-size:13px;line-height:1.55;border-collapse:collapse}.shipped th,.shipped td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #eceae5}.shipped th{background:var(--gray-100);color:#5c5a53;font-size:12px;font-weight:600;border-bottom:var(--border)}.shipped tr:last-child td{border-bottom:0}.shipped tbody tr:hover{background:#f9f8f4}.tw:focus-visible{outline:2px solid #9f593b;outline-offset:2px}.risk{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:#4f4d46;font-size:12px}.risk-dot{display:inline-block;width:9px;height:9px;border-radius:50%}.risk-dot.low{background:var(--olive)}.risk-dot.high{background:var(--rust)}.risk-dot.med{background:var(--clay)}
+.plot{position:relative;touch-action:pan-y}.plot svg{font-variant-numeric:tabular-nums}.plot .cursor:hover{fill:#c1aa8f;fill-opacity:.17}.plot .tip{position:absolute;font-size:12px;line-height:1.5;pointer-events:none;max-width:min(96%,330px);background:#292924;color:white;border-radius:6px;padding:7px 10px;z-index:2}
+#picks h3{margin-top:38px}#picks h4{margin-top:22px}
+@media(max-width:900px){.summary-band{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.summary-band{gap:9px}.stat-card{padding:14px 10px}body .stat-card .stat-num{font-size:clamp(19px,5.9vw,27px)}body .kpis .stat-num{font-size:clamp(17px,4.7vw,25px)}.kpis .stat-label{letter-spacing:0;font-size:11px}.shipped td,.shipped th{padding:10px 12px}#pick_review .shipped tr>:first-child,#watchlist .shipped tr>:nth-child(2){position:sticky;left:0;background:#f6f4ed;z-index:1}.plot svg{max-width:100%}}
+@media print{html{background:white}body{padding:0}.page{max-width:none}body .tw{overflow:visible}body table.shipped th,body table.shipped td,body table.shipped td.wrap{white-space:normal;min-width:0;font-size:8px;padding:4px}.risk{font-size:9px}#pick_review .risk{white-space:normal}.chart-panel,.summary-band,tr{break-inside:avoid}h2,h3,h4{break-after:avoid}.summary-band{grid-template-columns:repeat(4,minmax(0,1fr))}.stat-card{padding:10px}.stat-card .stat-num{font-size:18px}@page{size:A4;margin:14mm}}
+
+h3[id],section[id]{scroll-margin-top:24px}#final_trades h3{font-size:22px;margin-top:36px}#final_trades>h3#tape,#final_trades>h3#expiry{padding-top:26px;border-top:1px solid #cbc5b6}#final_trades .lede:first-of-type{font-size:16px;line-height:1.8;color:#363632}.date-range a{font-weight:550}.stat-card:nth-child(2) .stat-num{font-size:clamp(20px,2vw,24px)}.stat-card{padding:17px 13px}.stat-card .stat-num{font-size:28px}.stat-card{display:flex;flex-direction:column}.stat-card .stat-num{min-height:36px;display:flex;align-items:center}.stat-card .stat-label{font-size:11px}.tw{overscroll-behavior-inline:contain}.tw table{min-width:100%}body .shipped th,body .shipped td{padding:12px 13px}body .shipped th{font-weight:650}.shipped .wrap{line-height:1.65}.lede>a{line-height:2}.chart-caption{line-height:1.65}.highlights li{line-height:1.85}
+@media(max-width:550px){body .stat-card:nth-child(2) .stat-num{font-size:clamp(15px,4.5vw,21px)}body .stat-card{padding:11px}body .stat-card .stat-num{min-height:29px}body .stat-card .stat-label{letter-spacing:0}.date-range a{padding:3px 0}body .shipped td,body .shipped th{padding:10px 11px}}
+.plot{height:340px;width:100%;min-width:0}.plot.tall{height:480px}.chart-panel{padding:20px 20px 16px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--white);border:var(--border);border-radius:var(--radius-panel)}.tw>table.shipped{border:0;border-radius:0}table.shipped th,table.shipped td{white-space:nowrap}table.shipped .num{text-align:right;font-variant-numeric:tabular-nums}section>*+*{margin-top:18px}section>h2+hr.rule{margin-top:0}section>hr.rule+*{margin-top:0}.lede{color:var(--gray-500);font-size:14px;margin:0}.empty{color:var(--gray-500);font-size:14px;margin:0}.stat-num{font-size:clamp(26px,3.4vw,34px);overflow-wrap:anywhere}.stat-delta{line-height:1.5}.highlights li:last-child{padding-bottom:0}table.shipped td.wrap{white-space:normal;min-width:260px}.risk-dot.none{background:var(--gray-500)}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-bottom:18px;border-bottom:1px solid var(--gray-300)}.kpis .up{color:var(--olive)}.kpis .down{color:var(--rust)}.seg-bar{display:flex;gap:6px;margin:18px 0 12px}.seg{height:10px;border-radius:5px;flex:1 1 0;min-width:6px}.seg.low{background:var(--olive)}.seg.med{background:var(--clay)}.seg.high{background:var(--rust)}.seg.none{background:var(--gray-500)}.seg-legend{display:flex;flex-wrap:wrap;gap:6px 16px}@media (max-width:720px){body{padding:32px 16px 72px}h1{font-size:30px}h2{font-size:20px}section{margin-bottom:40px}.chart-panel{padding:14px 12px 12px}.plot{height:280px}.plot.tall{height:380px}}
+:root{--ink:#173b3d;--pine:#146558;--sea:#087863;--olive:#267961;--rust:#b84734;--clay:#c78249;--gray-500:#546668;--gray-300:#d4dfd9;--gray-100:#eaf0ec;--radius-panel:10px}
+html{background:#f7f7f2;color:#203b3d;scroll-padding:16px;-webkit-text-size-adjust:100%}
+body{font:16px/1.8 system-ui,-apple-system,"Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:.004em;padding:0 30px 70px}
+.page{max-width:1000px}
+header{padding:25px 0 0;margin-bottom:21px}
+a{color:#106953}a:hover{color:#933d16}
+.mast{display:flex;align-items:center;gap:12px;color:var(--ink);padding-bottom:18px;border-bottom:1px solid #afc3bc;margin-bottom:28px;font:600 15px/1.25 system-ui;letter-spacing:.01em}
+.mast .tag{background:var(--ink);color:white;border-radius:8px;display:grid;place-items:center;font:600 17px/1 Georgia;letter-spacing:-.05em;width:36px;height:36px}
+.mast a{font-size:13px;font-weight:500;margin-left:auto;text-decoration:none}
+h1,h2,h3,h4{color:var(--ink);font-family:"Noto Serif CJK TC","Songti TC","PMingLiU",serif;font-weight:700;letter-spacing:-.026em}
+h1{font-size:clamp(31px,4.1vw,50px);line-height:1.38}h2{font-size:clamp(23px,2.8vw,30px);line-height:1.55}
+h3{font-size:23px;line-height:1.55;margin-top:32px}h4{color:var(--pine);font-size:18px}
+.header-top{display:block}.header-top:before{content:"MARKET BRIEF    /    2026 . 12 . 30";font:700 12px/1.4 system-ui;letter-spacing:.15em;color:#94613c;display:block;white-space:pre;margin-bottom:9px}
+.date-range{font-size:14px;margin-top:5px}.date-range:nth-last-child(3){color:var(--ink);font-weight:600}
+.jump{display:flex;overflow-x:auto;gap:22px;border-top:1px solid var(--gray-300);border-bottom:1px solid var(--gray-300);margin-top:19px;scrollbar-width:thin;padding:5px 0}
+.jump a{font-size:14px;text-decoration:none;flex:none}
+.summary-band{gap:12px}.stat-card{display:block;position:relative;padding:18px 15px 17px;border-radius:10px}.stat-card.warn{border-left:var(--border)}
+.stat-card .stat-num,.stat-card:nth-child(2) .stat-num{font-size:clamp(22px,3.1vw,30px);font-weight:600;color:var(--ink);letter-spacing:-.02em;font-family:Georgia,"Noto Serif CJK TC",serif;min-height:44px}
+.stat-card:first-child{background:#164b47;border:1px solid #164b47;color:#fff}
+.stat-card:first-child .stat-num{color:#fff;font-size:25px}
+.stat-card:first-child .stat-label,.stat-card:first-child .stat-delta{color:#e1eee9}
+.stat-card .stat-label{font-size:12px;font-weight:600;color:#41615b;margin-top:7px;letter-spacing:.03em}
+.stat-card .stat-delta{font-size:13px}
+section:first-of-type{margin-bottom:38px}
+section{margin-bottom:56px}section>h2{display:block;position:relative;border-top:2px solid #254d4a;padding-top:15px;margin-bottom:12px}
+section>h2:before{content:attr(data-i);font:600 13px/1.1 system-ui;color:#965127;letter-spacing:.08em;margin-right:12px;vertical-align:middle}
+section .rule{border-top-color:#cedbd4}section>.lede,section .chart-caption,section>.empty{line-height:1.78}
+section>.lede{font-size:15px;margin-top:14px}#final_trades .lede:first-of-type{color:var(--ink);font-size:17px}
+#final_trades .highlights:first-of-type{border-left:3px solid var(--clay);background:#f2ede1;list-style:none;padding:15px 20px}
+section>p,section>ul{max-width:58em}.highlights{padding:0 5px 0 20px}.highlights li::marker{color:#996342}
+.highlights li strong,section>p strong{color:#114e46}
+table.shipped{font-size:14px;font-variant-numeric:tabular-nums;line-height:1.65}.shipped th{font-size:13px;color:#3d5751}body .shipped td,body .shipped th{padding:11px 14px}.tw{scrollbar-width:thin}.tw .shipped td.wrap{min-width:204px}.shipped td{border-color:#e2e9e3}.shipped td strong{color:#183f3d}
+.tw .shipped th:first-child,.tw .shipped td:first-child{position:sticky;left:0;z-index:1;background:#f4f7f3}
+.tw .shipped th:first-child{background:#eaf0ec}
+.tw .shipped .positive{color:#08614d;font-weight:650}.tw .shipped .negative{color:#ac4431;font-weight:650}
+#pick_review .tw .shipped tr>:first-child,#watchlist .tw .shipped tr>:first-child{position:static}
+#pick_review .shipped tr>:nth-child(2),#watchlist .shipped tr>:nth-child(2){position:sticky;left:0;background:#f4f7f3;z-index:1}
+#pick_review .shipped tr>td.wrap{min-width:256px}
+#picks h3{border-bottom:var(--border);padding:8px 0 12px;margin-top:52px;color:#11594f}
+.chart-caption{border-top:1px solid #e1e8e3;margin-top:12px;padding-top:11px;font-size:14px}
+.chart-panel{box-shadow:0 2px 5px #1e433f04;break-inside:avoid}#rankChart{height:256px}#breadthChart{height:310px}
+.plot svg{display:block;overflow:visible}.plot{font-family:system-ui,"Noto Sans TC",sans-serif}
+#termChart,#weekChart{height:310px}.expiryBox{position:relative;text-align:center}.expiryKeys,.toolbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.expiryKeys button,.toolbar button,.toolbar input{font:500 13px/1.32 system-ui;color:#143d38;padding:8px 11px;border-radius:6px;border:1px solid #acbfb6;background:white;cursor:pointer}
+.expiryKeys button{position:relative;padding:7px 10px 7px 22px}
+.expiryKeys button:before{content:'';position:absolute;top:11px;left:8px;width:8px;height:8px;border-radius:50%;background:var(--series)}
+.expiryKeys button[aria-pressed="true"],.toolbar button:hover,.expiryKeys button:hover{background:#e4eee9}
+.expiryKeys button[aria-pressed="false"]{opacity:.68}
+.expiryKeys button:focus-visible,.toolbar button:focus-visible,.toolbar input:focus-visible{outline:2px solid var(--sea)}
+.expirySvg{height:345px}.expirySvg svg{overflow:hidden}.toolbar input{min-width:180px;flex:1;max-width:320px;cursor:text;padding:9px 12px}.toolbar{font-size:13px;color:#4a6157}.toolbar span{margin-right:auto;padding-left:5px}.toolbar button:disabled{opacity:.45;cursor:default}
+.toolbar+.tw{margin-top:8px}button{touch-action:manipulation}.plot .tip{z-index:3;text-align:left}
+.seg-bar{margin-top:20px}.kpis .stat-num{font-weight:600}
+.back{text-decoration:none;display:inline-block;border:var(--border);padding:3px 8px;border-radius:5px;margin-top:10px}
+@media(max-width:920px){.summary-band{grid-template-columns:repeat(2,minmax(0,1fr))}.stat-card .stat-num{min-height:35px}}
+@media(max-width:640px){
+body{padding:0 15px 50px;font-size:15px}.mast{padding-bottom:13px;margin-bottom:19px;gap:8px;font-size:14px}.mast .tag{width:32px;height:32px}.mast a{font-size:12px}header{padding-top:16px}
+.date-range,.jump a{font-size:13px}.jump{gap:17px;padding:1px 0}.summary-band{gap:8px}
+body .summary-band .stat-card{padding:12px 10px}.summary-band .stat-card .stat-label{font-size:11px}.summary-band .stat-card .stat-delta{font-size:12px;line-height:1.6}
+body .summary-band .stat-card .stat-num,body .summary-band .stat-card:first-child .stat-num{font-size:clamp(16px,5.1vw,24px);min-height:27px}
+body .summary-band .stat-card:nth-child(2) .stat-num{font-size:clamp(14px,4.5vw,21px)}
+section:first-of-type{margin-bottom:25px}section{margin-bottom:36px}#final_trades .lede:first-of-type{font-size:15px}#final_trades .highlights:first-of-type{padding:12px 14px}
+section>h2:before{margin-right:7px;font-size:11px}h2{font-size:21px}h3{font-size:19px}h4{font-size:16px}section>.lede{font-size:14px}
+.chart-caption{font-size:13px}.plot .tip{font-size:11px}.chart-panel{padding:12px 9px}.expirySvg{height:305px}
+table.shipped{font-size:13px}body .shipped td,body .shipped th{padding:10px}.tw .shipped td.wrap{min-width:184px}
+#pick_check .tw .shipped tr>:nth-child(2){white-space:normal}#pick_check .tw .risk{max-width:60px;white-space:normal}#pick_check .tw .risk-dot{flex-shrink:0}
+.toolbar input{min-width:100%;max-width:none}
+#final_trades .tw{background:transparent;overflow:visible;border:0}
+#planTable,#planTable tbody,#planTable tr{display:block}#planTable thead{display:none}#planTable tr{background:white;border:var(--border);border-radius:10px;margin-top:8px;padding:7px 12px}#planTable td{display:flex;align-items:center;justify-content:space-between;text-align:right;white-space:normal;gap:6px;padding:6px 0;font-size:14px}#planTable td:before{content:attr(data-label);color:var(--gray-500);font-size:12px;white-space:nowrap}#planTable td:first-child{position:static;background:white;font-size:17px}#planTable td:last-child{border:0}#planTable tr:not(:last-child) td:last-child{border:0}#planTable tr:last-child td:not(:last-child){border-bottom:var(--border)}
+}
+@media print{body{padding:0}.toolbar,.mast a,.jump,.back{display:none}#reviewTable tr[hidden],#watchlistTable tr[hidden]{display:table-row!important}.tw .shipped tr>*{position:static!important;word-break:break-word;min-width:0!important;white-space:normal!important}.tw table.shipped tr>*{font-size:8px!important;padding:3px!important}.stat-card:first-child{print-color-adjust:exact}#picks h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<div class="page"><header><div class="mast"><span class="tag">T1</span>T1 Daily Report<a href="/">← 返回文章列表</a></div><div class="header-top"><h1>美股盤前交易日報</h1></div>
+<div class="date-range">2026 年 12 月 30 日　週三　·　美股開盤前　·　美元計價</div>
+<div class="date-range">日線與選擇權估值截至 12/29 收盤。模型於 2026-12-30 13:48 UTC 產出，X 樣本截至 13:47 UTC。盤前快照最晚至台北 22:03:22（美東 09:03:22）。</div>
+<div class="date-range jump"><a href="#final_trades">交易計畫</a><a href="#pick_check">基本面</a><a href="#pick_review">五日回顧</a><a href="#tape">盤前行情</a><a href="#watchlist">候選名單</a><a href="#picks">五檔圖解</a><a href="#rotation">產業輪動</a><a href="#gex">指數 GEX</a><a href="#earnings">事件表</a></div></header>
+<section><div class="summary-band"><div class="stat-card warn"><div class="stat-num">選擇性做多</div><div class="stat-label">市場判斷</div><div class="stat-delta flat">SPY、QQQ 轉多，IWM、SOXX 待確認</div></div><div class="stat-card warn"><div class="stat-num">+$8,627.1M</div><div class="stat-label">SPY + QQQ 淨 GEX</div><div class="stat-delta flat">整體偏正，避險可能抑制波動</div></div><div class="stat-card"><div class="stat-num">QMCO</div><div class="stat-label">第 1 名 · STRIKE</div><div class="stat-delta flat">從初升轉入上升，X 提及 5 次</div></div><div class="stat-card"><div class="stat-num">3</div><div class="stat-label">條件式交易</div><div class="stat-delta flat">共 176 檔候選，允許空手</div></div></div></section>
+<section id="final_trades"><h2 data-i="01">今日交易計畫｜先看 QQQ 的 680，再看個股成交</h2><hr class="rule">
+<p class="lede">QQQ 盤前 678.14（+0.51%），今日到期選擇權在 680 的正 Gamma 曝險最大，價格接近時可能因避險買賣而來回震盪。SOXX 141.49（+1.09%），上個交易日高點為 142.29。大盤已有轉強跡象，半導體能否收復昨天的跌幅，還要看開盤後的買盤。</p>
+<ul class="highlights"><li><strong>開盤前的判斷</strong>　三檔都還在等待盤中量價確認（盤中以 report_trading_plan_intraday 的進場檢查為準）。盤前超過門檻只代表價格位置，正常盤尚無完整 5 分鐘 K 棒。</li><li><strong>今晚的時間點</strong>　台北 12/30 22:30 開盤，22:45 走完首 15 分鐘。12/31 03:00 公布<a href="https://www.federalreserve.gov/newsevents/2026-december.htm">聯準會 12 月會議紀要</a>，美股於 05:00 收盤。</li></ul>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、盤前價（漲跌）"><table class="shipped" id="planTable"><thead><tr><th>標的</th><th class="num">盤前價（漲跌）</th><th>進場條件</th><th class="num">停損</th><th class="num">門檻至停損／股</th><th>模型狀態</th></tr></thead><tbody><tr><td data-label="標的"><strong>QMCO</strong></td><td class="num" data-label="盤前價（漲跌）">22.54（+1.99%）</td><td data-label="進場條件">&gt; 22.10 且盤中量價確認</td><td class="num" data-label="停損">19.69</td><td class="num" data-label="門檻至停損／股">2.41 / 10.90%</td><td data-label="模型狀態"><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td></tr>
+<tr><td data-label="標的"><strong>ZBRA</strong></td><td class="num" data-label="盤前價（漲跌）">無有效盤前價</td><td data-label="進場條件">&gt; 332.21 且盤中量價確認</td><td class="num" data-label="停損">318.36</td><td class="num" data-label="門檻至停損／股">13.85 / 4.17%</td><td data-label="模型狀態"><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td></tr>
+<tr><td data-label="標的"><strong>BWET</strong></td><td class="num" data-label="盤前價（漲跌）">780.10（+1.30%）</td><td data-label="進場條件">&gt; 770.10 且盤中量價確認</td><td class="num" data-label="停損">735.63</td><td class="num" data-label="門檻至停損／股">34.47 / 4.48%</td><td data-label="模型狀態"><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td></tr></tbody></table></div>
+<ul class="highlights"><li><strong>執行</strong>　沿用風險偏好 4/10，只考慮做多。模型把開盤後首 15 分鐘的總曝險上限設為 15%，確認後參考範圍為 30–40%，單一標的風險為帳戶淨值的 0.2–0.3%。沒有量價確認就不交易，空手也可以。</li><li><strong>取消條件</strong>　SPY 跌破 726.08、QQQ 跌破 661.09 或 IWM 跌破 262.86，任一成立就撤銷新單計畫。模型的降風險區間為總曝險 15–25%，已低於區間時無需加倉。</li><li><strong>交易日與風險</strong>　計畫限美東 2026-12-30。若以盤前報價試算，QMCO 距停損每股 2.85 美元、BWET 44.47 美元。實際風險取決於成交價與滑價，<a href="https://www.finra.org/investors/insights/stop-orders-factors-consider-during-volatile-markets">停損單可能以更差的價格成交</a>。</li></ul>
+<p class="lede">ZBRA 尚未取得有效盤前成交，332.21 是昨收與模型門檻。 BWET 的快照比較基準為 765.23，前一交易日紀錄及 P1Research 均為 770.10。此處以 770.10 計算。該檔快照時間為美東 08:38:53，可核實的最近一根盤前分鐘 K 棒停在美東 07:16，須留意報價時差。</p>
+</section>
+<section id="pick_check"><h2 data-i="02">模型推薦合理性檢視</h2><hr class="rule">
+<p class="lede">模型根據技術訊號及社群熱度排名。以下用最新一季財報、估值可比性與公司公告交叉檢查，保留原始排名和三檔交易名單。</p>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、綜合判斷"><table class="shipped"><thead><tr><th>標的</th><th>綜合判斷</th><th>主要考量</th></tr></thead><tbody><tr><td><strong>QMCO</strong></td><td><span class="risk"><span class="risk-dot high"></span>高風險</span></td><td class="wrap"><a href="https://investors.quantum.com/news-events/press-releases/detail/274/quantum-reports-fiscal-second-quarter-2027-financial-results">2027 財年第二季</a>營收年增 42.9%，淨損 4,485 萬美元，內含約 5,160 萬美元的認股權證相關費用。</td></tr>
+<tr><td><strong>UUUU</strong></td><td><span class="risk"><span class="risk-dot high"></span>高風險</span></td><td class="wrap"><a href="https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/R2.htm">2026 年第三季</a>營收年增 64.8%，歸屬母公司淨損 5,221 萬美元，超過當季營收 2,918 萬美元。</td></tr>
+<tr><td><strong>ONDS</strong></td><td><span class="risk"><span class="risk-dot high"></span>高風險</span></td><td class="wrap"><a href="https://ir.ondas.com/all-sec-filings/content/0001193125-26-457088/onds-ex99_1.htm">2026 年第三季</a>營收年增 1,558.6%，公司另列的擬制有機成長為 64%，歸屬股東淨損 6,257 萬美元。</td></tr>
+<tr><td><strong>ZBRA</strong></td><td><span class="risk"><span class="risk-dot low"></span>具基本面支撐</span></td><td class="wrap"><a href="https://www.sec.gov/Archives/edgar/data/877212/000162828026069148/zbraex99120261003.htm">2026 年第三季</a>營收年增 22.3%，有機成長 11.3%，淨利從 1.01 億升至 1.64 億美元。</td></tr>
+<tr><td><strong>BWET</strong></td><td><span class="risk"><span class="risk-dot none"></span>觀察</span></td><td class="wrap"><a href="https://amplifyetfs.com/BWET/">油輪運費期貨 ETF</a> 沒有可比的公司季報，10 日平均真實波幅為 44.68 美元，已超過門檻至停損的 34.47 美元。</td></tr></tbody></table></div>
+<p><strong>ZBRA 的獲利支撐最完整。</strong> 營收年增 22.3% 且淨利達 1.64 億美元，<a href="https://www.zebra.com/gb/en/about-zebra/newsroom/press-releases/2026/maersk-australia-boosts-daily-order-throughput-by-25-with-zebra-technologies.html">澳洲 Maersk 倉儲自動化案例</a>也顯示客戶每日訂單處理量提高 25%，但毛利率從 48.0% 降到 45.7%。排名與獲利落差最大的是 QMCO，昨日已漲 9.19%，即使調整後淨利轉正，按一般會計準則仍虧損，難用本益比判斷是否便宜。技術排名第一不等於風險最低。</p></section>
+<section id="pick_review"><h2 data-i="03">前 5 個交易日推薦回顧與本日操作</h2><hr class="rule">
+<p class="lede">依 12/22、23、24、28、29 的模型存檔，逐筆用日 K 模擬到 12/29 收盤。日高超過門檻才計入，跳空取較高的開盤價。這項回顧無法驗證當時的盤中量價，也不代表實際持倉或成交。</p>
+<div class="chart-panel"><div class="kpis"><div><div class="stat-label">推薦筆數</div><div class="stat-num">15</div></div><div><div class="stat-label">曾觸發</div><div class="stat-num">12</div></div><div><div class="stat-label">平均模擬報酬</div><div class="stat-num up">+0.54%</div></div></div>
+<div class="seg-bar"><div class="seg low" style="flex-grow:12"></div><div class="seg none" style="flex-grow:3"></div></div><div class="seg-legend"><span class="risk"><span class="risk-dot low"></span>持有 12</span><span class="risk"><span class="risk-dot none"></span>未觸發 3</span></div><div class="chart-caption">以上為日 K 模擬結果。平均只納入有報酬的 12 筆，包含未平倉損益。</div></div>
+<ul class="highlights"><li><strong>本日操作</strong>　模型在歷史模擬中標記持有 12、賣出 0、條件式買入 2、觀望 1、已出場 0。ZETA、VSH 屬於先前未觸發的訊號，與上方今日三檔分列。</li></ul>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，推薦日、標的"><table class="shipped" id="reviewTable"><thead><tr><th>推薦日</th><th>標的</th><th>模式</th><th class="num">門檻</th><th class="num">停損</th><th class="num">天數</th><th>觸發日</th><th class="num">模擬成交</th><th>停損日</th><th class="num">模擬報酬</th><th class="num">最大漲幅／回撤</th><th>本日操作</th><th>依據</th><th class="num">移動停損</th></tr></thead><tbody><tr><td>12-22</td><td><strong>AMZN</strong></td><td>STRIKE</td><td class="num">269.62</td><td class="num">254.33</td><td class="num">5</td><td>12-22</td><td class="num">270.795</td><td>—</td><td class="num positive">+1.18%</td><td class="num positive">+1.77% / −0.34%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 273.99；本筆停損線 263.87</td><td class="num">263.87</td></tr>
+<tr><td>12-22</td><td><strong>AMD</strong></td><td>STRIKE</td><td class="num">504.94</td><td class="num">447.11</td><td class="num">5</td><td>—</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="num">— / —</td><td>觀望</td><td class="wrap">本期排名為 CORE，不追</td><td class="num">—</td></tr>
+<tr><td>12-22</td><td><strong>ZETA</strong></td><td>STRIKE_WATCH</td><td class="num">38.80</td><td class="num">35.07</td><td class="num">5</td><td>—</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="num">— / —</td><td><span class="risk"><span class="risk-dot med"></span>買入</span></td><td class="wrap">條件式：突破 38.8 且盤中量價確認</td><td class="num">35.66</td></tr>
+<tr><td>12-23</td><td><strong>VST</strong></td><td>STRIKE</td><td class="num">148.22</td><td class="num">137.73</td><td class="num">4</td><td>12-23</td><td class="num">148.22</td><td>—</td><td class="num negative">−0.95%</td><td class="num positive">+2.37% / −1.66%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 146.81；本筆停損線 141.59</td><td class="num">141.59</td></tr>
+<tr><td>12-23</td><td><strong>AMD</strong></td><td>STRIKE</td><td class="num">475.64</td><td class="num">447.11</td><td class="num">4</td><td>12-23</td><td class="num">475.64</td><td>—</td><td class="num positive">+0.28%</td><td class="num positive">+3.48% / −1.65%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 476.95；本筆停損線 458.76</td><td class="num">458.76</td></tr>
+<tr><td>12-23</td><td><strong>AMZN</strong></td><td>STRIKE</td><td class="num">272.83</td><td class="num">258.05</td><td class="num">4</td><td>12-23</td><td class="num">273.10</td><td>—</td><td class="num positive">+0.33%</td><td class="num positive">+0.92% / −1.13%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 273.99；本筆停損線 263.87</td><td class="num">263.87</td></tr>
+<tr><td>12-24</td><td><strong>CRWV</strong></td><td>STRIKE</td><td class="num">55.74</td><td class="num">48.20</td><td class="num">3</td><td>12-24</td><td class="num">55.74</td><td>—</td><td class="num positive">+1.29%</td><td class="num positive">+8.13% / −2.40%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 56.46；本筆停損線 51.04</td><td class="num">51.04</td></tr>
+<tr><td>12-24</td><td><strong>QQQ</strong></td><td>STRIKE</td><td class="num">677.26</td><td class="num">649.39</td><td class="num">3</td><td>12-24</td><td class="num">679.05</td><td>—</td><td class="num negative">−0.64%</td><td class="num positive">+0.65% / −1.01%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 674.72；本筆停損線 656.23</td><td class="num">656.23</td></tr>
+<tr><td>12-24</td><td><strong>NFLX</strong></td><td>STRIKE</td><td class="num">64.75</td><td class="num">61.10</td><td class="num">3</td><td>12-24</td><td class="num">65.275</td><td>—</td><td class="num negative">−3.44%</td><td class="num positive">+0.73% / −3.55%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 63.03；本筆停損線 62.16</td><td class="num">62.16</td></tr>
+<tr><td>12-28</td><td><strong>MP</strong></td><td>STRIKE</td><td class="num">41.56</td><td class="num">38.82</td><td class="num">2</td><td>12-28</td><td class="num">43.00</td><td>—</td><td class="num negative">−0.53%</td><td class="num positive">+4.02% / −5.60%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 42.77；本筆停損線 38.82</td><td class="num">38.82</td></tr>
+<tr><td>12-28</td><td><strong>SNOW</strong></td><td>STRIKE</td><td class="num">298.45</td><td class="num">283.49</td><td class="num">2</td><td>12-28</td><td class="num">298.45</td><td>—</td><td class="num positive">+1.73%</td><td class="num positive">+3.14% / 0.00%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 303.62；本筆停損線 286.15</td><td class="num">286.15</td></tr>
+<tr><td>12-28</td><td><strong>ALM</strong></td><td>STRIKE</td><td class="num">9.35</td><td class="num">8.36</td><td class="num">2</td><td>12-28</td><td class="num">9.74</td><td>—</td><td class="num negative">−1.64%</td><td class="num positive">+1.44% / −6.83%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 9.58；本筆停損線 8.49</td><td class="num">8.49</td></tr>
+<tr><td>12-29</td><td><strong>QMCO</strong></td><td>STRIKE</td><td class="num">20.24</td><td class="num">18.48</td><td class="num">1</td><td>12-29</td><td class="num">20.25</td><td>—</td><td class="num positive">+9.14%</td><td class="num positive">+15.01% / −0.12%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 22.1；本筆停損線 19.69</td><td class="num">19.69</td></tr>
+<tr><td>12-29</td><td><strong>VSH</strong></td><td>STRIKE</td><td class="num">26.17</td><td class="num">23.83</td><td class="num">1</td><td>—</td><td class="num">—</td><td>—</td><td class="num">—</td><td class="num">— / —</td><td><span class="risk"><span class="risk-dot med"></span>買入</span></td><td class="wrap">條件式：突破 26.17 且盤中量價確認</td><td class="num">24.03</td></tr>
+<tr><td>12-29</td><td><strong>SPY</strong></td><td>STRIKE</td><td class="num">738.58</td><td class="num">718.74</td><td class="num">1</td><td>12-29</td><td class="num">738.58</td><td>—</td><td class="num negative">−0.31%</td><td class="num positive">+0.01% / −0.31%</td><td><span class="risk"><span class="risk-dot low"></span>持有</span></td><td class="wrap">CE 多頭、收盤 736.27；本筆停損線 720.08</td><td class="num">720.08</td></tr></tbody></table></div>
+<ul class="highlights"><li><strong>一筆拉高平均</strong>　QMCO 從模擬成交 20.25 到收盤 22.10，報酬 +9.14%。扣掉這筆後，其餘 11 筆平均為 −0.25%。12 筆的中位數為 −0.015%。</li><li><strong>跳空的影響</strong>　12 筆觸發中有 7 筆成交價高於門檻。MP 原門檻 41.56，模擬成交 43.00，到收盤 42.77 仍虧 0.53%。</li><li><strong>同一標的分開算</strong>　AMZN 兩次推薦分別為 +1.18% 和 +0.33%。不同日期可能重複計入同一家公司，平均值不能當作帳戶報酬。</li></ul>
+</section>
+<section id="tape"><h2 data-i="04">盤前行情｜半導體與記憶體走勢不同</h2><hr class="rule">
+<p class="lede">固定追蹤的 17 檔股票與 ETF 中，有 14 檔上漲。SOXX 比 QQQ 多漲 0.58 個百分點。從個股看，TSM 350.29（+2.25%）、NVDA 141.29（+0.84%），兩者在模型日線上仍屬下降階段。</p>
+<div class="chart-panel"><div id="breadthChart" class="plot" aria-label="固定追蹤清單按盤前漲跌幅排序" role="group"></div><div class="chart-caption">固定追蹤清單按盤前漲跌幅排序。T1MCP 提供各檔最近的延長時段價格，以 12/29 正常盤收盤為比較基準。</div></div>
+<ul class="highlights"><li><strong>反彈的幅度</strong>　SOXX 昨天從12/28 收盤 142.61 跌到 139.97，盤前收復這段跌幅的 57.6%。相較之下，TSM 的 12/28 收盤為 348.03，盤前報價已高於該價。</li><li><strong>記憶體</strong>　MU 為 719.41（+0.99%），<a href="https://www.roundhillinvestments.com/etf/dram/">Roundhill 記憶體 ETF</a> 為 38.79（−0.46%）。後者持有多家企業，個別晶片股的反彈無法代表整個族群。</li><li><strong>光通訊</strong>　LITE 為 633.57（+1.06%），COHR 為 251.37（+1.28%）。LITE 在模型中仍屬空方末段，COHR 已處上升階段。兩者都未進入今日三檔計畫。</li></ul>
+<div class="chart-panel"><div id="weekChart" class="plot" aria-label="以 12/22 收盤為 0%，比較五個交易日的收盤路徑" role="group"></div><div class="chart-caption">以 12/22 收盤為 0%，比較五個交易日的收盤路徑。至 12/29，SPY 上漲 1.04%，QQQ 上漲 0.83%，SOXX 下跌 0.46%，DRAM 下跌 3.18%。此圖不含今日盤前。</div></div>
+<h3>行情明細｜三組觀察清單</h3>
+<h4>大盤、晶片、光通訊</h4>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、12/29 收盤"><table class="shipped" id="techTable"><thead><tr><th>標的</th><th class="num">12/29 收盤</th><th class="num">盤前價</th><th class="num">漲跌幅</th><th class="num">盤前低點至高點</th><th class="num">美東快照</th><th>日線趨勢與模式</th></tr></thead><tbody><tr><td><strong>SPY</strong></td><td class="num">736.27</td><td class="num">737.30</td><td class="num positive">+0.14%</td><td class="num">736.09 – 738.00</td><td class="num">09:03:22</td><td>初升 · STRIKE</td></tr>
+<tr><td><strong>QQQ</strong></td><td class="num">674.72</td><td class="num">678.14</td><td class="num positive">+0.51%</td><td class="num">674.21 – 679.01</td><td class="num">09:03:20</td><td>初升 · CORE</td></tr>
+<tr><td><strong>IWM</strong></td><td class="num">266.58</td><td class="num">266.95</td><td class="num positive">+0.14%</td><td class="num">266.55 – 267.33</td><td class="num">09:03:17</td><td>下降 · WATCH</td></tr>
+<tr><td><strong>SOXX</strong></td><td class="num">139.97</td><td class="num">141.49</td><td class="num positive">+1.09%</td><td class="num">140.56 – 141.70</td><td class="num">09:03:18</td><td>空方末段 · CORE</td></tr>
+<tr><td><strong>TSM</strong></td><td class="num">342.59</td><td class="num">350.29</td><td class="num positive">+2.25%</td><td class="num">348.15 – 351.19</td><td class="num">09:03:17</td><td>下降 · CORE</td></tr>
+<tr><td><strong>AVGO</strong></td><td class="num">397.98</td><td class="num">402.85</td><td class="num positive">+1.22%</td><td class="num">400.74 – 404.20</td><td class="num">09:03:17</td><td>上升 · CORE</td></tr>
+<tr><td><strong>NVDA</strong></td><td class="num">140.11</td><td class="num">141.29</td><td class="num positive">+0.84%</td><td class="num">140.11 – 141.29</td><td class="num">09:03:22</td><td>下降 · CORE</td></tr>
+<tr><td><strong>MU</strong></td><td class="num">712.35</td><td class="num">719.41</td><td class="num positive">+0.99%</td><td class="num">712.81 – 721.34</td><td class="num">09:03:22</td><td>下降 · CORE</td></tr>
+<tr><td><strong>DRAM</strong></td><td class="num">38.97</td><td class="num">38.79</td><td class="num negative">−0.46%</td><td class="num">38.15 – 38.86</td><td class="num">09:03:03</td><td>下降 · CORE</td></tr>
+<tr><td><strong>LITE</strong></td><td class="num">626.93</td><td class="num">633.57</td><td class="num positive">+1.06%</td><td class="num">628.87 – 634.79</td><td class="num">09:00:57</td><td>空方末段 · WATCH</td></tr>
+<tr><td><strong>COHR</strong></td><td class="num">248.20</td><td class="num">251.37</td><td class="num positive">+1.28%</td><td class="num">249.14 – 251.50</td><td class="num">09:03:08</td><td>上升 · CORE</td></tr></tbody></table></div>
+<h4>其餘大型科技股</h4>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、12/29 收盤"><table class="shipped" id="megTable"><thead><tr><th>標的</th><th class="num">12/29 收盤</th><th class="num">盤前價</th><th class="num">漲跌幅</th><th class="num">盤前低點至高點</th><th class="num">美東快照</th><th>日線趨勢與模式</th></tr></thead><tbody><tr><td><strong>TSLA</strong></td><td class="num">384.24</td><td class="num">386.91</td><td class="num positive">+0.69%</td><td class="num">384.60 – 387.50</td><td class="num">09:03:16</td><td>上升 · CORE</td></tr>
+<tr><td><strong>AAPL</strong></td><td class="num">343.40</td><td class="num">342.90</td><td class="num negative">−0.15%</td><td class="num">342.41 – 342.96</td><td class="num">09:03:19</td><td>空方末段 · CORE</td></tr>
+<tr><td><strong>MSFT</strong></td><td class="num">461.84</td><td class="num">462.30</td><td class="num positive">+0.10%</td><td class="num">461.06 – 462.99</td><td class="num">09:03:20</td><td>下降 · WATCH</td></tr>
+<tr><td><strong>GOOGL</strong></td><td class="num">285.55</td><td class="num">285.84</td><td class="num positive">+0.10%</td><td class="num">283.99 – 286.30</td><td class="num">09:03:11</td><td>空方末段 · CORE</td></tr>
+<tr><td><strong>AMZN</strong></td><td class="num">273.99</td><td class="num">274.90</td><td class="num positive">+0.33%</td><td class="num">273.57 – 275.09</td><td class="num">09:03:21</td><td>上升 · WATCH</td></tr>
+<tr><td><strong>META</strong></td><td class="num">722.07</td><td class="num">720.53</td><td class="num negative">−0.21%</td><td class="num">714.77 – 721.90</td><td class="num">09:03:21</td><td>上升 · CORE</td></tr></tbody></table></div>
+<h4>模型前五名</h4>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、12/29 收盤"><table class="shipped" id="topTable"><thead><tr><th>標的</th><th class="num">12/29 收盤</th><th class="num">盤前價</th><th class="num">漲跌幅</th><th class="num">盤前低點至高點</th><th class="num">美東快照</th><th>日線趨勢與模式</th></tr></thead><tbody><tr><td><strong>QMCO</strong></td><td class="num">22.10</td><td class="num">22.54</td><td class="num positive">+1.99%</td><td class="num">22.10 – 22.59</td><td class="num">09:02:30</td><td>上升 · STRIKE</td></tr>
+<tr><td><strong>UUUU</strong></td><td class="num">6.69</td><td class="num">6.67</td><td class="num negative">−0.26%</td><td class="num">6.65 – 6.74</td><td class="num">09:03:13</td><td>初升 · CORE</td></tr>
+<tr><td><strong>ONDS</strong></td><td class="num">4.98</td><td class="num">4.99</td><td class="num positive">+0.24%</td><td class="num">4.95 – 5.03</td><td class="num">09:03:04</td><td>初升 · CORE</td></tr>
+<tr><td><strong>ZBRA</strong></td><td class="num">332.21</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td>初升 · STRIKE</td></tr>
+<tr><td><strong>BWET</strong></td><td class="num">770.10</td><td class="num">780.10</td><td class="num positive">+1.30%</td><td class="num">770.46 – 780.10</td><td class="num">08:38:53</td><td>初升 · STRIKE</td></tr></tbody></table></div>
+<p class="lede">T1MCP（永豐 Shioaji）共查詢 22 檔，其中 21 檔有可驗證的盤前價格。快照為 12/30 美東 08:38:53–09:03:22，對應台北 21:38:53–22:03:22。各檔時間不同，也可能晚於最近一筆成交。高低價為來源的延長時段欄位。價格顯示至小數兩位，百分比先用未四捨五入的價格計算。</p>
+<p class="lede">若批次快照的前收欄與 T1MCP 前一交易日收盤有差異，以後者及 P1Research 共同確認的數值計算。調整明細為 SPY 736.23 → 736.27、UUUU 6.685 → 6.69、BWET 765.23 → 770.10、TSM 342.54 → 342.59、COHR 248.21 → 248.20。</p>
+<p class="lede">另查 T1MCP 的 5 分鐘資料。今日日盤已完成的 5 分鐘樣本為 0，首 15 分鐘區間及量價確認均待開盤。以下樣本僅用來核對資料時點，報告的趨勢指標採 P1Research 日線。T1MCP 歷史樣本為 SPY 4,507 根、QQQ 4,511 根、IWM 4,507 根、SOXX 4,511 根、DRAM 4,507 根、QMCO 4,507 根、UUUU 4,507 根、ZBRA 4,447 根、BWET 2,771 根、NVDA 4,511 根、TSM 4,507 根、COHR 4,507 根，最後一根均為 12/29 15:55 美東時間。未採用缺乏可靠時間戳的委買賣價。</p>
+</section>
+<section id="watchlist"><h2 data-i="05">候選觀察名單｜6 檔 STRIKE、41 檔 STRIKE_WATCH</h2><hr class="rule">
+<p class="lede">176 檔中，有 6 檔近期出現多頭訊號，41 檔仍需確認。下表按原始分數列出這 47 檔，前 3 檔 STRIKE 進入今日計畫。另有 129 檔 CORE 供研究。分數僅代表相對排序。</p>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，排名、代號"><table class="shipped" id="watchlistTable"><thead><tr><th class="num">排名</th><th>代號</th><th>模式</th><th class="num">分數</th><th>核心訊號</th><th class="num">72 小時提及／帳號</th><th>模型判讀</th></tr></thead><tbody><tr><td class="num">1</td><td><strong>QMCO</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">62.0</td><td>C6 → C1 · 第 2 天</td><td class="num">5 / 3</td><td class="wrap">延續：2026-12-29 推薦後於 2026-12-29 突破 20.24，未破停損；確認後可做</td></tr>
+<tr><td class="num">4</td><td><strong>ZBRA</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">59.0</td><td>C5 → C6 · 第 1 天</td><td class="num">2 / 2</td><td class="wrap">確認後可做</td></tr>
+<tr><td class="num">5</td><td><strong>BWET</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">58.6</td><td>C5 → C6 · 第 1 天</td><td class="num">1 / 1</td><td class="wrap">確認後可做</td></tr>
+<tr><td class="num">6</td><td><strong>SPY</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">53.9</td><td>C5 → C6 · 第 2 天</td><td class="num">18 / 7</td><td class="wrap">延續：2026-12-29 推薦後於 2026-12-29 突破 738.58，未破停損；確認後可做</td></tr>
+<tr><td class="num">8</td><td><strong>VSH</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">51.3</td><td>C5 → C6 · 第 2 天</td><td class="num">2 / 1</td><td class="wrap">確認後可做（2026-12-29 推薦後尚未突破 26.17）</td></tr>
+<tr><td class="num">11</td><td><strong>GRMN</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td class="num">50.4</td><td>C5 → C6 · 第 2 天</td><td class="num">2 / 2</td><td class="wrap">確認後可做</td></tr>
+<tr><td class="num">31</td><td><strong>ZCSH</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">39.4</td><td>C4 → C5 · 第 1 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">44</td><td><strong>ASST</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">37.6</td><td>C3 → C4 · 第 37 天</td><td class="num">2 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">46</td><td><strong>CLS</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">37.4</td><td>C4 → C5 · 第 8 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">57</td><td><strong>SILC</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">36.0</td><td>C6 → C1 · 第 11 天</td><td class="num">3 / 3</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">60</td><td><strong>LITE</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.7</td><td>C6 → C5 · 第 2 天</td><td class="num">9 / 3</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">65</td><td><strong>AMZN</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.5</td><td>C6 → C1 · 第 6 天</td><td class="num">17 / 12</td><td class="wrap">延續：2026-12-23 推薦後於 2026-12-23 突破 272.83，未破停損；需次日確認</td></tr>
+<tr><td class="num">68</td><td><strong>CVNA</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.4</td><td>C2 → C1 · 第 21 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">71</td><td><strong>FLEX</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.2</td><td>C5 → C6 · 第 7 天</td><td class="num">2 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">74</td><td><strong>WCBR</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.1</td><td>C6 → C1 · 第 21 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">77</td><td><strong>MRNA</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">35.0</td><td>C2 → C1 · 第 7 天</td><td class="num">3 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">82</td><td><strong>TENB</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">34.2</td><td>C2 → C1 · 第 25 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">88</td><td><strong>LSCC</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">33.5</td><td>C6 → C1 · 第 18 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">94</td><td><strong>MSFT</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">33.1</td><td>C3 → C4 · 第 25 天</td><td class="num">14 / 9</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">96</td><td><strong>NTSK</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">33.0</td><td>C2 → C1 · 第 28 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">99</td><td><strong>RBRK</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">32.8</td><td>C6 → C1 · 第 7 天</td><td class="num">3 / 3</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">109</td><td><strong>BUG</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">32.2</td><td>C3 → C1 · 第 25 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">110</td><td><strong>OSPN</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">32.2</td><td>C2 → C1 · 第 49 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">112</td><td><strong>ZETA</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">31.8</td><td>C2 → C1 · 第 8 天</td><td class="num">3 / 1</td><td class="wrap">需次日確認（2026-12-22 推薦後尚未突破 38.8）</td></tr>
+<tr><td class="num">114</td><td><strong>PANW</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">31.7</td><td>C6 → C1 · 第 19 天</td><td class="num">7 / 5</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">115</td><td><strong>AKAM</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">31.7</td><td>C6 → C1 · 第 15 天</td><td class="num">3 / 3</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">134</td><td><strong>PLTR</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">30.1</td><td>C6 → C1 · 第 9 天</td><td class="num">8 / 4</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">135</td><td><strong>CIBR</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">29.9</td><td>C6 → C1 · 第 17 天</td><td class="num">3 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">136</td><td><strong>SHOP</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">29.8</td><td>C6 → C1 · 第 10 天</td><td class="num">3 / 3</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">138</td><td><strong>CSCO</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">29.6</td><td>C6 → C1 · 第 14 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">145</td><td><strong>FTNT</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">29.1</td><td>C6 → C1 · 第 14 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">150</td><td><strong>QCOM</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">28.0</td><td>C4 → C5 · 第 7 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">151</td><td><strong>CMCSA</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">27.9</td><td>C6 → C1 · 第 36 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">156</td><td><strong>NRG</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">27.3</td><td>C6 → C1 · 第 8 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">158</td><td><strong>KO</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.8</td><td>C2 → C3 · 第 11 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">163</td><td><strong>TMO</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.4</td><td>C3 → C1 · 第 8 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">165</td><td><strong>SIRI</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.3</td><td>C2 → C1 · 第 5 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">166</td><td><strong>MCD</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.1</td><td>C6 → C1 · 第 39 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">167</td><td><strong>CME</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.0</td><td>C2 → C1 · 第 5 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">168</td><td><strong>IWM</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">26.0</td><td>C5 → C4 · 第 15 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">169</td><td><strong>NOK</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.9</td><td>C5 → C6 · 第 4 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">170</td><td><strong>SEB</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.9</td><td>C4 → C5 · 第 3 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">171</td><td><strong>DIS</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.7</td><td>C3 → C1 · 第 57 天</td><td class="num">2 / 2</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">172</td><td><strong>DIA</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.6</td><td>C4 → C5 · 第 3 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">173</td><td><strong>PCG</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.6</td><td>C2 → C1 · 第 11 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">174</td><td><strong>WMT</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.4</td><td>C3 → C2 · 第 2 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr>
+<tr><td class="num">175</td><td><strong>COST</strong></td><td><span class="risk"><span class="risk-dot med"></span>STRIKE_WATCH</span></td><td class="num">25.1</td><td>C3 → C2 · 第 1 天</td><td class="num">1 / 1</td><td class="wrap">需次日確認</td></tr></tbody></table></div>
+</section>
+<section id="ranking"><h2 data-i="06">模型前五名｜排名與交易資格分開看</h2><hr class="rule">
+<div class="chart-panel"><div id="rankChart" class="plot" aria-label="排序比較技術訊號和討論熱度" role="group"></div><div class="chart-caption">排序比較技術訊號和討論熱度。標為 STRIKE 的第 1、4、5 名列入交易計畫。第 2、3 名維持 CORE，僅供觀察。</div></div>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，排名、代號"><table class="shipped"><thead><tr><th class="num">排名</th><th>代號</th><th>模式</th><th>趨勢訊號</th><th class="num">72 小時提及／帳號</th><th>模型判讀</th></tr></thead><tbody><tr><td class="num">1</td><td><strong>QMCO</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td>C6 → C1 · 第 2 天 · CE 多</td><td class="num">5 / 3</td><td class="wrap">延續：2026-12-29 推薦後於 2026-12-29 突破 20.24，未破停損；確認後可做</td></tr>
+<tr><td class="num">2</td><td><strong>UUUU</strong></td><td><span class="risk"><span class="risk-dot none"></span>CORE</span></td><td>C5 → C6 · 第 2 天 · CE 多</td><td class="num">4 / 2</td><td class="wrap">成熟趨勢，不追</td></tr>
+<tr><td class="num">3</td><td><strong>ONDS</strong></td><td><span class="risk"><span class="risk-dot none"></span>CORE</span></td><td>C5 → C6 · 第 2 天 · CE 多</td><td class="num">2 / 1</td><td class="wrap">成熟趨勢，不追</td></tr>
+<tr><td class="num">4</td><td><strong>ZBRA</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td>C5 → C6 · 第 1 天 · CE 多</td><td class="num">2 / 2</td><td class="wrap">確認後可做</td></tr>
+<tr><td class="num">5</td><td><strong>BWET</strong></td><td><span class="risk"><span class="risk-dot low"></span>STRIKE</span></td><td>C5 → C6 · 第 1 天 · CE 多</td><td class="num">1 / 1</td><td class="wrap">確認後可做</td></tr></tbody></table></div>
+</section>
+<section id="picks"><h2 data-i="07">五檔圖解｜走勢、選擇權與操作條件</h2><hr class="rule">
+<p class="lede">按代號跳至個股圖表　<a href="#QMCO">QMCO</a>　·　<a href="#UUUU">UUUU</a>　·　<a href="#ONDS">ONDS</a>　·　<a href="#ZBRA">ZBRA</a>　·　<a href="#BWET">BWET</a></p>
+<div class="chart-panel"><div id="pickCloseChart" class="plot" aria-label="12/29 正常盤收盤相對 12/28 收盤" role="group"></div><div class="chart-caption">12/29 正常盤收盤相對 12/28 收盤。QMCO 上漲 9.19%，UUUU 下跌 6.30%，兩者在技術排序中僅相差 0.8 分。</div></div>
+<div class="chart-panel"><div id="pickPathChart" class="plot tall" aria-label="12/29 每根 15 分鐘 K 棒收盤相對前收，橫軸是美東起始時間" role="group"></div><div class="chart-caption">12/29 每根 15 分鐘 K 棒收盤相對前收，橫軸是美東起始時間。BWET 有 6 個時段缺值，圖中以斷線保留空缺。尾盤分時價與正式收盤價可能有差異。</div></div>
+<p class="lede">EMA 是越近期權重越高的平均股價。CE 是隨趨勢調整的停損線，ATR 衡量每天的典型波動。MACD 柱體是動能線與訊號線之差。Gamma 曝險（GEX）估計價格變動 1% 對避險需求的影響，正值可能使波動收斂，負值可能放大波動。選擇權部位集中的履約價只供觀察。</p>
+<h3 id="QMCO">1. QMCO · STRIKE · 交易計畫</h3>
+<div class="chart-panel"><div id="ptrend-QMCO" class="plot" aria-label="QMCO 近 60 個交易日收盤" role="group"></div><div class="chart-caption">QMCO 近 60 個交易日收盤。底色區分趨勢階段，橫線標示均線、停損與選擇權集中價位。</div></div>
+<div class="chart-panel"><div id="pgex-QMCO"></div><div class="chart-caption">QMCO 各履約價的淨 Gamma 曝險。中間按到期日堆疊，左圖為 1 減買權 Delta 所估的賣權 Delta 絕對值，右圖為買權 Delta，代表股價變動對選擇權價值的影響。深色虛線為昨收，點選到期日可單獨檢視。本次無可靠的單一反轉價。</div></div>
+<ul class="highlights"><li><strong>趨勢階段</strong>　上漲趨勢剛形成，但價格已明顯領先均線。12/28 已由初升轉入上升，C6 → C1，目前是 Cycle1（Uptrend）第 2 天。</li><li><strong>價格位置</strong>　收盤 22.10，相較 20 日 EMA 17.86 為 +23.7%，相較 200 日 EMA 15.99 為 +38.2%。長線均線上揚，長期偏多，CE 在 12/08 翻多。</li><li><strong>動能</strong>　三組動能同步偏強，短線上漲速度仍快。短、中、長週期 MACD 柱體依序為 +0.813、+1.520、+0.707。三組本日均無新的黃金交叉或死亡交叉。</li><li><strong>風險距離</strong>　收盤跌破 19.69，本次 CE 多頭訊號即失效。這條線低於昨收 10.9%，約 1.34 倍 10 日 ATR（1.80 美元）。</li><li><strong>選擇權</strong>　淨 GEX 約 正 4.63 萬美元，避險可能壓抑波動，沒有明確的單一反轉價。下方沒有明確賣權集中區，上方買權壓力在 25.00（+13.1%）。</li><li><strong>綜合</strong>　昨日急漲後仍有正動能，追價會拉大每股風險，季報虧損也值得留意。</li></ul>
+<h4>12/30 操作規劃</h4>
+<ul class="highlights"><li><strong>盤勢定位</strong>　市場允許選擇性做多。QMCO 處於上升階段且 CE 偏多，沒有可用的單一反轉價。下方無明確賣權牆，上方買權壓力距昨收 1.61 倍 ATR。</li><li><strong>進場</strong>　正常盤高於 22.10 且盤中量價確認，兩項缺一就等待。12/29 的舊計畫以 20.24 為門檻、18.48 為停損，模擬成交 20.25 且未停損。今日條件獨立檢查。</li><li><strong>停損</strong>　模型停損為 19.69，距門檻 2.41 美元，即 1.34 倍 10 日 ATR。若成交價更高，須按實際距離重算風險。</li><li><strong>持倉管理</strong>　上升期以 10 日波動平衡短期雜訊。以原停損距離換算的 1.34 倍 ATR 為移動幅度示例，隨收盤高點上移，停損只上調。接近 25.00 壓力區若量價轉弱，先檢查風險，暫緩加碼。</li><li><strong>取消條件</strong>　CE 轉空、收盤跌破 19.69、市場轉防禦，或 SPY &lt; 726.08、QQQ &lt; 661.09、IWM &lt; 262.86 任一發生，即取消計畫。</li><li><strong>部位</strong>　首 15 分鐘總曝險上限 15%，確認後總曝險參考 30–40%。單檔風險 0.2–0.3%，與其他交易共用總額度。</li></ul>
+<h3 id="UUUU">2. UUUU · CORE · 觀察</h3>
+<div class="chart-panel"><div id="ptrend-UUUU" class="plot" aria-label="UUUU 近 60 個交易日收盤" role="group"></div><div class="chart-caption">UUUU 近 60 個交易日收盤。底色區分趨勢階段，橫線標示均線、停損與選擇權集中價位。</div></div>
+<div class="chart-panel"><div id="pgex-UUUU"></div><div class="chart-caption">UUUU 各履約價的淨 Gamma 曝險。中間按到期日堆疊，左圖為 1 減買權 Delta 所估的賣權 Delta 絕對值，右圖為買權 Delta，代表股價變動對選擇權價值的影響。深色虛線為昨收，點選到期日可單獨檢視。本次無可靠的單一反轉價。</div></div>
+<ul class="highlights"><li><strong>趨勢階段</strong>　短線剛開始反彈，長線仍在下滑。12/28 由空方末段進入初升，C5 → C6，目前是 Cycle6（Bull Entry）第 2 天。</li><li><strong>價格位置</strong>　收盤 6.69，相較 20 日 EMA 6.13 為 +9.1%，相較 200 日 EMA 11.31 為 −40.8%。長線均線下彎，長期偏空，CE 在 12/18 翻多。</li><li><strong>動能</strong>　三組柱體都是正值，但長週期動能線仍在零軸下方，昨天股價也下跌 6.30%。短、中、長週期 MACD 柱體依序為 +0.353、+0.571、+0.218。三組本日均無新的黃金交叉或死亡交叉。</li><li><strong>風險距離</strong>　收盤跌破 6.20，本次 CE 多頭訊號即失效。這條線低於昨收 7.3%，約 0.86 倍 10 日 ATR（0.57 美元）。</li><li><strong>選擇權</strong>　淨 GEX 約 正 38.76 萬美元，避險可能壓抑波動，沒有明確的單一反轉價。下方賣權集中在 6.50（距昨收 −2.8%），上方買權壓力在 7.00（+4.6%）。</li><li><strong>綜合</strong>　反彈的動能有所改善，離長期均線仍遠，保留觀察。</li></ul>
+<h3 id="ONDS">3. ONDS · CORE · 觀察</h3>
+<div class="chart-panel"><div id="ptrend-ONDS" class="plot" aria-label="ONDS 近 60 個交易日收盤" role="group"></div><div class="chart-caption">ONDS 近 60 個交易日收盤。底色區分趨勢階段，橫線標示均線、停損與選擇權集中價位。</div></div>
+<div class="chart-panel"><div id="pgex-ONDS"></div><div class="chart-caption">ONDS 各履約價的淨 Gamma 曝險。中間按到期日堆疊，左圖為 1 減買權 Delta 所估的賣權 Delta 絕對值，右圖為買權 Delta，代表股價變動對選擇權價值的影響。深色虛線為昨收，點選到期日可單獨檢視。本次無可靠的單一反轉價。</div></div>
+<ul class="highlights"><li><strong>趨勢階段</strong>　價格脫離短期弱勢，尚未扭轉長期下降趨勢。12/28 由空方末段進入初升，C5 → C6，目前是 Cycle6（Bull Entry）第 2 天。</li><li><strong>價格位置</strong>　收盤 4.98，相較 20 日 EMA 4.57 為 +9.0%，相較 200 日 EMA 6.84 為 −27.2%。長線均線下彎，長期偏空，CE 在 12/17 翻多。</li><li><strong>動能</strong>　三組柱體為正，長週期動能線仍為負值。昨日早段漲勢大多回吐，收盤只漲 0.81%。短、中、長週期 MACD 柱體依序為 +0.200、+0.343、+0.144。三組本日均無新的黃金交叉或死亡交叉。</li><li><strong>風險距離</strong>　收盤跌破 4.62，本次 CE 多頭訊號即失效。這條線低於昨收 7.2%，約 0.86 倍 10 日 ATR（0.42 美元）。</li><li><strong>選擇權</strong>　淨 GEX 約 正 57.32 萬美元，避險可能壓抑波動，沒有明確的單一反轉價。下方賣權集中在 4.00（距昨收 −19.7%），上方買權壓力在 5.50（+10.4%）。</li><li><strong>綜合</strong>　防務題材活躍，但公司尚未獲利，短線反彈仍有失敗風險。</li></ul>
+<h3 id="ZBRA">4. ZBRA · STRIKE · 交易計畫</h3>
+<div class="chart-panel"><div id="ptrend-ZBRA" class="plot" aria-label="ZBRA 近 60 個交易日收盤" role="group"></div><div class="chart-caption">ZBRA 近 60 個交易日收盤。底色區分趨勢階段，橫線標示均線、停損與選擇權集中價位。</div></div>
+<div class="chart-panel"><div id="pgex-ZBRA"></div><div class="chart-caption">ZBRA 各履約價的淨 Gamma 曝險。中間按到期日堆疊，左圖為 1 減買權 Delta 所估的賣權 Delta 絕對值，右圖為買權 Delta，代表股價變動對選擇權價值的影響。深色虛線為昨收，點選到期日可單獨檢視。本次無可靠的單一反轉價。</div></div>
+<ul class="highlights"><li><strong>趨勢階段</strong>　短線剛轉強，長期均線也在上升。12/29 由空方末段進入初升，C5 → C6，目前是 Cycle6（Bull Entry）第 1 天。</li><li><strong>價格位置</strong>　收盤 332.21，相較 20 日 EMA 324.20 為 +2.5%，相較 200 日 EMA 313.55 為 +6.0%。長線均線上揚，長期偏多，CE 在 12/17 翻多。</li><li><strong>動能</strong>　三組柱體皆正。長週期動能線仍低於零，代表反彈比長期趨勢修復更快。短、中、長週期 MACD 柱體依序為 +4.542、+6.618、+2.076。三組本日均無新的黃金交叉或死亡交叉。</li><li><strong>風險距離</strong>　收盤跌破 318.36，本次 CE 多頭訊號即失效。這條線低於昨收 4.2%，約 1.38 倍 10 日 ATR（10.02 美元）。</li><li><strong>選擇權</strong>　淨 GEX 約 負 94.16 萬美元，避險可能放大波動，沒有明確的單一反轉價。下方賣權集中在 270.00（距昨收 −18.7%），上方買權壓力在 360.00（+8.4%）。</li><li><strong>綜合</strong>　四家公司中獲利支撐最完整，但負 Gamma 可能放大開盤後的雙向波動。</li></ul>
+<h4>12/30 操作規劃</h4>
+<ul class="highlights"><li><strong>盤勢定位</strong>　市場允許選擇性做多。ZBRA 處於初升階段且 CE 偏多，沒有可用的單一反轉價。下方賣權區距昨收 6.21 倍 ATR，上方買權壓力距昨收 2.77 倍 ATR。</li><li><strong>進場</strong>　正常盤高於 332.21 且盤中量價確認，兩項缺一就等待。</li><li><strong>停損</strong>　模型停損為 318.36，距門檻 13.85 美元，即 1.38 倍 10 日 ATR。若成交價更高，須按實際距離重算風險。</li><li><strong>持倉管理</strong>　初升期採 10 日波動衡量剛形成的趨勢。以原停損距離換算的 1.38 倍 ATR 為移動幅度示例，隨收盤高點上移，停損只上調。接近 360.00 壓力區若量價轉弱，先檢查風險，暫緩加碼。</li><li><strong>取消條件</strong>　CE 轉空、收盤跌破 318.36、市場轉防禦，或 SPY &lt; 726.08、QQQ &lt; 661.09、IWM &lt; 262.86 任一發生，即取消計畫。</li><li><strong>部位</strong>　首 15 分鐘總曝險上限 15%，確認後總曝險參考 30–40%。單檔風險 0.2–0.3%，與其他交易共用總額度。</li></ul>
+<h3 id="BWET">5. BWET · STRIKE · 交易計畫</h3>
+<div class="chart-panel"><div id="ptrend-BWET" class="plot" aria-label="BWET 近 60 個交易日收盤" role="group"></div><div class="chart-caption">BWET 近 60 個交易日收盤。底色區分趨勢階段，橫線標示均線、停損與選擇權集中價位。</div></div>
+<div class="chart-panel"><div id="pgex-BWET"></div><div class="chart-caption">BWET 各履約價的淨 Gamma 曝險。中間按到期日堆疊，左圖為 1 減買權 Delta 所估的賣權 Delta 絕對值，右圖為買權 Delta，代表股價變動對選擇權價值的影響。深色虛線為昨收，點選到期日可單獨檢視。本次無可靠的單一反轉價。</div></div>
+<ul class="highlights"><li><strong>趨勢階段</strong>　反彈剛起步，長期趨勢仍向上。12/29 由空方末段進入初升，C5 → C6，目前是 Cycle6（Bull Entry）第 1 天。</li><li><strong>價格位置</strong>　收盤 770.10，相較 20 日 EMA 725.05 為 +6.2%，相較 200 日 EMA 504.03 為 +52.8%。長線均線上揚，長期偏多，CE 在 12/18 翻多。</li><li><strong>動能</strong>　長週期剛出現黃金交叉，動能線向上穿越訊號線，仍在零軸下方。短、中、長週期 MACD 柱體依序為 +34.226、+36.519、+2.294。僅長週期新出現黃金交叉。</li><li><strong>風險距離</strong>　收盤跌破 735.63，本次 CE 多頭訊號即失效。這條線低於昨收 4.5%，約 0.77 倍 10 日 ATR（44.68 美元）。</li><li><strong>選擇權</strong>　淨 GEX 約 正 10.10 萬美元，避險可能壓抑波動，沒有明確的單一反轉價。下方賣權集中在 700.00（距昨收 −9.1%），上方買權壓力在 830.00（+7.8%）。</li><li><strong>綜合</strong>　運費期貨的波動大，原停損距離不到一個平均日波幅，價格稍有回撤就可能觸及。</li></ul>
+<h4>12/30 操作規劃</h4>
+<ul class="highlights"><li><strong>盤勢定位</strong>　市場允許選擇性做多。BWET 處於初升階段且 CE 偏多，沒有可用的單一反轉價。下方賣權區距昨收 1.57 倍 ATR，上方買權壓力距昨收 1.34 倍 ATR。</li><li><strong>進場</strong>　正常盤高於 770.10 且盤中量價確認，兩項缺一就等待。</li><li><strong>停損</strong>　模型停損為 735.63，距門檻 34.47 美元，即 0.77 倍 10 日 ATR。若成交價更高，須按實際距離重算風險。</li><li><strong>持倉管理</strong>　初升期採 10 日波動衡量剛形成的趨勢。以原停損距離換算的 0.77 倍 ATR 為移動幅度示例，隨收盤高點上移，停損只上調。接近 830.00 壓力區若量價轉弱，先檢查風險，暫緩加碼。</li><li><strong>取消條件</strong>　CE 轉空、收盤跌破 735.63、市場轉防禦，或 SPY &lt; 726.08、QQQ &lt; 661.09、IWM &lt; 262.86 任一發生，即取消計畫。</li><li><strong>部位</strong>　首 15 分鐘總曝險上限 15%，確認後總曝險參考 30–40%。單檔風險 0.2–0.3%，與其他交易共用總額度。</li></ul>
+</section>
+<section id="rotation"><h2 data-i="08">產業輪動｜電網、AI 伺服器、網路互連領先</h2><hr class="rule">
+<p class="lede">同樣有新訊號，強度差異很大。電網的強度 75、新訊號占比 45.8%，網路互連有一半成員出現新訊號，強度只有 20。後者屬於較早期的改善。</p>
+<div class="chart-panel"><div id="rotationChart" class="plot tall" aria-label="22 個主題" role="group"></div><div class="chart-caption">22 個主題。橫軸為 CE 多頭比例乘 200 再減 100，縱軸為近期轉強比例。圓越大代表 12/29 美元成交額越高。右上方同時具備較廣的多頭基礎和較多新訊號。</div></div>
+<ul class="highlights"><li><strong>領先</strong>　電力與電網、AI 伺服器與硬體、網路互連。AI 運算與半導體強度 36，新訊號占 28%，仍落後前兩組。</li><li><strong>個股例外</strong>　QMCO、BWET、SPY、VSH、GRMN、ZCSH、SILC、LITE。LITE 雖有個股訊號，光通訊整體強度仍為 −38.5。</li><li><strong>暫避</strong>　量子科技、半導體設備、金屬與礦業。記憶體與儲存強度 −20，雖有 40% 新訊號，樣本僅 5 檔。</li></ul>
+</section>
+<section id="social"><h2 data-i="09">X 社群｜過去 72 小時的討論熱度</h2><hr class="rule">
+<div class="chart-panel"><div id="socialChart" class="plot" aria-label="12/27 13:47 至 12/30 13:47 UTC，追蹤帳號共 1,384 則去重貼文" role="group"></div><div class="chart-caption">12/27 13:47 至 12/30 13:47 UTC，追蹤帳號共 1,384 則去重貼文。NVDA 獲 18 個帳號提及 66 次。此樣本只反映指定帳號，未涵蓋全部 X 貼文。</div></div>
+<ul class="highlights"><li><strong>討論與趨勢同步</strong>　QMCO、ZBRA、BWET、SPY、VSH、GRMN。</li><li><strong>成熟趨勢</strong>　UUUU、ONDS、NVDA、WDC、SHMD、MP、MU、CBRS。</li><li><strong>討論與價格背離</strong>　MU、NBIS、AAOI、ANSS、AXTI、IONQ、CRDO、GRRR。MU 有 15 個帳號提及 28 次，日線仍屬下降階段，熱度本身無法證明買盤持續。</li></ul>
+</section>
+<section id="gex"><h2 data-i="10">指數選擇權｜QQQ 看 675.05 與 680，SPY 看 734.12 與 738</h2><hr class="rule">
+<p class="lede">反轉價（Flip）是模型估算淨 Gamma 可能換號的位置。下表比較今天到期與多到期日合計數據，兩者有重疊，不能相加。數據以 12/29 收盤估值，盤前價只用來定位。</p>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，代號、盤前"><table class="shipped"><thead><tr><th>代號</th><th class="num">盤前</th><th class="num">今日 Flip</th><th class="num">多期 Flip</th><th class="num">今日淨 GEX</th><th class="num">多期淨 GEX</th><th class="num">今日最大正值履約價</th></tr></thead><tbody><tr><td>SPY</td><td class="num">737.30</td><td class="num">734.12</td><td class="num">731.60</td><td class="num positive">+$1,621.0M</td><td class="num positive">+$6,965.4M</td><td class="num">738 · +$481.1M</td></tr>
+<tr><td>QQQ</td><td class="num">678.14</td><td class="num">675.05</td><td class="num">671.08</td><td class="num positive">+$298.4M</td><td class="num positive">+$1,661.7M</td><td class="num">680 · +$197.7M</td></tr></tbody></table></div>
+<ul class="highlights"><li><strong>QQQ</strong>　盤前報價相較今日反轉價為 +0.46%。若跌破 675.05 但仍在 671.08 以上，短天期與多期訊號就會分歧。上方 680 同時是今日正值最大處與多期首道壓力區。</li><li><strong>SPY</strong>　盤前報價相較今日反轉價為 +0.43%。737、738 兩個履約價合計約 +$938.7M，壓力集中在昨收上方。若價格脫離這一帶，要再看 740 附近的反應。</li><li><strong>兩種情境</strong>　若 QQQ 站穩 680 且 SOXX 回到昨高 142.29 上方，反彈擴散的證據會增加。若 QQQ 跌回 675.05 下方且 SPY 失守 734.12，先重查短線波動。這些位置供判讀，原模型的取消條件另列於交易計畫。</li></ul>
+<div class="chart-panel"><div id="dgex-SPY" class="plot" aria-label="SPY 12/30 到期，顯示昨收附近 21 個履約價，單位為百萬美元" role="group"></div><div class="chart-caption">SPY 12/30 到期，顯示昨收附近 21 個履約價，單位為百萬美元。實線標示昨收 736.27，虛線為反轉價 734.12。合計與反轉估計使用 157 份合約，符合範圍的合約共 246 份。</div></div>
+<div class="chart-panel"><div id="dgex-QQQ" class="plot" aria-label="QQQ 12/30 到期，顯示昨收附近 21 個履約價，單位為百萬美元" role="group"></div><div class="chart-caption">QQQ 12/30 到期，顯示昨收附近 21 個履約價，單位為百萬美元。實線標示昨收 674.72，虛線為反轉價 675.05。合計與反轉估計使用 167 份合約，符合範圍的合約共 228 份。</div></div>
+<h3>多到期日合計｜市場與熱門標的</h3>
+<div class="chart-panel"><div id="gexChart" class="plot" aria-label="以標的變動 1% 對應的美元 Delta 曝險表示，圖表單位為百萬美元" role="group"></div><div class="chart-caption">以標的變動 1% 對應的美元 Delta 曝險表示，圖表單位為百萬美元。正負號反映模型避險假設，無法單獨預測漲跌。</div></div>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，標的、淨 GEX"><table class="shipped"><thead><tr><th>標的</th><th class="num">淨 GEX</th><th class="num">Flip</th><th class="num">集中履約價</th><th class="num">平值隱含波動率</th><th>模型解讀</th></tr></thead><tbody><tr><td>SPY</td><td class="num positive">+$6,965.4M</td><td class="num">731.6</td><td class="num">740 / 745 / 750</td><td class="num">13.5%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr>
+<tr><td>QQQ</td><td class="num positive">+$1,661.7M</td><td class="num">671.1</td><td class="num">680 / 685 / 690</td><td class="num">18.8%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr>
+<tr><td>NVDA</td><td class="num positive">+$259.3M</td><td class="num">135.6</td><td class="num">143 / 145 / 155</td><td class="num">49.6%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr>
+<tr><td>ANT</td><td class="num positive">+$61.1M</td><td class="num">137.9</td><td class="num">160 / 165 / 170</td><td class="num">66.7%</td><td class="wrap">160 為第一主壓力</td></tr>
+<tr><td>NBIS</td><td class="num negative">−$4.0M</td><td class="num">93.8</td><td class="num">92 / 100 / 105</td><td class="num">92.6%</td><td class="wrap">負 GEX，方向性波動易放大</td></tr>
+<tr><td>MU</td><td class="num negative">−$206.2M</td><td class="num">739.7</td><td class="num">740 / 800 / 850</td><td class="num">58.1%</td><td class="wrap">負 GEX，方向性波動易放大</td></tr>
+<tr><td>SPCX</td><td class="num positive">+$258.9M</td><td class="num">146.8</td><td class="num">155 / 160 / 165</td><td class="num">43.2%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr>
+<tr><td>IREN</td><td class="num positive">+$1.3M</td><td class="num">13.4</td><td class="num">14.5 / 15 / 16</td><td class="num">107.7%</td><td class="wrap">14.5 為第一主壓力</td></tr>
+<tr><td>AVGO</td><td class="num positive">+$271.6M</td><td class="num">360.2</td><td class="num">400 / 405 / 420</td><td class="num">39.4%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr>
+<tr><td>AMZN</td><td class="num positive">+$847.3M</td><td class="num">240.3</td><td class="num">275 / 280 / 285</td><td class="num">28.5%</td><td class="wrap">高正 GEX，壓抑波動，爆發性較低</td></tr></tbody></table></div>
+<p class="lede">P1Research 假設做市商持有買權正 Gamma、賣權負 Gamma，對昨收上下 20% 的價格範圍估算變號位置。實際庫存不可見。今日到期鏈於 12/30 07:04 UTC 擷取，並非盤中即時重估。</p>
+<h3>波動率｜近月期貨低於次月</h3>
+<div class="chart-panel"><div id="termChart" class="plot" aria-label="P1Research 的 9 天、30 天及 3 個月波動率指數收盤值" role="group"></div><div class="chart-caption">P1Research 的 9 天、30 天及 3 個月波動率指數收盤值。12/29 依序為 13.08、15.55、18.45，VIX 與 VIX3M 比值 0.843，VVIX 為 81.00。</div></div>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，月度 VX 合約、到期日"><table class="shipped"><thead><tr><th>月度 VX 合約</th><th>到期日</th><th class="num">12/29 結算</th><th class="num">相對前月</th></tr></thead><tbody><tr><td>M1</td><td>2027-01-20</td><td class="num">18.0250</td><td class="num">—</td></tr>
+<tr><td>M2</td><td>2027-02-17</td><td class="num">19.0417</td><td class="num positive">+5.64%</td></tr>
+<tr><td>M3</td><td>2027-03-17</td><td class="num">19.5750</td><td class="num positive">+2.80%</td></tr>
+<tr><td>M4</td><td>2027-04-21</td><td class="num">20.2750</td><td class="num positive">+3.58%</td></tr></tbody></table></div>
+<p class="lede">依 <a href="https://www.cboe.com/markets/us/futures/market-statistics/settlement/futures/daily/">Cboe 每日結算</a>排除週合約。次月比近月高 5.64%，第三月比次月高 2.80%，12/29 結算時近端沒有倒掛。<a href="https://www.cboe.com/tradable-products/vix/">VIX 現貨</a>低於近月期貨，仍須留意紀要公布後曲線是否改變。</p>
+<h3>期貨部位｜資產管理人與槓桿基金方向相反</h3>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，合併合約、未平倉口數"><table class="shipped"><thead><tr><th>合併合約</th><th class="num">未平倉口數</th><th class="num">資管淨部位</th><th class="num">資管變化</th><th class="num">槓桿基金淨部位</th><th class="num">槓桿基金變化</th></tr></thead><tbody><tr><td>NASDAQ-100</td><td class="num">269,390</td><td class="num positive">+74,413</td><td class="num positive">+1,034</td><td class="num negative">−13,777</td><td class="num negative">−21,779</td></tr>
+<tr><td>S&amp;P 500</td><td class="num">1,887,380</td><td class="num positive">+901,921</td><td class="num positive">+8,643</td><td class="num negative">−374,616</td><td class="num negative">−217,055</td></tr></tbody></table></div>
+<p class="lede">P1Research 讀取 <a href="https://publicreporting.cftc.gov/Commitments-of-Traders/TFF-Futures-Only/gpe5-46if">CFTC 金融期貨部位資料</a>，回傳報表日期為 12/21、比較基期 12/16。淨部位按多單減空單，不含跨期部位。同期整體未平倉量縮減，不能把槓桿基金淨空變化直接解讀為今天盤前的賣單。</p>
+</section>
+<section id="earnings"><h2 data-i="11">事件與財報｜台北時間跨日閱讀</h2><hr class="rule">
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，台北日期與時間、美東時間"><table class="shipped"><thead><tr><th>台北日期與時間</th><th>美東時間</th><th>事件</th><th>觀察重點</th></tr></thead><tbody><tr><td>12/30 22:30</td><td>12/30 09:30</td><td><a href="https://www.nyse.com/trade/hours-calendars">美股開盤</a></td><td class="wrap">先查價格與成交是否同步。</td></tr>
+<tr><td>12/30 22:45</td><td>12/30 09:45</td><td>首 15 分鐘結束</td><td class="wrap">比較 QQQ、SOXX 與三檔條件股的開盤表現。</td></tr>
+<tr><td>12/31 03:00</td><td>12/30 14:00</td><td><a href="https://www.federalreserve.gov/newsevents/2026-december.htm">FOMC 會議紀要</a></td><td class="wrap">12/8–9 會議的紀錄。留意殖利率與科技股反應。</td></tr>
+<tr><td>12/31 05:00</td><td>12/30 16:00</td><td>美股收盤</td><td class="wrap">用收盤檢查趨勢停損線，結束本日計畫。</td></tr>
+<tr><td>2027/01/01</td><td>2027/01/01</td><td><a href="https://www.nyse.com/trade/hours-calendars">元旦休市</a></td><td class="wrap">美國現貨交易所休市。</td></tr></tbody></table></div>
+<p class="lede"><a href="https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/">路透盤前報導</a>提到 AI 相關股票回穩，市場仍關注資本支出回報與利率。本文個股盤前數字均取自 T1MCP。以下是 P1Research 在未來五個交易日窗口回傳的 12 項預估，日期都落在美東 12/30，未涵蓋所有上市公司。</p>
+<div class="tw" tabindex="0" aria-label="可左右捲動的表格，美東日期、公司代號"><table class="shipped"><thead><tr><th>美東日期</th><th>公司代號</th><th class="num">每股盈餘預估</th><th class="num">營收預估</th><th>備註</th></tr></thead><tbody><tr><td>2026-12-30</td><td><strong>CATPF</strong></td><td class="num negative">−0.03181</td><td class="num">—</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>CGLCF</strong></td><td class="num negative">−0.01408</td><td class="num">—</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>EGLXF</strong></td><td class="num negative">−0.00091</td><td class="num">$14.5M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>YRD</strong></td><td class="num">0.37980</td><td class="num">$237.4M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>ENGN</strong></td><td class="num negative">−0.48241</td><td class="num">—</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>UXIN</strong></td><td class="num">—</td><td class="num">$180.3M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>XBOTF</strong></td><td class="num negative">−0.00985</td><td class="num">$0.4M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>ASPU</strong></td><td class="num negative">−0.07600</td><td class="num">$16.6M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>BIGGQ</strong></td><td class="num negative">−2.46000</td><td class="num">$993.9M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>CHNXF</strong></td><td class="num negative">−0.01565</td><td class="num">—</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>CHRN</strong></td><td class="num negative">−0.11667</td><td class="num">$18.7M</td><td>財報前不追</td></tr>
+<tr><td>2026-12-30</td><td><strong>CNXU</strong></td><td class="num negative">−0.11000</td><td class="num">—</td><td>財報前不追</td></tr></tbody></table></div>
+<p class="lede">表中保留資料商的估計值與缺值，個別海外公司的申報幣別可能不同。僅作行事曆提醒，不以此推斷實際財報結果。</p>
+</section>
+<section id="conclusion"><h2 data-i="12">一句話結論</h2><hr class="rule">
+<ul class="highlights"><li><strong>模型結論</strong>　不是開盤買 3 檔：優先等待 QMCO、ZBRA、BWET 的盤中量價確認。沒有確認，就是不交易。</li></ul>
+</section><footer>市場資料截至 2026-12-29 收盤 · 僅供研究與風險規劃，不保證獲利。
+<p>P1Research 提供原生交易計畫、日線、財報、產業、選擇權及期貨部位。T1MCP 盤前快照截至台北 12/30 22:03:22。價格可能延遲。模型排除 4 檔報價無效或低於門檻的標的，未提供社群熱度增速百分位、垃圾貼文比例、252 日隱含波動率排名與證券主檔狀態。</p>
+<p><a href="#final_trades">回交易計畫</a>　·　<a href="/">← 返回文章列表</a></p></footer></div>
+<script>
+window.DATA={"rankings":[{"ticker":"QMCO","score":62,"status":"延續：2026-12-29 推薦後於 2026-12-29 突破 20.24，未破停損；確認後可做","mode":"STRIKE","tone":"good"},{"ticker":"UUUU","score":61.2,"status":"成熟趨勢，不追","mode":"CORE","tone":"muted"},{"ticker":"ONDS","score":60.2,"status":"成熟趨勢，不追","mode":"CORE","tone":"muted"},{"ticker":"ZBRA","score":59,"status":"確認後可做","mode":"STRIKE","tone":"good"},{"ticker":"BWET","score":58.6,"status":"確認後可做","mode":"STRIKE","tone":"good"}],"rotation":[[80,25,5008613648,"DEFENSE & DRONES"],[80,30,308668794,"SPORTS BETTING"],[75,45.8,6565744583,"POWER & GRID"],[71.4,42.9,2518234604,"AI SERVERS & HARDWARE"],[57.1,14.3,939860185,"NUCLEAR & SMR"],[57.1,28.6,3522623382,"FINTECH"],[55.6,33.3,6967351330,"ROBOTICS & INDUSTRIAL AUTOMATION"],[55.6,0,3278848310,"CRYPTO & DIGITAL ASSETS"],[45.5,27.3,34071253114,"AI PLATFORMS & INTERNET"],[44.4,22.2,5041127293,"AI CLOUD & DATA CENTERS"],[36,28,29173695787,"AI COMPUTE & SEMIS"],[35,17.5,12077717734,"HEALTHCARE & BIOTECH"],[30,20,4250426282,"GAMING & DIGITAL MEDIA"],[27.3,31.8,15723327464,"ENTERPRISE SOFTWARE & CYBERSECURITY"],[20,50,9608033119,"NETWORKING & INTERCONNECT"],[0,31.3,1891583495,"CHINA TECH"],[-4.8,9.5,12271680190,"SPACE & eVTOL"],[-20,40,27728459971,"MEMORY & STORAGE"],[-38.5,30.8,3415731031,"OPTICAL NETWORKING & PHOTONICS"],[-71.4,42.9,2596853999,"QUANTUM"],[-86.7,0,4571533762,"SEMI EQUIPMENT"],[-86.7,6.7,3259023197,"METALS & MINING"]],"social":[["NVDA",66,18,"blue"],["ANT",33,14,"muted"],["NBIS",32,12,"down"],["MU",28,15,"down"],["SPCX",26,14,"muted"],["IREN",23,8,"muted"],["AVGO",19,11,"muted"],["SPY",18,7,"good"]],"gex":[["SPY",6965.4],["QQQ",1661.7],["NVDA",259.3],["ANT",61.1],["NBIS",-4],["MU",-206.2],["SPCX",258.9],["IREN",1.3],["AVGO",271.6],["AMZN",847.3]],"pick_close":{"tickers":["QMCO","UUUU","ONDS","ZBRA","BWET"],"close_pct":[9.19,-6.3,0.81,-0.69,2.82]},"pick_path":{"times":["09:30","09:45","10:00","10:15","10:30","10:45","11:00","11:15","11:30","11:45","12:00","12:15","12:30","12:45","13:00","13:15","13:30","13:45","14:00","14:15","14:30","14:45","15:00","15:15","15:30","15:45"],"paths":{"QMCO":[4.99,6.94,13.04,12.15,9.44,9.09,9.14,9.04,8.79,8.6,7.02,6.99,7.46,7.07,9.07,8.2,8,8.45,8.15,8.01,7.81,7.91,7.86,8.51,9.54,9.24],"UUUU":[-0.28,-1.19,-1.75,-3.22,-3.43,-4.09,-4.83,-5.6,-4.76,-5.95,-5.25,-6.3,-5.88,-5.88,-6.02,-6.65,-7.12,-7,-7.49,-7.7,-7.91,-7.91,-6.93,-7.07,-6.86,-6.37],"ONDS":[4.96,4.35,6.28,5.47,3.63,2.63,1.64,1.17,1.32,0.91,0.81,1.11,0.71,-0.29,0.6,0.71,0.1,0.91,0.3,0.2,0.1,-0.1,0.3,0.77,1.11,0.81],"ZBRA":[0,-0.03,-0.88,-0.49,-0.44,-0.33,-0.36,-0.49,-0.86,-0.65,-0.72,-0.77,-0.72,-0.86,-0.8,-0.71,-1.09,-1.03,-0.83,-0.87,-0.87,-0.85,-0.77,-0.81,-0.98,-0.78],"BWET":[2.67,3.08,3.02,3.47,2.72,2.62,2.62,3.47,2.76,2.34,null,2.32,2.37,2.41,2.82,null,null,2.8,2.13,null,2.74,null,null,2.82,2.75,2.54]},"counts":{"times":26}},"pick_gex":[{"symbol":"QMCO","date":"2026-12-29","provisional":false,"spot":22.1,"net":46271.9,"flip":null,"call_wall":25,"put_wall":null,"expiries":["2027-01-15","2027-02-19"],"unit":1000000,"rows":[{"k":18,"n":0.001,"g":[0.00092,8e-05]},{"k":19,"n":0.000239,"g":[0.00022,0]},{"k":20,"n":0.00444,"g":[0.0044,7.2e-05]},{"k":21,"n":0.000778,"g":[0.00078,0]},{"k":22,"n":0.0203,"g":[0.02,0]},{"k":23,"n":0.00168,"g":[0.0016,4e-05]},{"k":24,"n":0.00186,"g":[0.0018,6.2e-05]},{"k":25,"n":0.0159,"g":[0.016,0.00041]}],"delta":[[[18,0.82],[19,0.74],[21,0.64],[22,0.57],[23,0.5],[24,0.43],[25,0.33]],[[18,0.76],[20,0.68],[21,0.64],[22,0.6],[23,0.56],[24,0.52],[25,0.47]]],"counts":{"rows":8,"expiries":2,"delta":14}},{"symbol":"UUUU","date":"2026-12-29","provisional":false,"spot":6.69,"net":387625,"flip":null,"call_wall":7,"put_wall":6.5,"expiries":["2026-12-31","2027-01-08","2027-01-15","2027-01-22","2027-01-29","2027-02-05","2027-02-19"],"unit":1000000,"rows":[{"k":5.5,"n":-0.0148,"g":[-0.0032,0.00087,0,-0.012,-0.00049,0,0]},{"k":6,"n":-0.0255,"g":[-0.025,0,-0.022,0,-0.0011,0,0.023]},{"k":6.5,"n":-0.0358,"g":[-0.0013,-0.033,-0.0082,0.0036,0.0038,0,0]},{"k":7,"n":0.336,"g":[0.25,0.01,0.054,0.0046,0.017,0,0.0053]},{"k":7.5,"n":0.0314,"g":[0.016,0.0026,0.0062,0.0025,0.0034,0.00059,0]},{"k":8,"n":0.0962,"g":[0.0078,0.0049,0.057,0.0035,0.0034,0.00037,0.019]}],"delta":[[[5.5,0.96],[6,0.87],[6.5,0.65],[7,0.3],[7.5,0.1],[8,0.07]],[[5.5,0.9],[6,0.78],[6.5,0.61],[7,0.41],[7.5,0.26],[8,0.14]],[[5.5,0.86],[6,0.74],[6.5,0.6],[7,0.45],[7.5,0.32],[8,0.21]],[[5.5,0.84],[6,0.73],[6.5,0.6],[7,0.47],[7.5,0.36],[8,0.24]],[[5.5,0.81],[6,0.72],[6.5,0.6],[7,0.49],[7.5,0.38],[8,0.32]],[[5.5,0.8],[6,0.71],[6.5,0.6],[7,0.5],[7.5,0.4],[8,0.33]],[[6,0.7],[7,0.52],[8,0.36]]],"counts":{"rows":6,"expiries":7,"delta":39}},{"symbol":"ONDS","date":"2026-12-29","provisional":false,"spot":4.98,"net":573223,"flip":null,"call_wall":5.5,"put_wall":4,"expiries":["2026-12-31","2027-01-08","2027-01-15","2027-01-22","2027-01-29","2027-02-05","2027-02-19"],"unit":1000000,"rows":[{"k":4,"n":-0.0365,"g":[-0.0034,-0.0036,-0.024,0,0.00071,0,-0.0055]},{"k":4.5,"n":-0.00993,"g":[-0.018,-0.0029,0.013,0.0029,-0.0052,0,0]},{"k":5,"n":0.28,"g":[0.054,0.035,0.14,0.0086,0.0052,0,0.04]},{"k":5.5,"n":0.34,"g":[0.21,0.042,0.07,0.007,0.014,0,0]}],"delta":[[[4,0.93],[5,0.5],[5.5,0.12]],[[4,0.95],[4.5,0.78],[5,0.52],[5.5,0.28]],[[4,0.88],[4.5,0.73],[5,0.54],[5.5,0.35]],[[4,0.86],[4.5,0.7],[5,0.54],[5.5,0.39]],[[4,0.84],[4.5,0.7],[5,0.56],[5.5,0.42]],[[4,0.85],[4.5,0.69],[5,0.56],[5.5,0.44]],[[4,0.8],[5,0.57]]],"counts":{"rows":4,"expiries":7,"delta":25}},{"symbol":"ZBRA","date":"2026-12-29","provisional":false,"spot":332.21,"net":-941568,"flip":null,"call_wall":360,"put_wall":270,"expiries":["2027-01-15","2027-02-19"],"unit":1000000,"rows":[{"k":270,"n":-0.514,"g":[-0.0014,-0.51]},{"k":290,"n":-0.205,"g":[-0.012,-0.19]},{"k":300,"n":-0.11,"g":[-0.023,-0.086]},{"k":310,"n":-0.349,"g":[-0.02,-0.33]},{"k":320,"n":-0.00331,"g":[-0.0083,0.005]},{"k":330,"n":0.0286,"g":[0.012,0.017]},{"k":340,"n":0.0433,"g":[0.047,-0.0033]},{"k":350,"n":0.00619,"g":[0.059,-0.053]},{"k":360,"n":0.128,"g":[0.13,-0.0045]},{"k":370,"n":0.0286,"g":[0.029,0]},{"k":380,"n":-0.00704,"g":[0.001,-0.0081]},{"k":390,"n":0.0132,"g":[0.0067,0.0065]}],"delta":[[[270,0.96],[300,0.91],[310,0.81],[320,0.7],[330,0.56],[340,0.4],[350,0.29],[360,0.13],[380,0.07],[390,0.06]],[[270,0.88],[290,0.8],[300,0.75],[310,0.69],[320,0.63],[330,0.56],[340,0.5],[350,0.43],[360,0.36],[370,0.3],[380,0.25],[390,0.2]]],"counts":{"rows":12,"expiries":2,"delta":22}},{"symbol":"BWET","date":"2026-12-29","provisional":false,"spot":770.1,"net":100981,"flip":null,"call_wall":830,"put_wall":700,"expiries":["2027-01-15","2027-02-19"],"unit":1000000,"rows":[{"k":620,"n":0.00237,"g":[0,0.0024]},{"k":625,"n":-0.00263,"g":[-0.0026,0]},{"k":635,"n":-0.00095,"g":[-0.00095,0]},{"k":640,"n":-0.000973,"g":[-0.00097,0]},{"k":645,"n":-0.00193,"g":[-0.0019,0]},{"k":650,"n":-0.00419,"g":[-0.0051,0.00092]},{"k":655,"n":-0.00327,"g":[-0.0033,0]},{"k":660,"n":-0.00113,"g":[-0.0011,0]},{"k":665,"n":-0.00111,"g":[-0.0011,0]},{"k":675,"n":0.00139,"g":[0.0014,0]},{"k":685,"n":-0.00394,"g":[-0.0039,0]},{"k":690,"n":0.00676,"g":[0.0068,0]},{"k":695,"n":-0.00275,"g":[-0.0027,0]},{"k":700,"n":-0.00647,"g":[-0.0065,0]},{"k":705,"n":-0.00288,"g":[-0.0029,0]},{"k":720,"n":0.0017,"g":[0.0017,0]},{"k":725,"n":0.0147,"g":[0.016,-0.00088]},{"k":740,"n":-0.00484,"g":[-0.0048,0]},{"k":750,"n":0.0208,"g":[0.016,0.0049]},{"k":755,"n":-0.00262,"g":[-0.0017,-0.00091]},{"k":760,"n":-0.00172,"g":[-0.0017,0]},{"k":765,"n":0.000233,"g":[0.00023,0]},{"k":770,"n":0.00169,"g":[0.0017,0]},{"k":775,"n":0.007,"g":[0.0019,0.0051]},{"k":780,"n":0.00191,"g":[0.0019,0]},{"k":790,"n":0.00566,"g":[0.0057,0]},{"k":800,"n":0.00917,"g":[0.0092,0]},{"k":810,"n":-0.00172,"g":[-0.0017,0]},{"k":820,"n":0.00723,"g":[0.0072,0]},{"k":830,"n":0.0289,"g":[0.029,0]},{"k":840,"n":0.0172,"g":[0.017,0]},{"k":850,"n":-0.00153,"g":[-0.0015,0]},{"k":870,"n":0.00274,"g":[0.0027,0]},{"k":880,"n":0.00139,"g":[0.0014,0]},{"k":890,"n":0.00259,"g":[0.0026,0]},{"k":900,"n":0.0121,"g":[0.012,0]}],"delta":[[[620,0.86],[645,0.82],[665,0.78],[685,0.73],[705,0.69],[725,0.63],[750,0.57],[765,0.52],[780,0.47],[800,0.4],[820,0.35],[840,0.29],[880,0.19],[900,0.16]],[[620,0.78],[650,0.73],[685,0.69],[720,0.63],[750,0.59],[775,0.53],[800,0.48],[820,0.43],[850,0.38],[870,0.34],[900,0.29]]],"counts":{"rows":36,"expiries":2,"delta":25}}],"pick_trend":[{"sym":"QMCO","dates":["2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-28","2026-12-29"],"closes":[34.005,33.47,31.07,29.18,30.425,27.51,26.52,23.86,21.605,18.48,18.31,18.99,17.62,16.98,17.62,18.69,20.25,20.72,20.77,18.27,16.73,17.67,16.77,13.69,14.47,16.99,16.3,16.87,16.63,15.34,14.12,14.35,13.96,13.87,11.48,13.66,12.38,12.09,13.36,13.93,13.79,13.81,13.96,13.8,13.79,14.76,15.47,15.71,15.14,15.28,15.31,15.94,18.71,19.1,20.37,18.9,19.57,20.86,20.24,22.1],"bands":[{"from":"2026-10-15","to":"2026-10-22","cycle":"Cycle3","label":"C3 Bear Entry","tone":"down"},{"from":"2026-10-22","to":"2026-12-10","cycle":"Cycle4","label":"C4 Downtrend","tone":"down"},{"from":"2026-12-10","to":"2026-12-17","cycle":"Cycle5","label":"C5 Bear End","tone":"muted"},{"from":"2026-12-17","to":"2026-12-28","cycle":"Cycle6","label":"C6 Bull Entry","tone":"blue"},{"from":"2026-12-28","to":"2026-12-29","cycle":"Cycle1","label":"C1 Uptrend","tone":"up"}],"levels":[{"name":"EMA20","value":17.86,"tone":"blue"},{"name":"EMA200","value":15.99,"tone":"blue"},{"name":"CE 停損","value":19.69,"tone":"down"},{"name":"Call Wall","value":25,"tone":"down"},{"name":"進場","value":22.1,"tone":"ink"}],"hidden_levels":[],"min":10.35,"max":35.14,"counts":{"dates":60,"closes":60}},{"sym":"UUUU","dates":["2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-28","2026-12-29"],"closes":[10.82,11.26,10.26,9.94,9.96,9.66,9.27,8.34,8.57,8.47,8.16,8.21,8.2,7.69,7.52,7.56,8.23,8.39,8.23,7.71,7.39,7.24,7.18,6.59,6.66,7.31,6.74,6.93,6.68,6.59,6.04,5.93,5.64,5.48,4.96,5.22,5.13,5.21,5.71,5.91,6.36,6.44,6.35,5.88,5.62,5.63,5.67,5.24,5.31,5.46,5.19,5.14,5.58,5.91,5.82,6.09,6.55,6.75,7.14,6.69],"bands":[{"from":"2026-10-05","to":"2026-12-23","cycle":"Cycle4","label":"C4 Downtrend","tone":"down"},{"from":"2026-12-23","to":"2026-12-28","cycle":"Cycle5","label":"C5 Bear End","tone":"muted"},{"from":"2026-12-28","to":"2026-12-29","cycle":"Cycle6","label":"C6 Bull Entry","tone":"blue"}],"levels":[{"name":"EMA20","value":6.13,"tone":"blue"},{"name":"EMA200","value":11.31,"tone":"blue"},{"name":"CE 停損","value":6.2,"tone":"down"},{"name":"Put Wall","value":6.5,"tone":"up"},{"name":"Call Wall","value":7,"tone":"down"}],"hidden_levels":[],"min":4.64,"max":11.63,"counts":{"dates":60,"closes":60}},{"sym":"ONDS","dates":["2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-28","2026-12-29"],"closes":[7.42,7.41,7.19,6.85,6.73,6.67,6.71,6.14,6.35,6.04,6.06,6.1,6.27,6.02,6.2,6.16,6.65,6.86,6.88,6.32,5.75,5.79,5.27,4.52,5.335,5.97,5.57,5.73,5.32,5.16,4.71,4.39,4.42,4.23,3.76,4.03,3.89,3.9,4.1,4.08,4.31,4.36,4.45,4.34,4.07,3.95,4.12,4.11,4,3.72,3.63,3.73,4.22,4.68,5.15,4.71,4.7,5.17,4.94,4.98],"bands":[{"from":"2026-10-05","to":"2026-12-21","cycle":"Cycle4","label":"C4 Downtrend","tone":"down"},{"from":"2026-12-21","to":"2026-12-28","cycle":"Cycle5","label":"C5 Bear End","tone":"muted"},{"from":"2026-12-28","to":"2026-12-29","cycle":"Cycle6","label":"C6 Bull Entry","tone":"blue"}],"levels":[{"name":"EMA20","value":4.57,"tone":"blue"},{"name":"EMA200","value":6.84,"tone":"blue"},{"name":"CE 停損","value":4.62,"tone":"down"},{"name":"Put Wall","value":4,"tone":"up"},{"name":"Call Wall","value":5.5,"tone":"down"}],"hidden_levels":[],"min":3.44,"max":7.61,"counts":{"dates":60,"closes":60}},{"sym":"ZBRA","dates":["2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-28","2026-12-29"],"closes":[375.66,385.78,386.05,382.14,387.18,388.12,386.57,376.88,377.51,369.01,375.77,384.08,391,384.16,386.45,384.15,381.67,384.7,377.38,361.26,361.13,329.5,332.44,321.64,322.02,326.71,321.38,327.44,317.83,324,320.13,312.21,319.61,312.51,301.53,320.22,314.97,318.37,331.5,329.66,330.95,329.44,328.89,332.15,325.83,325.84,323.63,305.84,307.62,304.14,301.74,310.65,323.18,328.8,327.53,322.39,324.69,325.92,334.51,332.21],"bands":[{"from":"2026-10-30","to":"2026-11-03","cycle":"Cycle2","label":"C2 Bull End","tone":"muted"},{"from":"2026-11-03","to":"2026-11-06","cycle":"Cycle3","label":"C3 Bear Entry","tone":"down"},{"from":"2026-11-06","to":"2026-12-21","cycle":"Cycle4","label":"C4 Downtrend","tone":"down"},{"from":"2026-12-21","to":"2026-12-29","cycle":"Cycle5","label":"C5 Bear End","tone":"muted"},{"from":"2026-12-29","to":"2026-12-29","cycle":"Cycle6","label":"C6 Bull Entry","tone":"blue"}],"levels":[{"name":"EMA20","value":324.2,"tone":"blue"},{"name":"EMA200","value":313.55,"tone":"blue"},{"name":"CE 停損","value":318.36,"tone":"down"},{"name":"Put Wall","value":270,"tone":"up"},{"name":"Call Wall","value":360,"tone":"down"},{"name":"進場","value":332.21,"tone":"ink"}],"hidden_levels":[],"min":263.95,"max":397.05,"counts":{"dates":60,"closes":60}},{"sym":"BWET","dates":["2026-10-05","2026-10-06","2026-10-07","2026-10-08","2026-10-09","2026-10-12","2026-10-13","2026-10-14","2026-10-15","2026-10-16","2026-10-19","2026-10-20","2026-10-21","2026-10-22","2026-10-23","2026-10-26","2026-10-27","2026-10-28","2026-10-29","2026-10-30","2026-11-02","2026-11-03","2026-11-04","2026-11-05","2026-11-06","2026-11-09","2026-11-10","2026-11-11","2026-11-12","2026-11-13","2026-11-16","2026-11-17","2026-11-18","2026-11-19","2026-11-20","2026-11-23","2026-11-24","2026-11-25","2026-11-27","2026-11-30","2026-12-01","2026-12-02","2026-12-03","2026-12-04","2026-12-07","2026-12-08","2026-12-09","2026-12-10","2026-12-11","2026-12-14","2026-12-15","2026-12-16","2026-12-17","2026-12-18","2026-12-21","2026-12-22","2026-12-23","2026-12-24","2026-12-28","2026-12-29"],"closes":[890,949.5,960,1012.75,998.3,1010,999,997.66,907.84,898.97,871.34,801.2,799.96,895.91,896.61,933.789,896,898.92,949.43,968.92,912.6,835,691.601,669.89,676.5,583.03,535.92,543.33,582.06,618.68,638.41,647.86,721.2,740.29,745.77,760.03,818.41,827.15,839.8,846.81,858.83,838.2,829,826,830,820.55,794.93,800,694.62,550.21,563,629,624.959,645,658.74,718.76,725.32,770.45,749.01,770.1],"bands":[{"from":"2026-12-11","to":"2026-12-14","cycle":"Cycle2","label":"C2 Bull End","tone":"muted"},{"from":"2026-12-14","to":"2026-12-15","cycle":"Cycle3","label":"C3 Bear Entry","tone":"down"},{"from":"2026-12-15","to":"2026-12-28","cycle":"Cycle4","label":"C4 Downtrend","tone":"down"},{"from":"2026-12-28","to":"2026-12-29","cycle":"Cycle5","label":"C5 Bear End","tone":"muted"},{"from":"2026-12-29","to":"2026-12-29","cycle":"Cycle6","label":"C6 Bull Entry","tone":"blue"}],"levels":[{"name":"EMA20","value":725.05,"tone":"blue"},{"name":"EMA200","value":504.03,"tone":"blue"},{"name":"CE 停損","value":735.63,"tone":"down"},{"name":"Put Wall","value":700,"tone":"up"},{"name":"Call Wall","value":830,"tone":"down"},{"name":"進場","value":770.1,"tone":"ink"}],"hidden_levels":[],"min":478.59,"max":1038.19,"counts":{"dates":60,"closes":60}}],"week":{"times":["12/22","12/23","12/24","12/28","12/29"],"series":{"SPY":[0.0,0.788,1.582,1.356,1.039],"QQQ":[0.0,1.206,1.741,1.417,0.826],"SOXX":[0.0,1.792,0.818,1.422,-0.455],"DRAM":[0.0,1.59,0.298,-0.696,-3.18]}},"term":{"times":["12/22","12/23","12/24","12/28","12/29"],"series":{"VIX9D":[15,12.75,11.71,13.37,13.08],"VIX":[17.35,15.68,14.82,15.43,15.55],"VIX3M":[20.13,19.16,18.71,18.25,18.45]}},"daily_oi":[{"sym":"SPY","spot":736.27,"flip":734.116,"min":725.5,"max":746.5,"rows":[[726,-8.2368],[727,-10.0362],[728,-10.766],[729,-68.4869],[730,-83.7973],[731,-32.8433],[732,-97.6561],[733,-42.2563],[734,-64.2205],[735,-84.6052],[736,59.6527],[737,457.5594],[738,481.1209],[739,242.1],[740,277.8558],[741,293.3882],[742,83.9945],[743,83.5551],[744,20.3995],[745,73.1103],[746,42.3075]]},{"sym":"QQQ","spot":674.72,"flip":675.05,"min":664.5,"max":685.5,"rows":[[665,-11.2004],[666,-2.2685],[667,-4.1305],[668,-13.8503],[669,-19.4429],[670,-23.0596],[671,-22.2657],[672,-20.6252],[673,-18.8258],[674,-12.6299],[675,-29.7728],[676,65.6665],[677,103.4995],[678,28.649],[679,38.5118],[680,197.6621],[681,21.8903],[682,16.2821],[683,21.1518],[684,7.5069],[685,19.3379]]}],"breadth":[["TSM",2.248,"$350.29"],["COHR",1.279,"$251.37"],["AVGO",1.224,"$402.85"],["SOXX",1.086,"$141.49"],["LITE",1.059,"$633.57"],["MU",0.992,"$719.41"],["NVDA",0.842,"$141.29"],["TSLA",0.694,"$386.91"],["QQQ",0.506,"$678.14"],["AMZN",0.332,"$274.90"],["SPY",0.14,"$737.30"],["IWM",0.138,"$266.95"],["GOOGL",0.102,"$285.84"],["MSFT",0.1,"$462.30"],["AAPL",-0.146,"$342.90"],["META",-0.213,"$720.53"],["DRAM",-0.462,"$38.79"]]};
+{
+/* Local implementation of the chart interface used by the trading brief. */
+const palette=['#2e6696','#bc6937','#188671','#885484','#666d67'];
+const T={series:palette,ink:'#183c3e',up:'#257c64',good:'#257c64',down:'#b94c38',critical:'#b94c38',muted:'#566766',rule:'#b9cac1',fmt:n=>n.toLocaleString('en-US'),signed:n=>(n>0?'+':'')+Number(n.toFixed(3)),si:n=>'$'+(n/1e9).toFixed(2)+'B'};
+const NS='http://www.w3.org/2000/svg';
+function svgEl(el,tag,attrs={},value){
+  const e=document.createElementNS(NS,tag); if(attrs.fill==='transparent'){attrs.fill='none';attrs['pointer-events']='all'}
+  Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));
+  if(value!=null)e.textContent=value;
+  el.appendChild(e);return e
+}
+const profiles=new Map();
+function draw(el,id,opt,active){
+  const w=Math.max(255,el.clientWidth),h=el.clientHeight,small=w<550;
+  const card=document.createDocumentFragment();
+  const svg=svgEl(card,'svg',{viewBox:[0,0,w,h].join(' '),width:w,height:h});
+  const tip=document.createElement('span');
+  tip.className='tip';tip.hidden=true;card.appendChild(tip);
+  const label=(x,y,value,anchor='middle',color=T.muted,size=11,weight=450)=>svgEl(svg,'text',{x,y,'text-anchor':anchor,'font-size':size,'font-weight':weight,fill:color},value);
+  const box=(x,y,width,height,fill,rx=0)=>svgEl(svg,'rect',{x,y,width,height,fill,rx});
+  const line=(x1,y1,x2,y2,stroke=T.rule,dashed='',strokeWidth=1)=>svgEl(svg,'line',{x1,y1,x2,y2,stroke,'stroke-dasharray':dashed,'stroke-width':strokeWidth});
+  function hover(node,msg){
+    const title=String(msg).replaceAll('<br>',' · ');
+    svgEl(node,'title',{},title);
+    function show(e){
+      tip.textContent=title;tip.hidden=false;
+      const b=el.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;
+      tip.style.left=Math.max(1,Math.min(w-tip.offsetWidth-2,x+12))+'px';
+      tip.style.top=Math.max(1,y<52?y+16:y-tip.offsetHeight-10)+'px';
+    }
+    node.addEventListener('pointermove',show);
+    node.addEventListener('pointerdown',show);
+    node.addEventListener('pointerleave',()=>tip.hidden=true);
+    return node
+  }
+  const ser=opt.series[0],ranks=id==='rankChart',path=['weekChart','termChart','pickPathChart'].includes(id),trend=id.startsWith('ptrend-'),strike=/^[pd]gex-/.test(id),bubble=id==='rotationChart',social=id==='socialChart',big=id==='gexChart';
+  const L=small?(big?46:39):58,R=w-(trend?(small?67:104):bubble?27:small?15:24),top=path?(small?(id==='pickPathChart'?95:75):70):social||big?48:32,bottom=h-(social||big||id==='breadthChart'?64:bubble?47:strike?48:34);
+  const bw=R-L,bh=bottom-top;
+  const tick=(n,k=2)=>parseFloat(n.toFixed(k)).toLocaleString('en-US',{maximumFractionDigits:k}).replace('-','−');
+  if(ranks){
+    const end=Math.max(...ser.data.map(v=>v.value)),dy=(h-34)/ser.data.length;
+    label(5,14,'模型相對分數','start');
+    ser.data.forEach((d,i)=>{
+      const name=opt.yAxis.data[i],y=26+dy*(i+.5),width=(w-117)*d.value/end;
+      label(49,y+4,name,'end',T.ink,12,650);
+      box(58,y-11,w-117,22,'#edf3f2',2);
+      hover(box(58,y-11,width,22,d.itemStyle.color,2),name+' · '+d.value+' 分 · '+window.DATA.rankings[i].status);
+      label(64+width,y+4,d.value.toFixed(1),'start',T.ink,12,620)
+    });
+  }else{
+    const series=path||trend?opt.series.flatMap(v=>v.data):bubble?[0,100]:ser.data.map(v=>strike?v.value[1]:v.value);
+    const a=id==="termChart"?Math.min(...series)-1:Math.min(0,...series),b=Math.max(0,...series),unit=(b-a||1)/4;
+    const scale=10**Math.floor(Math.log10(unit)),step=scale*[1,1.5,2,2.5,3,4,5,6,8,10].find(v=>v>=unit/scale);
+    const lo=opt.yAxis.min??Math.floor(a/step)*step,hi=opt.yAxis.max??Math.ceil(b/step)*step;
+    const num=trend?4:bubble?5:Math.round((hi-lo)/step);
+    const Y=n=>bottom-bh*(n-lo)/(hi-lo);
+    const X=n=>L+bw*(n-opt.xAxis.min)/(opt.xAxis.max-opt.xAxis.min);
+    const unitText=id==='weekChart'?'相對 12/22（%）':id==='termChart'?'波動率（%）':path?'相對 12/28（%）':trend?'收盤價（美元）':bubble?'新觸發密度（%）':strike||big?'GEX（百萬美元）':social?'X 提及次數':'漲跌幅（%）';
+    label(L-4,top-(social||big?28:12),unitText,'start');
+    for(let i=0;i<=num;i++){
+      const v=lo+(hi-lo)*i/num;
+      line(L,Y(v),R,Y(v),Math.abs(v)<1e-8?'#859e95':'#e3ebe7');
+      label(L-7,Y(v)+4,tick(v,trend?(hi-lo<10?2:0):3),'end',T.muted,small?10:11)
+    }
+    if(path||trend){
+      const keys=opt.xAxis.data,x=i=>L+bw*i/(keys.length-1),ct=Math.min(keys.length,small?(trend?3:5):8);
+      for(let j=0;j<ct;j++){
+        const n=Math.round((keys.length-1)*j/(ct-1));
+        label(x(n),bottom+19,trend?keys[n].slice(5):keys[n],n===0?'start':n===keys.length-1?'end':'middle')
+      }
+      if(trend){
+        ser.markArea.data.forEach(([s,e])=>{
+          const x1=x(keys.indexOf(s.xAxis)),x2=x(keys.indexOf(e.xAxis));
+          box(x1,top,x2-x1,bh,s.itemStyle.color).setAttribute('opacity',.12);
+          if(x2-x1>25)label(x2-3,top+23,x2-x1>105?s.name:s.name.slice(0,2),'end',s.itemStyle.color,10,650)
+        });
+        let last=top-15;
+        [...ser.markLine.data].sort((p,q)=>q.yAxis-p.yAxis).forEach((r,index,all)=>{
+          const value=r.yAxis,c=r.lineStyle.color,y=Y(value),yy=Math.min(bottom-(all.length-index-1)*(small?26:16),Math.max(y,last+(small?26:16)));
+          line(L,y,R-5,y,c,'5 4');line(R-5,y,R+2,yy,c,'',.65);
+          if(small){
+            label(R+5,yy-2,r.label.formatter.split(' ').slice(0,-1).join(' '),'start',c,10,600);
+            label(R+5,yy+9,tick(value),'start',c,10);
+          }else label(R+5,yy+3,r.label.formatter,'start',c,10,600);
+          last=yy
+        });
+      }
+      opt.series.forEach((s,i)=>{
+        const c=id==='pickPathChart'?[T.series[0],T.series[1],T.good,T.series[3],T.muted,T.ink,T.down][i]:s.lineStyle.color;
+        if(path){
+          const nc=small?3:5,tx=5+i%nc*(w-10)/nc,ty=13+Math.floor(i/nc)*20;
+          const btn=svgEl(svg,'g',{tabindex:'0',role:'button','aria-label':s.name,'aria-pressed':!active.has(i),cursor:'pointer',opacity:active.has(i)?.36:1});
+          svgEl(btn,'rect',{x:tx,y:ty-10,width:(w-10)/nc-2,height:19,fill:'transparent'});
+          svgEl(btn,'line',{x1:tx,y1:ty,x2:tx+16,y2:ty,stroke:c,'stroke-width':3});
+          svgEl(btn,'text',{x:tx+20,y:ty+4,fill:c,'font-size':12,'font-weight':650},s.name);
+          const toggle=()=>{if(active.has(i))active.delete(i);else if(active.size<opt.series.length-1)active.add(i);else active.clear();draw(el,id,opt,active);el.querySelectorAll('[role=button]')[i].focus({preventScroll:true})};
+          btn.addEventListener('click',toggle);
+          btn.addEventListener('keydown',ev=>{if(['Enter',' '].includes(ev.key)){ev.preventDefault();toggle()}});
+        }
+        if(active.has(i))return;
+        const points=s.data.map((v,j)=>v==null?null:x(j)+','+Y(v)),lines=[];
+        let group=[];points.forEach((point,j)=>{if(point==null){if(group.length)lines.push(group);group=[]}else{group.push(point);if(path&&keys.length<8)svgEl(svg,'circle',{cx:x(j),cy:Y(s.data[j]),r:3.5,fill:c})}});
+        if(group.length)lines.push(group);lines.forEach(pts=>{if(pts.length===1){const [cx,cy]=pts[0].split(',');svgEl(svg,'circle',{cx,cy,r:2.4,fill:c})}
+        svgEl(svg,'polyline',{points:pts.join(' '),fill:'none',stroke:c,'stroke-width':2.1,'stroke-linejoin':'round','stroke-linecap':'round'})});
+      });
+      const dx=bw/(keys.length-1);
+      keys.forEach((key,i)=>{
+        const rows=opt.series.map((s,j)=>active.has(j)?null:s.name+' '+(path?(s.data[i]==null?'—':T.signed(s.data[i])+'%'):'$'+tick(s.data[i]))).filter(Boolean);
+        const col=hover(box(i?x(i)-dx/2:L,top,i&&i<keys.length-1?dx:dx/2,bh,'transparent'),key+' · '+rows.join(' · '));
+        col.setAttribute('class','cursor');
+      })
+    }else if(bubble){
+      for(const v of [-100,-50,0,50,100])label(X(v),bottom+16,tick(v));
+      line(X(0),top,X(0),bottom,T.series[0],'4 5');
+      line(L,Y(40),R,Y(40),T.series[0],'4 5');
+      label(L+bw/2,h-6,'趨勢強度');
+      [...ser.data].sort((u,v)=>v[2]-u[2]).forEach(v=>{
+        const color=ser.itemStyle.color({value:v}),radius=ser.symbolSize(v)*(small?.28:.42);
+        const circle=svgEl(svg,'circle',{cx:X(v[0]),cy:Y(v[1]),r:radius,fill:color,'fill-opacity':.72,stroke:'#fff','stroke-width':1});
+        hover(circle,v[3]+' · 強度 '+tick(v[0],1)+' · 觸發 '+v[1]+'% · '+T.si(v[2]));
+        if(!small&&['POWER & GRID','NETWORKING & INTERCONNECT','MEMORY & STORAGE','METALS & MINING','QUANTUM'].includes(v[3])){
+          const right=v[0]>30;
+          label(X(v[0]),Y(v[1])-radius-8,({'POWER & GRID':'電網','NETWORKING & INTERCONNECT':'網路互連','MEMORY & STORAGE':'記憶體','METALS & MINING':'金屬與礦業','QUANTUM':'量子科技'})[v[3]],'middle',T.ink,11,620).setAttribute('pointer-events','none')
+        }
+      })
+    }else if(strike){
+      const xstep=small?4:6;
+      for(let i=0;i<=xstep;i++){
+        const q=opt.xAxis.min+.5+Math.round(i*(opt.xAxis.max-opt.xAxis.min-1)/xstep);
+        label(X(q),bottom+18,tick(q,opt.xAxis.max-opt.xAxis.min<10?2:0),i===0?'start':i===xstep?'end':'middle')
+      }
+      label(L+bw/2,h-7,id.slice(5)+' 履約價（美元）');
+      const marks=ser.data;
+      marks.forEach(({value:[p,v],itemStyle},i)=>{
+        const x=X(p),y=Y(v);
+        const gap=Math.min(i?x-X(marks[i-1].value[0]):15,i<marks.length-1?X(marks[i+1].value[0])-x:15);
+        const width=Math.max(1,Math.min(8,gap*.8));
+        if(v)box(x-width/2,Math.min(Y(0),y),Math.max(1,width),Math.max(.65,Math.abs(Y(0)-y)),itemStyle.color);
+        const x0=i?(x+X(marks[i-1].value[0]))/2:L,x1=i<marks.length-1?(x+X(marks[i+1].value[0]))/2:R;
+        hover(box(x0,top,x1-x0,bh,'transparent'),'履約價 $'+tick(p)+' · '+T.signed(v)+'M').setAttribute('class','cursor')
+      });
+      const spot=ser.markLine.data[0].xAxis,flip=ser.markLine.data[1]?.xAxis;
+      if(flip!=null){line(X(flip),top,X(flip),bottom,T.critical,'4 4',1.3).setAttribute('pointer-events','none');label(X(flip),bottom-4,'Flip','middle',T.critical,10,700)}
+      line(X(spot),top,X(spot),bottom,T.ink,'',1.3).setAttribute('pointer-events','none');
+      label(R,top-12,'前收 '+tick(spot),'end',T.ink,11,640);
+    }else{
+      const dx=bw/ser.data.length,bar=Math.min(ser.barMaxWidth,dx*.65);
+      ser.data.forEach(({value:v,itemStyle},i)=>{
+        const x=L+dx*(i+.5),y=Y(v),key=opt.xAxis.data[i];
+        const msg=id==='breadthChart'?key+' · '+window.DATA.breadth[i][2]+' · '+T.signed(v)+'%':social?key+' · '+v+' 則 · '+window.DATA.social[i][2]+' 個帳號':key+' · '+T.signed(v)+(big?'M':'%');
+        hover(box(x-bar/2,Math.min(y,Y(0)),bar,Math.max(1,Math.abs(Y(0)-y)),itemStyle.color,1),msg);
+        const yy=bottom+16,tilt=social||big||id==='breadthChart';
+        const t=label(x,yy,key,tilt?'end':'middle',T.ink,small?(ser.data.length>14?9:10):11);
+        if(tilt)t.setAttribute('transform','rotate('+((small&&ser.data.length>14)?-65:-42)+' '+x+' '+yy+')');
+        if(!(small&&(big||id==='breadthChart'||ser.data.length>7)))label(x,y+(v<0?12:-5),tick(v,big?1:2),'middle',T.ink,small?10:11,600)
+      });
+    }
+  }
+  el.replaceChildren(card)
+}
+T.init=(id,opt)=>{
+  const el=document.getElementById(id),active=new Set();
+  const render=()=>draw(el,id,opt,active);
+  profiles.set(id,render);
+  render()
+};
+let timer;
+window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>profiles.forEach(f=>f()),95)});
+window.addEventListener('beforeprint',()=>profiles.forEach(f=>f()));
+window.addEventListener('afterprint',()=>profiles.forEach(f=>f()));
+
+
+T.paged=(query,{size,placeholder})=>{
+ const t=document.querySelector(query),box=t.parentElement,nav=document.createElement('div');
+ nav.className='toolbar';
+ const search=document.createElement('input'),count=document.createElement('span'),prev=document.createElement('button'),next=document.createElement('button');
+ search.type='search';search.setAttribute('aria-label',placeholder);search.placeholder=placeholder;search.autocomplete='off';count.setAttribute('aria-live','polite');
+ prev.textContent='上一頁';next.textContent='下一頁';
+ nav.append(search,count);if(t.tBodies[0].rows.length>size)nav.append(prev,next);
+ box.before(nav);
+ const rows=Array.from(t.tBodies[0].rows);let p=0;
+ const apply=()=>{
+  const q=search.value.trim().toUpperCase();
+  const found=rows.filter(r=>r.textContent.toUpperCase().includes(q)),pages=Math.max(1,Math.ceil(found.length/size));
+  p=Math.min(p,pages-1);
+  const display=new Set(found.slice(p*size,p*size+size));
+  rows.forEach(r=>r.hidden=!display.has(r));prev.disabled=p===0;next.disabled=p+1>=pages;
+  count.textContent=found.length+' 筆'+(pages>1?'　'+(p+1)+' / '+pages+' 頁':'');box.scrollLeft=0
+ };
+ prev.onclick=()=>{p--;apply()};next.onclick=()=>{p++;apply()};
+ search.oninput=()=>{p=0;apply()};apply()
+};
+function GexChart(id,g){
+ const root=document.getElementById(id);root.className='expiryBox';
+ const bar=document.createElement('div'),area=document.createElement('div'),tip=document.createElement('span');
+ area.className='plot expirySvg';tip.className='tip';tip.hidden=true;
+ bar.className='expiryKeys';root.append(bar,area);
+ const colors=['#216f63','#bd6d35','#436d9a','#82456b','#768143','#b24842','#41505d'];
+ let only=null;
+ const btns=['全部',...g.expiries].map((s,i)=>{
+  const btn=document.createElement('button');
+  btn.textContent=s;btn.style.setProperty('--series',i===0?T.ink:colors[i-1]);
+  btn.onclick=()=>{only=i===0||only===i-1?null:i-1;paint()};bar.append(btn);return btn
+ });
+ function paint(){
+  btns.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===0?only==null:only==null||only===i-1)));
+  area.replaceChildren();area.append(tip);tip.hidden=true;
+  const w=area.clientWidth,h=area.clientHeight,small=w<530;
+  const svg=svgEl(area,'svg',{viewBox:'0 0 '+w+' '+h,width:w,height:h,role:'img','aria-label':g.symbol+' 各到期日的 Gamma 與 Delta 分布'});
+  const label=(x,y,s,a='middle',c=T.muted,n=11)=>svgEl(svg,'text',{x,y,'text-anchor':a,fill:c,'font-size':n},s);
+  const line=(x1,y1,x2,y2,c,dash='')=>svgEl(svg,'line',{x1,y1,x2,y2,stroke:c,'stroke-dasharray':dash});
+  const k=g.rows.map(r=>r.k),lo=k[0],hi=k[k.length-1],top=50,bot=h-34;
+  const x0=small?39:51,part=(w-x0-6)*.225,gap=small?6:18,left=x0+part+gap,right=w-part-gap-6,center=(left+right)/2;
+  const Y=v=>bot-(v-lo)*(bot-top)/(hi-lo),include=i=>only==null||only===i;
+  const stacked=(row,q)=>row.g.reduce((v,n,i)=>v+(include(i)&&q*n>0?Math.abs(n):0),0);
+  const dmax=Math.max(.0000001,...g.rows.flatMap(r=>[stacked(r,1),stacked(r,-1)])),unit=(right-left-4)/2/dmax;
+  const money=v=>Math.abs(v)<.001?(v*1e6).toFixed(0)+'元':(v*1e3).toFixed(1)+'k';
+  const labelFont=small?10:12;
+  label(x0+part/2,18,'Put |Δ|','middle',T.ink,labelFont);
+  label(center,18,'GEX（美元）','middle',T.ink,labelFont);
+  label(w-part/2-6,18,'Call Δ','middle',T.ink,labelFont);
+  label(left,35,'−'+money(dmax),'start',T.muted,10);label(right,35,'+'+money(dmax),'end',T.muted,10);
+  label(x0,35,'1','start');label(x0+part-4,35,'0','end');label(right+gap+4,35,'0','start');label(w-6,35,'1','end');
+  const gapK=Math.min(...k.slice(1).map((v,i)=>Math.abs(Y(v)-Y(k[i]))));
+  let last=Infinity;
+  k.forEach(v=>{const y=Y(v);if(last-y>15){label(x0-5,y+3,v,'end',T.muted,10);line(x0,y,w-6,y,'#e1ebe5');last=y}});
+  line(center,top-6,center,bot+8,'#81928c');
+  line(left,top-6,left,bot+8,T.rule);line(right,top-6,right,bot+8,T.rule);
+  g.delta.forEach((vals,i)=>{
+   if(!include(i))return;
+   const pts=vals.filter(a=>a[0]>=lo&&a[0]<=hi);
+   const path=(fun)=>{const points=pts.map(([v,d])=>fun(d)+','+Y(v)).join(' ');if(points)svgEl(svg,'polyline',{points,stroke:colors[i],fill:'none','stroke-width':1.9,'stroke-linecap':'round'})};
+   path(d=>x0+part*d);path(d=>right+gap+part*d)
+  });
+  const bh=Math.max(2,Math.min(15,gapK*.66));
+  g.rows.forEach((r,j)=>{
+   const y=Y(r.k);
+   let neg=center,pos=center;
+   r.g.forEach((v,i)=>{
+    if(!v||!include(i))return;
+    const wide=Math.abs(v*unit),x=v<0?neg-wide:pos;
+    svgEl(svg,'rect',{x,y:y-bh/2,width:wide,height:bh,fill:colors[i],rx:.7});if(v<0)neg-=wide;else pos+=wide
+   });
+   const ya=j<k.length-1?(y+Y(k[j+1]))/2:top-7,yb=j?(y+Y(k[j-1]))/2:bot+7;
+   const touch=svgEl(svg,'rect',{x:0,y:ya,width:w,height:yb-ya,fill:'transparent',class:'cursor'});
+   const msg='履約價 '+r.k+' · '+(only===null?'淨額':g.expiries[only])+' '+Math.round((only===null?r.n:r.g[only])*g.unit).toLocaleString('en-US')+' 美元';
+   svgEl(touch,'title',{},msg);
+   const show=e=>{tip.textContent=msg;tip.hidden=false;tip.style.top=(y>80?y-53:y+14)+'px';tip.style.left=Math.max(0,(w-tip.offsetWidth)/2)+'px'};
+   touch.onpointermove=touch.onpointerdown=show;touch.onpointerleave=()=>tip.hidden=true
+  });
+  line(x0,Y(g.spot),w-6,Y(g.spot),T.ink,'4 4').setAttribute('pointer-events','none');
+  label(w/2,h-6,'收盤 '+g.spot+' 美元  ·  虛線標示','middle',T.ink,11)
+ }
+ profiles.set(id,paint);paint()
+}
+
+const D = window.DATA;
+const TONE={good:T.good,down:T.down,blue:T.series[0],warn:T.series[1]||T.critical,muted:T.muted};
+T.init('rankChart',{grid:{left:70,right:30,top:20,bottom:35},xAxis:{type:'value',name:'relative score'},yAxis:{type:'category',inverse:true,data:D.rankings.map(x=>x.ticker)},tooltip:{trigger:'axis',axisPointer:{type:'shadow'},formatter:p=>p[0].name+'<br>Score '+p[0].value+'<br>'+D.rankings[p[0].dataIndex].status},series:[{type:'bar',barWidth:22,data:D.rankings.map(x=>({value:x.score,itemStyle:{color:TONE[x.tone]}})),label:{show:true,position:'right',formatter:p=>D.rankings[p.dataIndex].mode,color:T.muted,fontSize:11}}]});
+T.init('pickCloseChart',{grid:{left:56,right:20,top:24,bottom:30},xAxis:{type:'category',data:D.pick_close.tickers},yAxis:{type:'value',name:'%'},tooltip:{trigger:'axis',valueFormatter:v=>T.signed(v)+'%'},series:[{name:'收盤',type:'bar',barMaxWidth:28,data:D.pick_close.close_pct.map(v=>({value:v,itemStyle:{color:v>=0?T.up:T.down}}))}]});
+const PATH_COLORS=[T.series[0],T.series[1]||T.critical,T.series[2]||T.good,T.series[3]||T.ink,T.muted];T.init('pickPathChart',{grid:{left:50,right:20,top:40,bottom:40},legend:{top:0},xAxis:{type:'category',data:D.pick_path.times},yAxis:{type:'value',name:'% vs 昨收'},tooltip:{trigger:'axis',valueFormatter:v=>v==null?'—':T.signed(v)+'%'},series:Object.keys(D.pick_path.paths).map((s,i)=>({name:s,type:'line',showSymbol:false,connectNulls:true,data:D.pick_path.paths[s],lineStyle:{width:2,color:PATH_COLORS[i]},itemStyle:{color:PATH_COLORS[i]},markLine:i===0?{silent:true,symbol:'none',data:[{yAxis:0}],lineStyle:{color:T.rule},label:{show:false}}:undefined}))});
+const BT={up:T.good,blue:T.series[0],down:T.down,muted:T.muted,ink:T.ink};D.pick_trend.forEach(g=>{T.init('ptrend-'+g.sym,{grid:{left:56,right:96,top:28,bottom:36},xAxis:{type:'category',data:g.dates,axisLabel:{formatter:v=>v.slice(5)}},yAxis:{type:'value',min:g.min,max:g.max},tooltip:{trigger:'axis'},series:[{name:'收盤',type:'line',showSymbol:false,data:g.closes,lineStyle:{width:2,color:T.ink},itemStyle:{color:T.ink},markArea:{silent:true,data:g.bands.map(b=>[{xAxis:b.from,name:b.label,itemStyle:{color:BT[b.tone],opacity:0.12},label:{show:true,position:'insideTop',color:T.muted,fontSize:10}},{xAxis:b.to}])},markLine:{silent:true,symbol:'none',data:g.levels.map(l=>({yAxis:l.value,lineStyle:{color:BT[l.tone],type:l.tone==='ink'?'solid':'dashed'},label:{position:'end',formatter:l.name+' '+l.value,fontSize:10,color:BT[l.tone]}}))}}]});});
+D.pick_gex.forEach(g=>GexChart('pgex-'+g.symbol,g,{theme:'light'}));
+T.init('rotationChart',{grid:{left:64,right:30,top:25,bottom:52},xAxis:{type:'value',name:'趨勢強度',nameLocation:'middle',nameGap:30,min:-100,max:100},yAxis:{type:'value',name:'新觸發密度 (%)',nameLocation:'middle',nameGap:44,min:0,max:100},tooltip:{formatter:p=>p.value[3]+'<br>Strength: '+p.value[0]+'<br>Fresh trigger: '+p.value[1]+'%<br>Dollar volume: '+T.si(p.value[2])},series:[{type:'scatter',data:D.rotation,symbolSize:v=>Math.max(14,Math.min(50,12+Math.log10(Math.max(v[2],1e8)/1e8)*12)),itemStyle:{color:p=>p.value[0]>40&&p.value[1]>=40?T.good:p.value[1]>=40?T.series[0]:p.value[0]<0?T.down:T.muted,opacity:.85},markLine:{silent:true,symbol:'none',label:{show:false},lineStyle:{type:'dashed',color:T.series[0]},data:[{xAxis:0},{yAxis:40}]}}]});
+T.init('socialChart',{grid:{left:70,right:32,top:20,bottom:60},xAxis:{type:'category',data:D.social.map(x=>x[0]),axisLabel:{rotate:35}},yAxis:{type:'value',name:'mentions'},tooltip:{trigger:'axis',formatter:p=>{const r=D.social[p[0].dataIndex];return r[0]+'<br>'+r[1]+' mentions<br>'+r[2]+' authors';}},series:[{type:'bar',barMaxWidth:34,data:D.social.map(x=>({value:x[1],itemStyle:{color:TONE[x[3]]}}))}]});
+T.init('gexChart',{grid:{left:70,right:35,top:20,bottom:42},xAxis:{type:'category',data:D.gex.map(x=>x[0]),axisLabel:{rotate:35}},yAxis:{type:'value',name:'Net GEX ($M)'},tooltip:{trigger:'axis',formatter:p=>p[0].name+'<br>'+T.signed(p[0].value)+'M'},series:[{type:'bar',data:D.gex.map(x=>({value:x[1],itemStyle:{color:x[1]>=0?T.up:T.down}})),barMaxWidth:42,markLine:{silent:true,symbol:'none',data:[{yAxis:0}],lineStyle:{color:T.rule}}}]});
+D.daily_oi.forEach(g=>{const ml=[{xAxis:g.spot,lineStyle:{color:T.ink,type:'solid'},label:{formatter:'收 '+g.spot}}];if(g.flip!=null){ml.push({xAxis:g.flip,lineStyle:{color:T.critical,type:'dashed'},label:{position:'start',formatter:'Flip '+g.flip}});}T.init('dgex-'+g.sym,{grid:{left:56,right:20,top:30,bottom:36},xAxis:{type:'value',min:g.min,max:g.max,name:g.sym+' · 12/30 履約價',nameLocation:'middle',nameGap:24},yAxis:{type:'value',name:'$M'},tooltip:{trigger:'axis',formatter:p=>'Strike '+p[0].value[0]+'<br>'+T.signed(p[0].value[1])+'M'},series:[{type:'bar',barWidth:6,data:g.rows.map(r=>({value:r,itemStyle:{color:r[1]>=0?T.up:T.down}})),markLine:{silent:true,symbol:'none',data:ml}}]});});
+const WK_COL=[T.series[0],T.series[1]||T.critical,T.series[2]||T.good,T.down];
+const weeklyLines=(a,unit)=>({grid:{left:40,right:24,top:87,bottom:44},legend:{top:2,itemWidth:16,itemHeight:9,itemGap:13},tooltip:{trigger:'axis',valueFormatter:v=>v+'%'},xAxis:{type:'category',data:a.times,boundaryGap:false,axisLabel:{hideOverlap:true,interval:"auto",fontSize:10}},yAxis:{type:'value',name:unit,nameGap:12,splitNumber:5,axisLabel:{formatter:'{value}%'}},series:Object.entries(a.series).map(([k,v],i)=>({name:k,data:v,type:'line',symbol:'circle',symbolSize:6,showSymbol:true,itemStyle:{color:WK_COL[i]},lineStyle:{color:WK_COL[i],type:i===2?'dashed':'solid',width:2.4}}))});
+T.init('weekChart',weeklyLines(D.week,'相對 12/22'));
+T.init('termChart',weeklyLines(D.term,'波動率'));
+T.init('breadthChart',{grid:{left:49,right:23,top:26,bottom:62},xAxis:{type:'category',data:D.breadth.map(q=>q[0]),axisLabel:{interval:0,rotate:52,fontSize:10}},yAxis:{type:'value',name:'盤前漲跌',axisLabel:{formatter:'{value}%'}},tooltip:{trigger:'axis',formatter:p=>{const r=D.breadth[p[0].dataIndex];return r[0]+' · '+r[2]+'<br>'+T.signed(r[1])+'%'}},series:[{type:'bar',barMaxWidth:36,data:D.breadth.map(r=>({value:r[1],itemStyle:{color:r[1]>=0?T.good:T.down}}))}]});
+T.paged('#watchlistTable',{size:15,placeholder:'搜尋代號、模式或訊號'});
+T.paged('#reviewTable',{size:15,placeholder:'搜尋日期、代號或操作'});
+}
+</script>
+</body>
+</html>
